@@ -1,0 +1,298 @@
+Slide 1: CHƯƠNG 07: TÁC NHÂN DỰA TRÊN LOGIC
+Người 1: Chào các em! Chào mừng các em đến với Chương 7 của học phần Trí tuệ nhân tạo, theo giáo trình chuẩn quốc tế AIMA tái bản lần thứ 4 của Stuart Russell và Peter Norvig. Từ đầu kỳ đến giờ, chúng ta chủ yếu nghiên cứu các tác nhân tìm kiếm và giải bài toán bằng cách duyệt đồ thị không gian trạng thái. Nhưng hôm nay, chúng ta chính thức bước sang một chân trời mới: Xây dựng các Tác nhân dựa trên Tri thức và Logic, nơi AI thực sự biết suy nghĩ, lưu trữ hiểu biết và chứng minh chân lý!
+Người 2: Thưa thầy, có phải tác nhân logic sẽ không cần người lập trình phải viết sẵn mọi kịch bản xử lý, mà nó có thể tự phân tích dữ kiện để rút ra kết luận mới đúng không ạ?
+Người 1: Hoàn toàn chính xác! Chúng ta sẽ trang bị cho tác nhân một Cơ sở tri thức và một Cơ chế suy diễn toán học để tự động ra quyết định thông minh!
+
+Slide 2: KẾ HOẠCH & PHÂN BỔ BÀI GIẢNG (150 PHÚT)
+Người 1: Slide này trình bày Kế hoạch phân bổ bài giảng 150 phút, tương đương 3 tiết học đại học, chia làm 5 module học phần liền mạch: Module 1, 30 phút đầu: Tác nhân Tri thức và Môi trường Thế giới Wumpus, Mục 7.1 và 7.2. Module 2, 30 phút: Nền tảng Logic học và Logic Mệnh đề, Mục 7.3 và 7.4. Module 3, 35 phút: Chứng minh Định lý, Dạng chuẩn CNF và Thuật toán Phân giải, Mục 7.5. Module 4, 30 phút: Bài toán SAT, Thuật toán DPLL và Tìm kiếm WalkSAT, Mục 7.6. Module 5, 25 phút: Tác nhân Logic theo Thời gian và Lập kế hoạch SATPLAN, Mục 7.7.
+Người 2: Chuẩn đầu ra CLO của bài giảng hôm nay yêu cầu những kỹ năng cốt lõi nào thưa thầy?
+Người 1: Mục tiêu chuẩn đầu ra là các em phải thành thạo biểu diễn tri thức bằng mệnh đề, nắm vững bản chất toán học của kéo theo logic, tự tay chuyển đổi mệnh đề về dạng chuẩn CNF, thực thi thuật toán phân giải để chứng minh định lý, và hiểu sâu cơ chế vận hành của các bộ giải SAT công nghiệp hiện đại!
+
+Slide 3: SỰ TIẾN HÓA TỪ TÌM KIẾM ĐẾN TRI THỨC
+Người 1: Nhìn vào bảng so sánh trên slide, các em thấy bước nhảy vọt từ Tác nhân Tìm kiếm ở Chương 3 và 4 sang Tác nhân Tri thức. Tác nhân Tìm kiếm biểu diễn trạng thái mang tính Nguyên tử, tức Atomic: Mỗi trạng thái là một hộp đen không có cấu trúc bên trong, máy chỉ tìm đường khi đã biết trước toàn bộ không gian trạng thái và hoàn toàn bất lực trong môi trường quan sát một phần.
+Người 2: Còn Tác nhân dựa trên Tri thức KBA thì có cấu trúc bên trong như thế nào ạ?
+Người 1: Tác nhân KBA biểu diễn trạng thái có cấu trúc, tức Factored hay Structured, bằng các câu logic. Nhờ đó, nó sở hữu năng lực Suy luận Inference: Tự động phát hiện các sự thật mới chưa từng quan sát trực tiếp, kết hợp dữ kiện cảm nhận mới với tri thức nền đã tích lũy để liên tục cập nhật mô hình thế giới!
+
+Slide 4: 7.1 TÁC NHÂN DỰA TRÊN TRI THỨC (KBA)
+Người 1: Phần này định nghĩa kiến trúc nền tảng của KBA. Tác nhân dựa trên Tri thức sở hữu hai thành phần trung tâm: Cơ sở tri thức, viết tắt là Ca Bê (KB), và Cơ chế suy diễn (Inference Engine). Ca Bê là tập hợp các câu logic biểu diễn thế giới, viết bằng ngôn ngữ biểu diễn tri thức. Cơ chế suy diễn gồm các thuật toán độc lập miền bài toán, có nhiệm vụ trả lời các câu hỏi truy vấn từ Ca Bê.
+Người 2: Ở hai cột bên dưới, Tiếp cận Khai báo Declarative và Tiếp cận Thủ tục Procedural khác nhau ra sao thưa thầy?
+Người 1: Tiếp cận Thủ tục là lập trình truyền thống: Lập trình viên phải viết sẵn từng bước mã lệnh thực thi trong mã nguồn. Ngược lại, Tiếp cận Khai báo của AI là: Ta chỉ cần cung cấp thông tin chân lý cho tác nhân qua lệnh TELL, bộ suy diễn sẽ tự động tìm ra giải pháp tối ưu mà không cần ta phải chỉ dẫn từng thao tác!
+
+Slide 5: HAI THAO TÁC CỐT LÕI: TELL VÀ ASK
+Người 1: Nội dung này mô tả chi tiết hai thao tác nguyên thủy TELL và ASK. Lệnh TELL dùng để bổ sung một tri thức mới hoặc dữ kiện quan sát vào Ca Bê. Lệnh ASK dùng để truy vấn Ca Bê xem một câu hỏi có được suy ra từ các dữ kiện đã biết hay không.
+Người 2: Thầy có thể điểm qua 5 bước trong vòng lặp vận hành ở sơ đồ bên phải không ạ?
+Người 1: Vòng lặp gồm 5 bước chuẩn xác: Bước 1: Nhận cảm nhận percept tại bước thời gian t. Bước 2: Gọi TELL để ghi nhận cảm nhận vào Ca Bê. Bước 3: Gọi ASK để truy vấn hành động tốt nhất tại thời điểm t. Bước 4: Gọi TELL lưu lại hành động đã chọn vào não bộ. Và bước 5: Thực thi và trả về action vật lý ra môi trường!
+
+Slide 6: HÌNH 7.1: SƠ ĐỒ KIẾN TRÚC TÁC NHÂN TRI THỨC
+Người 1: Sơ đồ Hình 7.1 chuẩn hóa mối tương tác giữa Tác nhân và Môi trường. Cảm biến Sensors tiếp nhận thông tin từ Môi trường, đưa vào Cơ sở tri thức thông qua lệnh TELL. Bên trong hộp xử lý trung tâm là sự kết hợp giữa Cơ sở tri thức KB và Bộ suy luận Inference Engine. Bộ suy luận tính toán hành động tối ưu qua lệnh ASK, rồi chuyển lệnh đó cho Bộ chấp hành Actuators để tác động trở lại Môi trường.
+Người 2: Như vậy, Cơ sở tri thức lưu trữ sự thật, còn Bộ suy luận đóng vai trò tư duy suy diễn, hai thành phần này hoạt động độc lập và bổ trợ cho nhau đúng không thầy?
+Người 1: Đúng như vậy! Nhờ cấu trúc tách rời này, ta có thể nâng cấp Cơ sở tri thức hoặc thay đổi thuật toán suy luận mà không làm xáo trộn toàn bộ hệ thống!
+
+Slide 7: HAI CẤP ĐỘ MÔ TẢ TÁC NHÂN TRI THỨC
+Người 1: Khi nghiên cứu tác nhân tri thức, ta phân biệt hai cấp độ mô tả: Cấp độ 1: Cấp độ Tri thức (Knowledge hay Epistemological Level). Ta xem xét tác nhân dựa trên những gì nó biết và mục tiêu của nó, hoàn toàn độc lập với ngôn ngữ lập trình hay cấu trúc dữ liệu cụ thể. Ví dụ: Tác nhân biết rằng ô [1, 2] không có hố sâu và mục tiêu là tìm vàng.
+Người 2: Còn Cấp độ 2 là Cấp độ Cài đặt Implementation Level đúng không thầy?
+Người 1: Đúng vậy! Cấp độ Cài đặt xem xét cụ thể cấu trúc dữ liệu lưu trữ các câu logic trong bộ nhớ máy tính như mảng, danh sách liên kết, cây cú pháp, và các thuật toán thao tác chuỗi ký hiệu cụ thể như biểu diễn CNF và giải bằng DPLL!
+
+Slide 8: 7.2 MÔI TRƯỜNG THẾ GIỚI WUMPUS
+Người 1: Tiếp theo, chúng ta tìm hiểu đấu trường thử nghiệm kinh điển mang tên Thế giới Wumpus, trò chơi mô phỏng do Gregory Yob sáng tạo năm 1975. Cấu trúc hang động là một lưới 4 nhân 4 gồm 16 phòng vuông vức bao bọc bởi tường đá cứng. Tác nhân luôn xuất phát tại ô [1, 1], mặt quay về hướng Đông.
+Người 2: Trong hang động có những yếu tố nguy hiểm và phần thưởng nào thưa thầy?
+Người 1: Quái vật Wumpus nấp trong 1 ô ngẫu nhiên, ăn thịt tác nhân nếu bước vào cùng ô. Các Hố sâu Pits rải rác: Mỗi ô trừ [1, 1] có xác suất 0.2 là hố sâu, rơi vào là chết. Thỏi vàng quý giá Gold nằm ở 1 ô ngẫu nhiên, tác nhân cần nhặt vàng và leo ra ngoài cửa an toàn!
+
+Slide 9: PHÂN TÍCH PEAS CHO THẾ GIỚI WUMPUS
+Người 1: Ở đây, chúng ta phân tích tường tận hệ thống PEAS của Thế giới Wumpus: Thước đo hiệu quả P: Cộng 1000 điểm khi nhặt được vàng và trèo ra khỏi hang thành công qua ô [1, 1]; Trừ 1000 điểm nếu bị Wumpus ăn thịt hoặc rơi xuống hố; Trừ 1 điểm cho mỗi hành động di chuyển để tránh đi lòng vòng; Trừ 10 điểm khi bắn mũi tên.
+Người 2: Tác nhân có những cơ cấu hành động và cảm biến nào để sinh tồn ạ?
+Người 1: Cơ cấu hành động A gồm: Tiến lên 1 bước, Quay trái 90 độ, Quay phải 90 độ, Nhặt vàng Grab, Bắn tên Shoot theo hướng nhìn, và Trèo ra Climb. Lưu ý tác nhân chỉ có đúng 1 mũi tên! Cảm biến S gồm 5 tín hiệu: Mùi hôi Stench, Gió mát Breeze, Lấp lánh Glitter, Va đập tường Bump, và Tiếng thét quái vật chết Scream!
+
+Slide 10: ĐẶC TRƯNG MÔI TRƯỜNG THẾ GIỚI WUMPUS
+Người 1: Ở đây, chúng ta phân tích 6 đặc trưng môi trường nền tảng: Thứ nhất: Quan sát một phần Partially Observable, tác nhân chỉ cảm nhận được tại ô nó đang đứng. Thứ hai: Xác định Deterministic, kết quả hành động hoàn toàn rõ ràng. Thứ ba: Tuần tự Sequential, hành động hôm nay ảnh hưởng đến các bước tương lai. Thứ tư: Tĩnh Static, Wumpus và hố sâu không di chuyển. Thứ năm: Rời rạc Discrete về cả không gian ô và bước thời gian. Thứ sáu: Đơn tác nhân Single-Agent, chỉ có một mình tác nhân hành động.
+Người 2: Chính vì môi trường quan sát một phần nên tác nhân bắt buộc phải dùng suy luận logic để phán đoán những ô chưa nhìn thấy đúng không thầy?
+Người 1: Hoàn toàn chính xác! Nếu quan sát toàn phần thì chỉ cần nhìn là thấy đường, còn ở đây suy luận logic là chìa khóa duy nhất để sinh tồn!
+
+Slide 11: HÌNH 7.2: BẢN ĐỒ MÔI TRƯỜNG THẾ GIỚI WUMPUS
+Người 1: Hình 7.2 trên slide minh họa bản đồ toàn cảnh của một hang động Wumpus mẫu. Ô xuất phát [1, 1] ở góc dưới bên trái có nhãn START. Quái vật Wumpus nằm ở ô [1, 3], tỏa mùi hôi Stench ra 4 ô lân cận trực giao. Các hố sâu nằm ở ô [3, 1], [3, 3] và [4, 4], phả luồng gió mát Breeze sang các ô liền kề. Thỏi vàng Gold nằm ở ô [2, 3], phát ra ánh sáng lấp lánh Glitter.
+Người 2: Nhưng trong thực tế tác nhân không hề nhìn thấy bản đồ này mà phải tự mò mẫm đúng không thầy?
+Người 1: Đúng vậy. Tất cả các ô đều đen tối. Tác nhân xuất phát từ [1, 1] và chỉ dựa vào khứu giác, xúc giác để vẽ dần bản đồ trong tâm trí!
+
+Slide 12: CÁC TÍN HIỆU CẢM NHẬN LAN TỎA TRONG HANG
+Người 1: Nội dung này giải thích chi tiết quy luật lan tỏa của các tín hiệu cảm nhận: Mùi hôi Stench xuất hiện tại các ô kề cạnh trực giao trên, dưới, trái, phải với Wumpus, không lan theo đường chéo. Gió mát Breeze xuất hiện tại các ô kề cạnh trực giao với hố sâu. Ánh sáng lấp lánh Glitter chỉ xuất hiện duy nhất tại chính ô đang chứa thỏi vàng. Va chạm Bump xảy ra khi tác nhân đâm đầu vào tường đá. Tiếng thét Scream vang dội khắp hang động khi Wumpus bị trúng tên chết.
+Người 2: Vector cảm nhận được trả về dưới định dạng nào thưa thầy?
+Người 1: Trả về dưới dạng một danh sách 5 phần tử: [Stench, Breeze, Glitter, Bump, Scream]. Nếu không có tín hiệu thì giá trị tương ứng là None!
+
+Slide 13: KHÁM PHÁ WUMPUS: BƯỚC XUẤT PHÁT [1,1]
+Người 1: Hãy cùng quan sát bước chân đầu tiên của tác nhân ở phần này. Tại ô xuất phát [1, 1], cảm biến trả về: [None, None, None, None, None]. Dữ kiện không mùi hôi chứng minh chắc chắn cả [1, 2] và [2, 1] không có Wumpus. Dữ kiện không gió mát chứng minh chắc chắn cả [1, 2] và [2, 1] không có hố sâu.
+Người 2: Như vậy cả hai ô liền kề [1, 2] và [2, 1] đều an toàn tuyệt đối, tác nhân có thể dán nhãn OK lên chúng phải không thầy?
+Người 1: Hoàn toàn đúng! Đây là ví dụ mẫu mực của suy luận logic: Từ việc không cảm nhận thấy nguy hiểm tại [1, 1], tác nhân chứng minh được hai ô kề bên an toàn 100% mà chưa cần đặt chân sang!
+
+Slide 14: HÌNH 7.3: BƯỚC KHÁM PHÁ ĐẦU TIÊN CỦA TÁC NHÂN
+Người 1: Nhìn vào Hình 7.3 trên slide: Ở hình (a), tác nhân đứng tại [1, 1], dán nhãn [1, 2] và [2, 1] là OK. Nó quyết định tiến sang phải, bước vào ô [2, 1]. Tại [2, 1], cảm biến lập tức báo có gió mát Breeze! Tác nhân suy luận: Gió mát tại [2, 1] chỉ có thể do hố sâu ở các ô lân cận [1, 1], [2, 2] hoặc [3, 1] gây ra.
+Người 2: Nhưng vì ô [1, 1] đã biết là an toàn, nên hố sâu bắt buộc phải nằm ở ô [2, 2] hoặc [3, 1] đúng không thầy?
+Người 1: Chính xác! Vì thế ở hình (b), tác nhân cắm cờ P chấm hỏi cảnh báo nghi vấn hố sâu tại [2, 2] và [3, 1]. Nó cẩn thận quay lui về [1, 1], rồi rón rén bước lên ô an toàn còn lại là [1, 2]!
+
+Slide 15: KHÁM PHÁ WUMPUS: BƯỚC TIẾP THEO [2,1] VÀ [1,2]
+Người 1: Nội dung này mô tả bước đột phá trí tuệ tiếp theo. Khi tác nhân bước lên ô [1, 2], cảm biến báo: Có Mùi hôi Stench, nhưng không có Gió mát! Dữ kiện không có gió tại [1, 2] khẳng định chắc chắn [2, 2] không có hố sâu. Kết hợp với việc [2, 1] có gió, ta suy ra ngay lập tức: Hố sâu bắt buộc phải nằm ở ô [3, 1]!
+Người 2: Còn vị trí của quái vật Wumpus thì sao ạ?
+Người 1: Ô [1, 2] có mùi hôi, vậy Wumpus phải ở [1, 3] hoặc [2, 2]. Nhưng hồi nãy ở [2, 1] không hề có mùi hôi, nên [2, 2] không thể có Wumpus. Suy ra Wumpus chắc chắn nằm ở ô [1, 3]! Và ô [2, 2] vừa không có hố vừa không có Wumpus, nên nó là ô an toàn tuyệt đối 100% OK!
+
+Slide 16: SUY LUẬN LOGIC VÀ KHÔNG GIAN MÔ HÌNH
+Người 1: Nội dung này đánh dấu bước chuyển tiếp quan trọng từ nhận thức mê cung Wumpus sang nền tảng toán học của Cú pháp và Ngữ nghĩa Logic Mệnh đề. Chúng ta sẽ chuyển hóa những suy luận trực giác vừa rồi thành các định nghĩa toán học chặt chẽ về Không gian Mô hình và Khái niệm Kéo theo Logic.
+Người 2: Nghĩa là máy tính sẽ dùng đại số logic và lý thuyết tập hợp để tự động tính toán ra những kết luận an toàn đó đúng không thầy?
+Người 1: Hoàn toàn chính xác! Chúng ta hãy cùng theo dõi cơ chế vận hành của không gian mô hình ở slide tiếp theo!
+
+Slide 17: HÌNH 7.4: TIẾN TRÌNH KHÁM PHÁ TIẾP THEO & SỨC MẠNH CỦA SUY LUẬN LOGIC
+Người 1: Nhìn vào Hình 7.4 trên slide: Hình (a) mô tả tác nhân tại [2, 1] phát hiện Breeze; Hình (b) mô tả tác nhân tại [1, 2] kết hợp Stench để giải mã chính xác vị trí Wumpus ở [1, 3] và hố ở [3, 1]. Ở cột bên phải, ta đối chiếu Tác nhân Logic với Tác nhân Phản xạ: Tác nhân phản xạ chỉ nhìn cục bộ sẽ sợ hãi quay lui hoặc đi bừa vào hố sâu; ngược lại, tác nhân logic xâu chuỗi thông tin quá khứ và hiện tại để suy ra sự thật ở những ô chưa từng đặt chân đến.
+Người 2: Hộp Insight Box ở dưới nhấn mạnh Tính Đơn điệu Monotonicity có ý nghĩa gì thưa thầy?
+Người 1: Tính Đơn điệu khẳng định: Nếu Ca Bê kéo theo kết luận an-pha, thì khi nạp thêm dữ kiện mới bê-ta, Ca Bê hợp với bê-ta vẫn luôn kéo theo an-pha! Tức là các sự thật đã được chứng minh an toàn logic không bao giờ bị đảo ngược hay sai đi!
+
+Slide 18: 7.3 NỀN TẢNG CỦA LOGIC - CÚ PHÁP VÀ NGỮ NGHĨA
+Người 1: Phần này định nghĩa hai trụ cột của một hệ thống logic hoàn chỉnh: Cú pháp Syntax và Ngữ nghĩa Semantics. Cú pháp quy định cấu trúc và cách viết một câu logic hợp lệ. Ví dụ trong số học, x cộng y bằng 4 là đúng cú pháp, nhưng x cộng cộng bằng y 4 là sai cú pháp. Ngữ nghĩa quy định ý nghĩa chân lý của câu, tức câu đó mang giá trị Đúng hay Sai trong một thế giới cụ thể.
+Người 2: Thầy ơi, khái niệm thế giới cụ thể trong logic học được định nghĩa như thế nào ạ?
+Người 1: Trong logic học, mỗi thế giới cụ thể được gọi là một Mô hình, tức Model. Ngữ nghĩa chính là quy tắc gán chân giá trị Đúng hoặc Sai cho mỗi câu logic trong từng mô hình cụ thể!
+
+Slide 19: KHÁI NIỆM MÔ HÌNH (MODELS) TRONG LOGIC
+Người 1: Ở đây, chúng ta đưa ra định nghĩa toán học chuẩn xác: Một Mô hình Model là một phép gán giá trị chân lý toán học trừu tượng cho các biến mệnh đề. Nếu câu logic an-pha mang giá trị Đúng trong mô hình M, ta nói mô hình M thỏa mãn câu an-pha, hoặc M là một mô hình của an-pha. Tập hợp tất cả các mô hình làm cho an-pha mang giá trị Đúng được ký hiệu là M của an-pha, tức M(alpha).
+Người 2: Giống như mỗi mô hình là một kịch bản vũ trụ có thể xảy ra, và M của an-pha là tập hợp tất cả các vũ trụ mà an-pha có thật phải không thầy?
+Người 1: So sánh rất chuẩn xác! Càng nhiều tri thức ràng buộc trong Ca Bê thì số lượng mô hình thỏa mãn càng thu hẹp lại, đưa ta đến gần hơn với chân lý duy nhất của thực tại!
+
+Slide 20: TRÁI TIM CỦA SUY LUẬN - KÉO THEO LOGIC (ENTAILMENT)
+Người 1: Kéo theo logic Entailment là trái tim và linh hồn của toàn bộ Trí tuệ nhân tạo Logic! Ký hiệu: an-pha kéo theo bê-ta, viết là an-pha hai vạch ngang một vạch đứng bê-ta. Định nghĩa toán học: an-pha kéo theo bê-ta khi và chỉ khi trong MỌI mô hình mà an-pha Đúng, thì bê-ta cũng BẮT BUỘC phải Đúng! Dưới góc độ lý thuyết tập hợp: M(alpha) phải là một tập con của M(beta).
+Người 2: Nghĩa là nếu Ca Bê kéo theo an-pha, thì không tồn tại bất kỳ mô hình nào Ca Bê Đúng mà an-pha lại bị Sai đúng không thầy?
+Người 1: Hoàn toàn chính xác! Khi Ca Bê kéo theo an-pha, ta có thể hoàn toàn yên tâm mạo hiểm bước vào ô đó, vì chân lý toán học bảo đảm an toàn tuyệt đối 100%!
+
+Slide 21: HÌNH 7.5: PHÂN TÍCH KHÔNG GIAN MÔ HÌNH TRONG THẾ GIỚI WUMPUS
+Người 1: Hãy nhìn vào Hình 7.5 và 3 bước phân tích trên slide. Xét 3 ô nghi vấn [1, 2], [2, 2] và [3, 1], mỗi ô có thể có hố hoặc không, tạo ra 2 mũ 3 bằng 8 mô hình khả dĩ. Dữ kiện cảm nhận đã loại bỏ 5 mô hình mâu thuẫn, Cơ sở tri thức Ca Bê chỉ còn lại đúng 3 mô hình thỏa mãn. Ở bước 2, xét câu an-pha 1: Không có hố ở [1, 2]. Nhìn hình (a), vùng 3 mô hình của Ca Bê nằm lọt thỏm 100% bên trong vùng an-pha 1, nên Ca Bê kéo theo an-pha 1!
+Người 2: Còn câu an-pha 2 ở bước 3 thì sao ạ?
+Người 1: Xét câu an-pha 2: Không có hố ở [2, 2]. Nhìn hình (b), trong 3 mô hình của Ca Bê có 1 mô hình mà [2, 2] vẫn chứa hố! Vùng Ca Bê tràn ra ngoài vùng an-pha 2, nên Ca Bê KHÔNG kéo theo an-pha 2!
+
+Slide 22: HÌNH 7.6: BẢN CHẤT SUY LUẬN LOGIC & THỰC TẠI VẬT LÝ
+Người 1: Sơ đồ Hình 7.6 làm sáng tỏ bản chất của suy luận logic. Tầng trên là Thế giới thực: Các sự kiện tự nhiên kéo theo nhau, ví dụ có hố sâu thì tạo ra luồng gió mát. Tầng dưới là Thế giới biểu diễn bên trong máy tính: Các câu logic trong Ca Bê được nhào nặn qua thuật toán suy diễn logic để sinh ra câu logic mới.
+Người 2: Mục tiêu là suy luận bên dưới phải phản ánh chính xác thực tại vật lý bên trên đúng không thầy?
+Người 1: Chuẩn xác! Mọi suy diễn logic bên trong máy tính ở tầng dưới phải là một ánh xạ đồng cấu bảo toàn chân lý của thực tại vật lý ở tầng trên. Nếu máy suy ra ô [1, 2] an toàn, thì khi bước chân vào ô [1, 2] ngoài đời thực, tác nhân không được phép rơi xuống hố!
+
+Slide 23: TIÊU CHUẨN THUẬT TOÁN SUY DIỄN - LÀNH MẠNH & ĐẦY ĐỦ
+Người 1: Phần này định nghĩa hai tiêu chuẩn vàng đánh giá mọi thuật toán suy diễn: 1. Tính Lành mạnh (Soundness hay Truth-Preserving): Thuật toán chỉ suy ra những gì thực sự được kéo theo logic từ Ca Bê, không bao giờ đưa ra kết luận sai lầm. Ký hiệu: Nếu Ca Bê dẫn xuất ra an-pha bằng thuật toán i, thì Ca Bê bắt buộc phải kéo theo an-pha. 2. Tính Đầy đủ (Completeness): Thuật toán có khả năng tìm ra MỌI câu được kéo theo từ Ca Bê, không bỏ sót bất kỳ chân lý nào có thể chứng minh được.
+Người 2: Một thuật toán vừa Sound vừa Complete thì giống như một quan tòa hoàn hảo: Không kết án oan người vô tội, và không bỏ lọt bất kỳ tội phạm nào phải không thầy?
+Người 1: So sánh rất tuyệt vời! Đó là đích đến tối thượng khi thiết kế các thuật toán suy luận AI!
+
+Slide 24: 7.4 LOGIC MỆNH ĐỀ - NGÔN NGỮ CƠ BẢN (CÚ PHÁP & BNF)
+Người 1: Phần này trình bày Cú pháp chính thức của Logic Mệnh đề. Thành phần ngôn ngữ gồm: Các ký hiệu mệnh đề viết bằng chữ cái in hoa như P, Q, R, W1,3, P2,1 và hai hằng số chân lý True, False. 5 phép liên kết gồm: Phủ định, Hội, Tuyển, Kéo theo và Tương đương. Hình 7.7 bên dưới là ngữ pháp BNF chuẩn: Một câu có thể là câu nguyên tử hoặc câu phức hợp tạo thành từ các dấu ngoặc và phép liên kết logic.
+Người 2: Thứ tự ưu tiên của các phép toán logic được quy ước như thế nào ạ?
+Người 1: Thứ tự ưu tiên từ cao xuống thấp: Phép Phủ định ưu tiên số một, sau đó đến phép Hội VÀ, tiếp theo là phép Tuyển HOẶC, rồi đến phép Kéo theo, và cuối cùng là phép Tương đương!
+
+Slide 25: NGỮ NGHĨA VÀ BẢNG CHÂN TRỊ LOGIC
+Người 1: Hình 7.8 trên slide là bảng chân trị quy định ngữ nghĩa chuẩn của 5 phép liên kết. Quy tắc nhớ nhanh: Phủ định đảo ngược chân trị; Phép Hội chỉ đúng khi CẢ HAI cùng đúng; Phép Tuyển đúng khi CÓ ÍT NHẤT một vế đúng; Phép Tương đương đúng khi cả hai cùng chân trị.
+Người 2: Còn Phép Kéo theo P suy ra Q thì có điểm gì cần đặc biệt lưu ý thưa thầy?
+Người 1: Bản chất Phép Kéo theo P suy ra Q: CHỈ SAI DUY NHẤT khi tiền đề P Đúng nhưng kết luận Q lại Sai! Khi tiền đề P Sai, câu mặc nhiên Đúng, được gọi là Chân lý chân không Vacuous Truth. Hệ quả đại số cực kỳ quan trọng: P suy ra Q tương đương logic hoàn toàn với Phủ định của P hoặc Q!
+
+Slide 26: CÁC LUẬT TƯƠNG ĐƯƠNG LOGIC CHUẨN (EQUIVALENCES)
+Người 1: Bảng này tổng hợp bảng cửu chương của đại số logic: Hai câu an-pha và bê-ta được xem là tương đương logic khi chúng nhận cùng chân giá trị trong mọi mô hình, tức M(alpha) = M(beta). Các luật kinh điển gồm: Luật Giao hoán, Luật Kết hợp, Luật Phân phối của VÀ trên HOẶC và HOẶC trên VÀ, Luật Phủ định kép, Luật Phản đảo, Luật Khử kéo theo, Luật Khử tương đương, và Luật De Morgan nổi tiếng.
+Người 2: Bảng này là công cụ đại số để máy tính rút gọn và biến đổi các phương trình logic phức tạp đúng không thầy?
+Người 1: Đúng vậy! Mọi thuật toán chứng minh tự động đều dùng bảng tương đương này để thao tác cú pháp trên các biểu thức!
+
+Slide 27: TỔNG HỢP - HÀNH TRÌNH CỦA SUY LUẬN LOGIC
+Người 1: Nội dung này tóm lược 3 giai đoạn trong hành trình của suy luận logic: Giai đoạn 1: Thế Giới Thực (Khởi nguồn) - Thế giới Wumpus phức tạp và mập mờ, dựa vào tính Đơn điệu Monotonicity để tích lũy tri thức an toàn. Giai đoạn 2: Chuyển Hóa (Lý thuyết) - Dùng Cú pháp BNF và Ngữ nghĩa Bảng chân trị thiết lập không gian Mô hình M, định nghĩa sức mạnh của Kéo theo Logic. Giai đoạn 3: Vận Hành (Thực tại) - Dùng Luật tương đương để suy diễn, thuật toán bảo đảm tính Lành mạnh và Đầy đủ.
+Người 2: Một bức tranh tổng thể kết nối trọn vẹn từ thực tế mê cung đến lý thuyết mô hình và thuật toán máy tính!
+
+Slide 28: MÔ HÌNH HÓA THẾ GIỚI WUMPUS BẰNG LOGIC
+Người 1: Nội dung này đánh dấu bước chuyển sang phần giải thuật: Mô hình hóa Thế giới Wumpus bằng Logic, đi từ phương pháp Bảng chân trị trực quan đến Thuật toán Phân giải Mệnh đề hiện đại!
+Người 2: Chúng ta sẽ bắt đầu bằng việc mã hóa các cảm nhận và quy luật vật lý của hang Wumpus thành phương trình đúng không thầy?
+Người 1: Đúng vậy! Chúng ta hãy cùng xem cách thiết lập Cơ sở tri thức Ca Bê chi tiết ở slide tiếp theo!
+
+Slide 29: THIẾT LẬP CƠ SỞ TRI THỨC WUMPUS BAN ĐẦU
+Người 1: Phần này định nghĩa các biến mệnh đề cho ô [x, y]: Pxy nghĩa là có hố sâu; Wxy nghĩa là có Wumpus; Bxy nghĩa là có luồng gió nhẹ; Sxy nghĩa là có mùi hôi. Tiền đề liên kết Gió và Hố sâu trong Ca Bê: B1,1 tương đương (P1,2 hoặc P2,1); B2,1 tương đương (P1,1 hoặc P2,2 hoặc P3,1). Tập dữ kiện cảm nhận ban đầu nạp vào Ca Bê gồm: Phủ định của B1,1 (không có gió ở [1, 1]), và B2,1 (có gió ở [2, 1]).
+Người 2: Toàn bộ các phương trình này hội lại tạo thành Cơ sở tri thức Ca Bê ban đầu của tác nhân đúng không thầy?
+Người 1: Chính xác! Ca Bê là phép hội của tất cả các câu trên, lưu trữ toàn bộ hiểu biết của tác nhân tại thời điểm hiện tại!
+
+Slide 30: NGUYÊN LÝ KIỂM TRA MÔ HÌNH BẰNG BẢNG CHÂN TRỊ
+Người 1: Phần này trình bày Nguyên lý Kiểm tra Mô hình Model Checking: Bước 1: Liệt kê toàn bộ các mô hình có thể có của các biến. Bước 2: Kiểm tra tại mọi mô hình mà Ca Bê bằng True, câu truy vấn an-pha có nhận giá trị True hay không? Áp dụng vào Thế giới Wumpus: Đầu vào gồm 7 biến; Không gian bảng chân trị có 2 mũ 7 bằng 128 dòng; Lọc dữ liệu: Chỉ có đúng 3 dòng làm cho Ca Bê bằng True; Kết luận logic: Tại cả 3 dòng này, biến P1,2 đều bằng False!
+Người 2: Điều đó chứng minh chắc chắn ô [1, 2] an toàn, không có hố sâu đúng không thầy?
+Người 1: Hoàn toàn chính xác! Toán học đã chứng minh ô [1, 2] an toàn 100%!
+
+Slide 31: HÌNH 7.9: BẢNG CHÂN TRỊ CHO CƠ SỞ TRI THỨC WUMPUS
+Người 1: Hình 7.9 trên slide hiển thị bảng chân lý 128 dòng cho bài toán Wumpus với 7 biến mệnh đề. Các em quan sát cột Ca Bê: Trong toàn bộ 128 dòng, chỉ có đúng 3 dòng mang giá trị True! Tại cả 3 dòng được tô màu này, giá trị ở cột P1,2 đều nhận giá trị False. Điều này chứng minh chặt chẽ bằng toán học rằng Cơ sở tri thức Ca Bê kéo theo kết luận ô [1, 2] an toàn, không có hố sâu!
+Người 2: Bảng chân trị rất rõ ràng và trực quan, máy tính có thể duyệt từng dòng một cách tuần tự phải không thầy?
+Người 1: Đúng vậy! Và thuật toán đệ quy duyệt bảng chân trị trên máy tính mang tên TT-Entails ở slide tiếp theo!
+
+Slide 32: HÌNH 7.10: THUẬT TOÁN TT-ENTAILS
+Người 1: Hình 7.10 là mã giả thuật toán đệ quy TT-Entails duyệt bảng chân trị để quyết định tính kéo theo logic. Thuật toán nhận vào Ca Bê và câu truy vấn an-pha, lấy danh sách các biến symbols rồi gọi hàm đệ quy TT-Check-All. Cơ chế hoạt động: Duyệt cây nhị phân, gán True hoặc False lần lượt cho từng biến. Khi đã gán đủ biến đến nút lá, nếu Ca Bê bằng True thì lập tức kiểm tra an-pha. Nếu an-pha bằng False, thuật toán dừng ngay và bác bỏ kết luận!
+Người 2: Thuật toán này bảo đảm không bao giờ kết luận sai đúng không thầy?
+Người 1: Đúng vậy, nó đạt tính Lành mạnh và Đầy đủ tuyệt đối, nhưng slide tiếp theo sẽ chỉ ra nhược điểm chí mạng của nó!
+
+Slide 33: ĐÁNH GIÁ THUẬT TOÁN TT-ENTAILS & BÙNG NỔ TỔ HỢP
+Người 1: trang này đánh giá toàn diện thuật toán TT-Entails: Ưu điểm lý thuyết: Hoàn hảo, đạt tính Lành mạnh Sound và Đầy đủ Complete. Hạn chế lớn: Bùng nổ tổ hợp với độ phức tạp thời gian là O lớn của 2 mũ n với n biến mệnh đề! Ví dụ thực tế: Bài toán chỉ cần 100 biến mệnh đề thì 2 mũ 100 tương đương 1.26 nhân 10 mũ 30 phép kiểm tra, lớn hơn số nguyên tử trong vũ trụ!
+Người 2: Như vậy bảng chân trị hoàn toàn bất khả thi để triển khai trên các hệ thống AI thực tế đúng không thầy?
+Người 1: Chính xác! Vì thế ta bắt buộc phải tìm giải pháp suy luận mới thông minh hơn: Đó là Chứng minh Định lý!
+
+Slide 34: 7.5 GIẢI PHÁP: CHỨNG MINH ĐỊNH LÝ (THEOREM PROVING)
+Người 1: Tiếp theo, chúng ta tìm hiểu giải pháp Chứng minh Định lý Theorem Proving. Thay vì duyệt vét cạn qua hàng tỷ mô hình, ta thao tác suy diễn trực tiếp bằng các quy tắc đại số logic lên các câu trong Ca Bê để dẫn xuất ra câu kết luận. Định lý Suy diễn: Một câu là Hằng đúng Tautology khi nó đúng trong mọi mô hình. Phương pháp Bác bỏ Phản chứng: Chứng minh câu phủ định là Không thể thỏa mãn Unsatisfiable.
+Người 2: Các quy tắc suy diễn đại số cụ thể gồm những luật nào thưa thầy?
+Người 1: Chúng ta cùng tìm hiểu các quy tắc suy diễn cổ điển ở slide tiếp theo!
+
+Slide 35: CÁC QUY TẮC SUY DIỄN MỆNH ĐỀ (INFERENCE RULES)
+Người 1: Bảng này tổng hợp các quy tắc suy diễn mệnh đề kinh điển: 1. Modus Ponens Khẳng định tiền đề: Có an-pha suy ra bê-ta, và có an-pha, thì suy ra bê-ta. 2. Đưa vào phép Hội And-Introduction: Có an-pha 1 đến an-pha k thì gộp lại thành hội của chúng. 3. Khử phép Hội And-Elimination: Có an-pha và bê-ta thì tách ra được riêng từng câu. 4. Phân giải Đơn vị Unit Resolution: Có l1 hoặc... hoặc lk, và có phủ định của l1, thì loại bỏ l1 và giữ lại các literal còn lại.
+Người 2: Các quy tắc này cho phép máy tính biến đổi đại số từng bước để rút gọn phương trình đúng không thầy?
+Người 1: Chính xác! Và quy tắc mạnh mẽ nhất chính là Quy tắc Phân giải Tổng quát ở slide tiếp theo!
+
+Slide 36: QUY TẮC PHÂN GIẢI TỔNG QUÁT (GENERAL RESOLUTION)
+Người 1: Tiếp theo, chúng ta tìm hiểu Quy tắc Phân giải Tổng quát do Alan Robinson phát minh năm 1965. Cho hai mệnh đề dạng tuyển chứa cặp literal đối ngẫu li và mj ngược dấu nhau: Khi cho hai mệnh đề này phân giải với nhau, cặp đối ngẫu sẽ triệt tiêu tan biến, sinh ra mệnh đề mới gộp các literal còn lại. Ví dụ: Triệt tiêu P1,1 và phủ định P1,1 trong hai mệnh đề, suy ra P3,1 hoặc P2,2.
+Người 2: Mệnh đề Rỗng Empty Clause ký hiệu ô vuông ở dưới có ý nghĩa gì thưa thầy?
+Người 1: Phân giải giữa P và phủ định P sinh ra Mệnh đề Rỗng, tương đương giá trị False. Sự xuất hiện của Mệnh đề Rỗng là tín hiệu VÀNG phát hiện Mâu thuẫn toán học, nền tảng của chứng minh phản chứng!
+
+Slide 37: DẠNG CHUẨN HỘI (CONJUNCTIVE NORMAL FORM - CNF)
+Người 1: trang này nhấn mạnh: Thuật toán Phân giải yêu cầu MỌI câu trong Ca Bê phải ở Dạng Chuẩn Hội CNF. Cấu trúc CNF là Hội của các Tuyển các literal: Conjunction of Disjunctions. Định lý vĩ đại: Mọi câu trong logic mệnh đề đều có thể được chuyển đổi tương đương về dạng CNF. Hình 7.12 bên dưới cung cấp ngữ pháp BNF cho dạng chuẩn hội CNF, mệnh đề Horn và mệnh đề xác định Definite clauses.
+Người 2: Làm sao để chuyển đổi một câu mệnh đề bất kỳ chứa dấu suy ra hoặc tương đương về dạng CNF thưa thầy?
+Người 1: Chúng ta có một quy trình 4 bước chuẩn tắc được minh họa ở slide tiếp theo!
+
+Slide 38: QUY TRÌNH 4 BƯỚC CHUYỂN ĐỔI CÂU SANG CNF
+Người 1: Ví dụ này minh họa 4 bước chuyển đổi câu B1,1 tương đương (P1,2 hoặc P2,1) về chuẩn CNF: Bước 1: Khử dấu tương đương bằng cách tách thành hai mệnh đề kéo theo. Bước 2: Khử dấu kéo theo bằng luật A suy ra B tương đương phủ định A hoặc B. Bước 3: Đẩy dấu phủ định vào trong bằng luật De Morgan. Bước 4: Phân phối phép Tuyển trên phép Hội. Kết quả: Thu được 3 mệnh đề CNF độc lập sẵn sàng nạp vào Ca Bê!
+Người 2: Bốn bước biến đổi rất logic và tuần tự, máy tính có thể tự động thực thi 100% đúng không thầy?
+Người 1: Chuẩn xác! Bất kỳ câu logic nào cũng luôn luôn đưa được về dạng CNF qua 4 bước này!
+
+Slide 39: HÌNH 7.13: THUẬT TOÁN PHÂN GIẢI PL-RESOLUTION
+Người 1: Hình 7.13 là mã giả thuật toán PL-Resolution dựa trên phương pháp chứng minh phản chứng. Quy trình 4 bước: 1. Chuyển toàn bộ Ca Bê sang chuẩn CNF; 2. Muốn chứng minh Ca Bê kéo theo an-pha, giả định ngược lại: Nạp thêm phủ định của an-pha vào Ca Bê; 3. Ghép cặp và phân giải liên tục các mệnh đề đối ngẫu; 4. Điều kiện dừng: Nếu sinh ra Mệnh đề rỗng thì có mâu thuẫn, trả về True; nếu không sinh thêm mệnh đề mới thì trả về False.
+Người 2: Thuật toán này có tính chất lý thuyết như thế nào thưa thầy?
+Người 1: Thuật toán đạt tính Lành mạnh Sound và Đầy đủ bác bỏ Refutation-Complete, chứng minh chân lý tuyệt đối!
+
+Slide 40: HÌNH 7.14: CÂY CHỨNG MINH PHÂN GIẢI TRONG WUMPUS
+Người 1: Hình 7.14 trên slide minh họa cây chứng minh phân giải thực tế trong thế giới Wumpus để bác bỏ giả thuyết có Hố tại [1, 2]. Ta nạp giả thiết phản chứng P1,2 vào Ca Bê. Mệnh đề P1,2 phân giải với (phủ định P1,2 hoặc B1,1) sinh ra B1,1. Sau đó B1,1 phân giải với dữ kiện quan sát phủ định B1,1, hai vế đối ngẫu triệt tiêu lẫn nhau sinh ra Mệnh đề Rỗng ô vuông ở gốc cây!
+Người 2: Mệnh đề Rỗng xuất hiện chứng tỏ giả thuyết có hố là sai, vậy ô [1, 2] an toàn tuyệt đối đúng không thầy?
+Người 1: Chính xác! Cây phân giải đã chứng minh ô [1, 2] an toàn bằng phương pháp phản chứng đẹp mắt!
+
+Slide 41: SO SÁNH ĐỐI ĐẦU: KIỂM TRA MÔ HÌNH VS. CHỨNG MINH ĐỊNH LÝ
+Người 1: Bảng so sánh này đối chiếu hai trường phái: TT-Entails duyệt bảng chân trị vét cạn toàn bộ không gian mô hình, đầu vào là biến logic tự do, hiệu năng bùng nổ tổ hợp O lớn của 2 mũ n. Ngược lại, PL-Resolution suy diễn đại số bằng phương pháp phản chứng, đầu vào là các câu đã chuẩn hóa CNF, triệt tiêu đối ngẫu thanh lịch và hiệu quả vượt trội cho các hệ thống phức tạp.
+Người 2: Có cách nào để tăng tốc độ suy luận lên mức tuyến tính O lớn của n không thưa thầy?
+Người 1: Có chứ! Đó chính là phát kiến Mệnh đề Horn ở slide tiếp theo!
+
+Slide 42: MỆNH ĐỀ HORN & ĐỘT PHÁ TÍNH TOÁN TUYẾN TÍNH O(N)
+Người 1: Phần này định nghĩa Mệnh đề Horn Horn Clauses: Là mệnh đề chứa TỐI ĐA 1 literal dương. Mệnh đề Xác định Definite Clause có đúng 1 literal dương, tương đương dạng luật kéo theo: Tiền đề hội lại suy ra Kết luận. Mệnh đề Đích Goal Clause có 0 literal dương, dùng để kiểm tra mâu thuẫn. Đột phá tính toán vĩ đại: Bài toán kéo theo logic trên tập mệnh đề Horn có thể giải quyết trong thời gian TUYẾN TÍNH O lớn của n theo kích thước Ca Bê!
+Người 2: Thời gian tuyến tính O lớn của n là nền tảng của các hệ chuyên gia và ngôn ngữ Prolog đúng không thầy?
+Người 1: Hoàn toàn chính xác! Nó biến việc suy luận logic thành một bài toán tính toán cực kỳ nhanh chóng!
+
+Slide 43: HÌNH 7.15: THUẬT TOÁN SUY DIỄN TIẾN (FORWARD CHAINING)
+Người 1: Hình 7.15 là mã giả thuật toán Suy diễn Tiến Forward Chaining PL-FC-Entails chạy trên tập mệnh đề xác định. Cấu trúc gồm: Mảng count đếm số tiền đề chưa thỏa của mỗi luật; mảng inferred đánh dấu ký hiệu đã suy ra; hàng đợi queue chứa các Sự thật Facts đã biết. Thuật toán lấy từng sự thật ra, giảm count của các luật liên quan. Khi count của luật nào về 0 thì kết luận của luật đó được kích hoạt và nạp vào hàng đợi.
+Người 2: Dòng thác suy luận cứ thế lan tỏa cho đến khi chạm tới câu truy vấn q đúng không thầy?
+Người 1: Đúng vậy! Và quá trình lan tỏa này được trực quan hóa tuyệt đẹp trên Đồ thị AND-OR ở slide tiếp theo!
+
+Slide 44: HÌNH 7.16: ĐỒ THỊ AND-OR & DÒNG CHẢY LAN TRUYỀN SUY LUẬN
+Người 1: Nhìn vào Hình 7.16 trên slide: Đỉnh tròn là ký hiệu mệnh đề, vòng cung là cổng AND đòi hỏi tất cả tiền đề nhánh con phải cùng được kích hoạt. Quá trình lan truyền 4 bước: Bước 1: Khởi điểm từ dữ kiện ban đầu A bằng True, B bằng True. Bước 2: Cổng AND của luật A và B suy ra L được kích hoạt, L nhận True. Bước 3: L kết hợp kích hoạt M nhận True. Bước 4: L kết hợp M kích hoạt P, và P kích hoạt câu truy vấn Q!
+Người 2: Đồ thị AND-OR giúp chúng ta hình dung trực quan dòng chảy chân lý lan truyền từ dữ kiện gốc đến đích!
+
+Slide 45: ĐỐI CHIẾU CHIẾN LƯỢC: SUY DIỄN TIẾN VS. SUY DIỄN LÙI
+Người 1: Ở đây, chúng ta so sánh hai chiến lược suy diễn: Suy diễn Tiến Forward Chaining là cơ chế Hướng dữ liệu Data-Driven, đi từ cảm biến suy ra mọi chân lý có thể có, tối ưu cho giám sát hệ thống và cập nhật bản đồ liên tục. Suy diễn Lùi Backward Chaining là cơ chế Hướng mục tiêu Query-Driven, bắt đầu từ câu hỏi truy vấn q, đệ quy lần ngược xuống tìm tiền đề thỏa mãn nó.
+Người 2: Suy diễn lùi tránh được việc tính toán thừa thãi những sự thật không liên quan đến mục tiêu đúng không thầy?
+Người 1: Rất chính xác! Tùy vào bài toán cần bao quát hay tập trung mà ta chọn chiến lược phù hợp!
+
+Slide 46: 7.6 BÀI TOÁN SAT - TRÁI TIM CỦA ĐỘ PHỨC TẠP TÍNH TOÁN
+Người 1: Tiếp theo, chúng ta tìm hiểu Bài toán SAT Boolean Satisfiability. Năm 1971, Định lý Cook-Levin lịch sử đã chứng minh SAT là bài toán đầu tiên thuộc lớp NP-đầy đủ NP-Complete. Mọi bài toán NP khác đều quy về SAT trong thời gian đa thức. Định nghĩa: Cho một câu logic dạng CNF, tìm phép gán chân trị làm cho toàn bộ câu nhận giá trị True, hoặc chứng minh là không thể thỏa mãn UNSAT.
+Người 2: Ngày nay các bộ giải SAT công nghiệp có thể giải quyết được bài toán lớn cỡ nào thưa thầy?
+Người 1: Các bộ giải SAT hiện đại có thể xử lý các bài toán thực tế chứa hàng triệu biến và hàng chục triệu mệnh đề trong thiết kế vi mạch bán dẫn!
+
+Slide 47: HÌNH 7.17: THUẬT TOÁN DPLL & 3 KỸ THUẬT CẮT TỈA
+Người 1: Hình 7.17 là mã giả thuật toán DPLL kiểm tra tính thỏa mãn SAT bằng tìm kiếm quay lui đệ quy kết hợp 3 kỹ thuật cắt tỉa tối thượng: 1. Kết thúc sớm Early Termination: Mệnh đề có literal True coi như xong, mệnh đề toàn literal False thì quay lui ngay. 2. Ký hiệu thuần Pure Symbol Heuristic: Biến chỉ xuất hiện dương hoặc âm thì gán ngay giá trị làm nó True. 3. Mệnh đề đơn Unit Clause Heuristic: Mệnh đề chỉ còn 1 literal chưa gán thì bắt buộc phải gán True, tạo phản ứng dây chuyền Unit Propagation.
+Người 2: Ba kỹ thuật cắt tỉa này giúp DPLL thu hẹp không gian tìm kiếm theo cấp số nhân đúng không thầy?
+Người 1: Đúng vậy! Và công nghệ giải SAT thế kỷ 21 còn tiến xa hơn với kiến trúc CDCL ở slide tiếp theo!
+
+Slide 48: KIẾN TRÚC CDCL CÔNG NGHIỆP & HIỆN TƯỢNG CHUYỂN PHA
+Người 1: Phần này trình bày 4 trụ cột của Kiến trúc CDCL Conflict-Driven Clause Learning: Học mệnh đề xung đột, Quay lui phi tuần tự nhảy cóc nhiều tầng, Heuristic chọn biến VSIDS, và Khởi động lại ngắt quãng Restarts. Ở biểu đồ bên phải, Hiện tượng Chuyển pha Phase Transition chỉ ra rằng: Tại tỷ lệ số mệnh đề trên số biến m trên n xấp xỉ 4.3 trong 3-SAT, độ khó tính toán bùng nổ lên cực đại!
+Người 2: Ở tỷ lệ thấp thì quá dễ tìm nghiệm, ở tỷ lệ cao thì quá nhiều ràng buộc dễ chứng minh vô nghiệm, chỉ có tại 4.3 là gian nan nhất đúng không thầy?
+Người 1: Phân tích rất sắc bén! Đó là phát hiện then chốt về mặt toán học thực nghiệm!
+
+Slide 49: 7.7 TÁC NHÂN ĐỘNG: BIẾN TRẠNG THÁI (FLUENTS) & VẤN ĐỀ KHUNG
+Người 1: trang này đưa tác nhân vào môi trường động theo thời gian. Biến trạng thái Fluents là các biến thay đổi theo thời gian, ví dụ vị trí L mũ t của x y. Biến phi thời gian Atemporal cố định vĩnh viễn như vị trí hố sâu Pxy. Thách thức lớn xuất hiện: Vấn đề Khung The Frame Problem, tức làm sao mô tả những gì KHÔNG THAY ĐỔI sau mỗi hành động. Giải pháp là Tiên đề trạng thái kế tiếp Successor-State Axioms: Một fluent đúng ở bước t cộng 1 khi hành động làm nó đúng hoặc nó đã đúng và không bị hành động nào phá hủy!
+Người 2: Nhờ tiên đề trạng thái kế tiếp, ta không cần phải viết tay hàng ngàn luật bảo toàn trạng thái đúng không thầy?
+Người 1: Chuẩn xác! Nó giải quyết trọn vẹn bài toán hóc búa của AI biểu tượng cổ điển!
+
+Slide 50: HÌNH 7.20: KIẾN TRÚC TÁC NHÂN LAI ĐA TẦNG (HYBRID AGENT)
+Người 1: Hình 7.20 mô tả mã giả chương trình Tác nhân Lai Hybrid-Wumpus-Agent kết hợp 3 tầng sức mạnh: Tầng 1: Suy luận logic Ca Bê để xác định ô an toàn, ô đã qua, khoanh vùng nguy hiểm. Tầng 2: Lập kế hoạch đường đi ngắn nhất bằng thuật toán tìm kiếm A sao từ Chương 3 xuyên qua các ô an toàn đã biết. Tầng 3: Chiến thuật phản xạ cơ hội: Thấy Glitter thì Grab vàng, khóa mục tiêu thì Shoot bắn tên, hoàn thành thì Climb trèo ra!
+Người 2: Sự kết hợp hoàn hảo giữa logic suy luận an toàn và tìm kiếm A sao tối ưu chi phí!
+
+Slide 51: TỔNG HỢP TRỌNG TÂM: TIẾN TRÌNH TIẾN HÓA CỦA SUY LUẬN LOGIC
+Người 1: Bảng này tổng hợp bức tranh toàn cảnh tiến trình tiến hóa của suy luận logic trong Chương 7: Bước 1: Tối ưu logic cơ bản bằng Mệnh đề Horn đạt thời gian tuyến tính O lớn của n với Suy diễn Tiến và Lùi. Bước 2: Chinh phục độ phức tạp NP của bài toán SAT bằng nghệ thuật cắt tỉa DPLL và bộ giải công nghiệp CDCL. Bước 3: Ứng dụng môi trường động, giải quyết vấn đề khung bằng biến trạng thái và hoàn thiện tác nhân lai đa tầng.
+Người 2: Một hành trình phát triển trí tuệ nhân tạo logic đầy tính thuyết phục và hoàn thiện!
+
+Slide 52: TÁC NHÂN LOGIC & TRẠNG THÁI NIỀM TIN: TỪ LOGIC MỆNH ĐỀ ĐẾN LOGIC VỊ TỪ
+Người 1: Phần này mở ra phần cuối của chương: Tác nhân Logic và Trạng thái Niềm tin, từ Logic Mệnh đề tiến bước sang Logic Vị từ Bậc 1. Chúng ta sẽ xem xét cách biểu diễn niềm tin xấp xỉ, lập kế hoạch bằng SAT, và phân tích giới hạn của logic mệnh đề.
+Người 2: Em rất tò mò xem tác nhân quản lý niềm tin như thế nào khi thế giới mở rộng ạ!
+Người 1: Chúng ta cùng khám phá Trạng thái niềm tin ở slide tiếp theo!
+
+Slide 53: TRẠNG THÁI NIỀM TIN (BELIEF STATES) TRONG THẾ GIỚI ĐỘNG
+Người 1: Phần này định nghĩa Trạng thái Niềm tin Belief States trong môi trường quan sát một phần: Tác nhân duy trì tập hợp các trạng thái thế giới khả dĩ phù hợp với toàn bộ lịch sử quan sát. Hạn chế biểu diễn chính xác: Kích thước công thức logic chứa toàn bộ lịch sử tăng tuyến tính, nhưng thời gian kiểm tra kéo theo logic lại bùng nổ hàm mũ. Vì vậy, ta cần các phương pháp xấp xỉ hiệu quả hơn cho thời gian thực.
+Người 2: Phương pháp xấp xỉ niềm tin phổ biến nhất là gì thưa thầy?
+Người 1: Đó chính là Kỹ thuật xấp xỉ 1-CNF được minh họa ở slide tiếp theo!
+
+Slide 54: HÌNH 7.21: BIỂU DIỄN TRẠNG THÁI NIỀM TIN 1-CNF
+Người 1: Hình 7.21 trên slide minh họa biểu diễn trạng thái niềm tin 1-CNF dưới dạng hình hộp xấp xỉ bảo thủ bao quanh trạng thái thực tế. 1-CNF là phép hội của các literal đơn lẻ: Biến nào chắc chắn đúng hoặc sai thì giữ lại, biến nào chưa rõ thì gán không xác định. Cách làm này tương tự như chiếc hộp bao quanh vật thể 3D trong đồ họa, hy sinh một chút chi tiết nhưng tính toán cập nhật niềm tin cực kỳ nhanh!
+Người 2: Giúp tác nhân ra quyết định trong tích tắc mà vẫn đảm bảo tính an toàn bảo thủ đúng không thầy?
+Người 1: Hoàn toàn chính xác! Đó là kỹ thuật xấp xỉ mẫu mực trong AI!
+
+Slide 55: HÌNH 7.22: THUẬT TOÁN LẬP KẾ HOẠCH SATPLAN
+Người 1: Hình 7.22 giới thiệu thuật toán lập kế hoạch SATPLAN: Biên dịch bài toán lập kế hoạch gồm trạng thái đầu, mục tiêu và tiên đề hành động thành bài toán SAT dạng CNF, rồi nạp vào Bộ giải SAT. Nếu bộ giải trả về lời giải, ta trích xuất các biến hành động True để tạo thành chuỗi kế hoạch hoàn hảo.
+Người 2: Biến bài toán lập kế hoạch hành động thành bài toán giải phương trình logic Boolean! Thật là một ý tưởng đột phá!
+Người 1: Chuẩn xác! SATPLAN là một trong những thuật toán lập kế hoạch nhanh nhất từng được chế tạo!
+
+Slide 56: ĐÁNH GIÁ GIỚI HẠN CỦA LOGIC MỆNH ĐỀ
+Người 1: trang này đánh giá giới hạn của Logic Mệnh đề: Ưu thế vững chắc: Cú pháp và ngữ nghĩa hoàn toàn hình thức, toán học chặt chẽ, nền tảng cho các bộ giải SAT. Giới hạn cực hạn mang tên Bùng nổ Biểu diễn: Thiếu Lượng từ và Đối tượng, không thể viết quy tắc tổng quát như mọi ô có gió thì kề hố. Lưới 4 nhân 4 cần hàng trăm biến, lưới 100 nhân 100 cần hàng triệu phương trình!
+Người 2: Con người nói một câu ngắn gọn mà máy tính mệnh đề phải viết hàng triệu phương trình thì quá cồng kềnh đúng không thầy?
+Người 1: Đúng vậy! Đó là lý do nhân loại bắt buộc phải bước lên nấc thang tiếp theo: Logic Vị từ Bậc 1!
+
+Slide 57: CẦU NỐI: KHỞI NGUYÊN CỦA LOGIC VỊ TỪ BẬC 1 (FOL)
+Người 1: Phần này là cầu nối lịch sử dẫn sang Logic Vị từ Bậc 1 First-Order Logic FOL. Nhu cầu cấp thiết là khắc phục sự cồng kềnh bằng ngôn ngữ biểu diễn bậc cao gồm: Đối tượng Objects như Wumpus, Agent, Hố sâu; Quan hệ Relations như Kề cạnh Adjacent, Có mùi Smelly; và Lượng từ Quantifiers chặt chẽ. Một câu FOL duy nhất thanh lịch có thể thay thế cho hàng triệu câu mệnh đề cồng kềnh!
+Người 2: Thầy có thể cho một ví dụ ngắn về cú pháp lượng từ của FOL không ạ?
+Người 1: Chúng ta hãy cùng chiêm ngưỡng cú pháp FOL ở slide tiếp theo!
+
+Slide 58: CÚ PHÁP LƯỢNG TỪ TRONG FOL
+Người 1: Tiếp theo, chúng ta tìm hiểu cú pháp lượng từ tuyệt mỹ của FOL: Lượng từ Với mọi Universal ký hiệu chữ A lộn ngược: Với mọi ô s1 và s2, nếu s1 có hố và s2 kề s1 thì s2 có gió mát! Lượng từ Tồn tại Existential ký hiệu chữ E quay ngược: Tồn tại một ô s chứa Wumpus! Chỉ với hai dòng ngắn ngủi, toàn bộ quy luật của hang Wumpus đã được tóm gọn hoàn hảo!
+Người 2: Quá thanh lịch và mạnh mẽ! Đây sẽ là nội dung trọng tâm của Chương 8 đúng không thầy?
+Người 1: Hoàn toàn chính xác! Chúng ta sẽ làm chủ FOL ở chương tiếp theo!
+
+Slide 59: TỔNG KẾT CHƯƠNG 7: BẢNG SO SÁNH THUẬT TOÁN
+Người 1: Bảng tổng kết này đối chiếu 6 thuật toán cốt lõi của Chương 7: TT-Entails kiểm tra mô hình vét cạn, Sound và Complete, thời gian hàm mũ. PL-Resolution chứng minh phản chứng CNF, Sound và Refutation-Complete. PL-FC-Entails suy diễn tiến trên mệnh đề Horn, thời gian tuyến tính O lớn của n. DPLL quay lui cắt tỉa 3 heuristics. WalkSAT tìm kiếm cục bộ ngẫu nhiên cực nhanh cho SAT lớn. SATPLAN biên dịch bài toán lập kế hoạch thành CNF.
+Người 2: Bảng này là bản đồ định hướng giúp chúng em chọn đúng thuật toán cho từng bài toán thực tế!
+
+Slide 60: BÀI TẬP CỦNG CỐ & THẢO LUẬN (150 PHÚT)
+Người 1: Phần này là hệ thống bài tập củng cố: Bài tập 1: Chuyển đổi câu (P hoặc Q) tương đương (R và S) sang dạng chuẩn CNF qua 4 bước. Bài tập 2: Dùng phân giải phản chứng chứng minh Ca Bê gồm A suy ra B, B suy ra C, và A kéo theo C. Bài tập 3: Dùng DPLL xác định tập mệnh đề là SAT hay UNSAT. Câu hỏi thảo luận: Trong kiến trúc Tác nhân Lai, vì sao ta kết hợp A sao để tìm đường thay vì viết thêm các luật logic suy luận đường đi?
+Người 2: Em xin trả lời câu thảo luận: Vì A sao chuyên trách tối ưu tìm đường trên đồ thị rất nhanh với hàm heuristic, còn logic chuyên trách chứng minh an toàn. Tách riêng hai nhiệm vụ giúp hệ thống vừa an toàn vừa đạt hiệu năng cao nhất ạ!
+Người 1: Rất xuất sắc! Câu trả lời hoàn toàn chính xác!
+
+Slide 61: TÀI LIỆU THAM KHẢO & HƯỚNG DẪN THỰC HÀNH
+Người 1: trang này tổng kết tài liệu học tập: Giáo trình kinh điển AIMA 4th Edition của Stuart Russell và Peter Norvig, Chapter 7. Giáo trình Trí tuệ Nhân tạo Đại học Đông Á. Thư viện Python aima-python với file logic.py chứa mã nguồn đầy đủ của TT-Entails, Resolution, DPLL và WalkSAT. Công cụ công nghiệp Z3 SMT SAT Solver của Microsoft Research. Buổi học 150 phút của chúng ta hôm nay đến đây là kết thúc. Hẹn gặp lại các em ở Chương 8 với Logic Vị từ Bậc 1!
+
