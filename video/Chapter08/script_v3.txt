@@ -1,0 +1,249 @@
+Slide 1: CHƯƠNG 08: LOGIC BẬC NHẤT
+Người 1: Chào mừng các em đến với Chương 8 của môn Trí tuệ nhân tạo, theo giáo trình AIMA tái bản lần thứ 4! Ở Chương 7, chúng ta đã thấy sức mạnh của Logic Mệnh đề qua thế giới Wumpus và các bộ giải SAT. Tuy nhiên, Logic Mệnh đề lại gặp điểm nghẽn chí mạng khi phải viết tay hàng ngàn câu rời rạc cho từng ô hay từng sự vật riêng lẻ.
+Người 2: Thưa thầy, vậy Chương 8 về Logic Bậc Nhất sẽ giúp AI viết được những quy luật tổng quát ngắn gọn thay vì phải liệt kê thủ công từng trường hợp một đúng không ạ?
+Người 1: Hoàn toàn chính xác! Logic Bậc Nhất, viết tắt là FOL, chính là ngôn ngữ biểu diễn thanh lịch và mạnh mẽ giúp AI mô tả đối tượng, mối quan hệ và quy luật phổ quát của thế giới gần như ngôn ngữ tự nhiên!
+
+Slide 2: KẾ HOẠCH & PHÂN BỔ BÀI GIẢNG (150 PHÚT)
+Người 1: Bài giảng Chương 8 được thiết kế cho thời lượng 150 phút, cấu trúc thành 4 module chuyên sâu cùng phần tổng kết cuối giờ: Module 1 trong 25 phút: Xem xét lại Biểu diễn Tri thức và Bản thể luận ở Mục 8.1. Module 2 trong 40 phút: Cú pháp và Ngữ nghĩa của Logic Bậc Nhất ở Mục 8.2. Module 3 trong 35 phút: Mô hình hóa và Biểu diễn Tri thức với FOL ở Mục 8.3. Module 4 trong 35 phút: Kỹ nghệ Tri thức và Ứng dụng Mạch Điện tử Số ở Mục 8.4. Và 15 phút Tổng kết với bài tập dịch câu, chẩn đoán lỗi cùng phần Hỏi đáp.
+Người 2: Mục tiêu chuẩn đầu ra CLO yêu cầu chúng em phải làm chủ những năng lực cốt lõi nào sau buổi học hôm nay thưa thầy?
+Người 1: Các em cần phân tích được các cam kết bản thể luận, nắm chắc cú pháp BNF và hai lượng từ Với mọi, Tồn tại, thành thạo mô hình hóa miền tri thức thực tế và áp dụng nhuần nhuyễn quy trình 7 bước kỹ nghệ tri thức!
+
+Slide 3: 8.1 XEM XÉT LẠI BIỂU DIỄN TRI THỨC
+Người 1: Mở đầu Mục 8.1, hãy nhìn vào khung The Problem phân tích hạn chế căn bản của Logic Mệnh đề: Thứ nhất, nó chỉ biểu diễn được các sự thật cô lập, nhị phân Đúng hoặc Sai. Thứ hai, nó gây bùng nổ tổ hợp: Chỉ để nói một câu đơn giản rằng mọi ô kề hố đều có gió, ta phải viết tay 16 câu riêng rẽ cho lưới 4 nhân 4, và hàng triệu câu nếu lưới mở rộng. Thứ ba, nó hoàn toàn thiếu năng lực diễn đạt khái niệm khái quát về Đối tượng và Mối quan hệ.
+Người 2: Vậy khung The Solution bên dưới đưa ra hướng giải quyết như thế nào ạ?
+Người 1: Chúng ta cần một ngôn ngữ mới kết hợp hoàn hảo hai thế mạnh: Giữ lại tính toán học chặt chẽ, không nhập nhằng của Logic Mệnh đề, đồng thời tiếp thu khả năng biểu đạt phong phú, bao quát đối tượng và quan hệ từ Ngôn ngữ Tự nhiên!
+
+Slide 4: SO SÁNH NGÔN NGỮ TỰ NHIÊN VS NGÔN NGỮ HÌNH THỨC
+Người 1: Bảng đối chiếu này đặt hai thái cực lên bàn cân. Ở cột trái, Ngôn ngữ Tự nhiên như Tiếng Việt hay Tiếng Anh có sức biểu đạt cực kỳ mạnh mẽ, nói được về mọi sự vật và quan hệ. Nhưng nó mang nhược điểm chí tử đối với AI: Tính nhập nhằng (Ambiguity) và phụ thuộc nặng nề vào ngữ cảnh (Context-dependent), khiến máy tính không thể suy luận toán học chính xác.
+Người 2: Còn Ngôn ngữ Hình thức ở cột phải thì khắc phục nhược điểm đó bằng cách nào thưa thầy?
+Người 1: Ngôn ngữ Hình thức sở hữu cú pháp và ngữ nghĩa toán học rành mạch, hoàn toàn không có yếu tố nhập nhằng. Nhờ vậy, nó cho phép chúng ta xây dựng các thuật toán chứng minh tự động và bảo toàn chân lý tuyệt đối!
+
+Slide 5: HAI KHÍA CẠNH CAM KẾT CỦA NGÔN NGỮ BIỂU DIỄN
+Người 1: Để phân loại bất kỳ ngôn ngữ biểu diễn tri thức nào trong AI, chúng ta dựa vào hai khía cạnh cam kết nền tảng. Khía cạnh 1 là Cam kết Bản thể luận (Ontological Commitment), trả lời câu hỏi: Ngôn ngữ quan niệm thế giới được cấu thành từ những gì? Logic Mệnh đề xem thế giới chỉ gồm các Sự thật; Logic Bậc Nhất xem thế giới gồm Đối tượng và Quan hệ; còn Logic Thời gian bổ sung thêm dòng thời gian.
+Người 2: Vậy Cam kết Nhận thức luận (Epistemological Commitment) ở cột bên phải xét về điều gì thưa thầy?
+Người 1: Nó trả lời câu hỏi tác nhân có thể có trạng thái niềm tin nào về các sự thật đó! Với Logic Mệnh đề và Logic Bậc Nhất, tác nhân chỉ có 3 trạng thái rạch ròi: Đúng, Sai, hoặc Chưa biết. Riêng Lý thuyết Xác suất mở rộng niềm tin thành mức độ tin tưởng liên tục trong đoạn từ 0 đến 1!
+
+Slide 6: HÌNH 8.1: BẢNG CAM KẾT BẢN THỂ LUẬN & NHẬN THỨC LUẬN
+Người 1: Bảng Hình 8.1 trích từ giáo trình AIMA hệ thống hóa trực quan bốn ngôn ngữ hình thức dựa trên hai cột cam kết vừa học. Hàng đầu là Logic Mệnh đề: Bản thể luận là các sự thật, nhận thức luận là Đúng, Sai hoặc Chưa biết. Hàng thứ hai là Logic Bậc Nhất: Nâng tầm bản thể luận lên Đối tượng và Quan hệ, giữ nguyên 3 trạng thái niềm tin.
+Người 2: Còn hai hàng cuối về Logic Thời gian và Lý thuyết Xác suất thì khác biệt ở điểm nào ạ?
+Người 1: Logic Thời gian thêm yếu tố thời gian vào bản thể luận cùng 3 trạng thái niềm tin; còn Lý thuyết Xác suất giữ bản thể luận là các sự thật nhưng nâng cấp nhận thức luận thành độ tin cậy liên tục trên đoạn từ 0 đến 1!
+
+Slide 7: BẢN THỂ LUẬN CỦA LOGIC BẬC NHẤT (FOL)
+Người 1: Sơ đồ phân rã này cho thấy FOL mô hình hóa thế giới qua đúng 3 thành tố cốt lõi. Thứ nhất là Đối tượng (Objects): Các thực thể riêng biệt như con người, ngôi nhà, con số 1, 2, 3, ô cờ, màu sắc, vua John hay quái vật Wumpus. Thứ hai là Quan hệ (Relations), chia làm quan hệ nhiều ngôi như Brother, Adjacent, Lớn hơn, và quan hệ một ngôi tức Thuộc tính như Red, Round, King.
+Người 2: Thành tố thứ ba là Hàm (Functions) khác gì với Quan hệ thông thường thưa thầy?
+Người 1: Hàm là một dạng quan hệ chức năng đặc biệt chỉ ánh xạ tới đúng một đối tượng kết quả duy nhất! Chẳng hạn LeftLeg(x) trả về cái chân trái của x, Mother(x) trả về mẹ của x, hay phép cộng x cộng y trả về một con số; trong khi Vị từ Quan hệ thì trả về giá trị Đúng hoặc Sai!
+
+Slide 8: HÌNH 8.2: MỘT MÔ HÌNH THẾ GIỚI TRONG LOGIC BẬC NHẤT
+Người 1: Hãy quan sát Hình 8.2 minh họa một mô hình thế giới cụ thể của FOL gồm 5 đối tượng: Vua John (chữ J), Richard (chữ R), chiếc Vương miện, Chân trái của John và Chân trái của Richard. Các đường tròn và mũi tên biểu diễn quan hệ: Tập hợp person bao quanh cả R và J, thuộc tính king gắn riêng cho J, quan hệ on head nối từ chiếc vương miện tới J.
+Người 2: Em thấy giữa hai nhân vật R và J có hai mũi tên brother chỉ hai chiều qua lại, còn ở chân có mũi tên left leg chỉ xuống hai vòng tròn nhỏ đúng không thầy?
+Người 1: Đúng vậy! Quan hệ hai ngôi brother là đối xứng giữa Richard và John nên có 2 mũi tên hai chiều; còn hàm left leg ánh xạ duy nhất từ mỗi người xuống đối tượng chân trái tương ứng của họ!
+
+Slide 9: LOGIC BẬC NHẤT VS LOGIC BẬC CAO
+Người 1: Sơ đồ hai thẻ này giải đáp câu hỏi kinh điển: Tại sao lại gọi là Logic Bậc Nhất? Bởi vì trong FOL, các biến số và lượng từ Với mọi, Tồn tại CHỈ được phép định lượng trên các Đối tượng. Ví dụ ta viết: Với mọi x, Person(x) suy ra Mortal(x), tức mọi người đều phải chết.
+Người 2: Vậy Logic Bậc Cao (Higher-Order Logic) ở khung bên phải làm được điều gì vượt trội hơn ạ?
+Người 1: Logic Bậc Cao cho phép biến và lượng từ định lượng trực tiếp lên chính các Vị từ và Quan hệ, ví dụ định nghĩa tính chất Bắc cầu cho mọi quan hệ R như công thức trên màn hình! Tuy biểu đạt cực mạnh, Logic Bậc Cao lại không đầy đủ về thuật toán chứng minh tự động, nên AI chọn FOL làm điểm cân bằng vàng!
+
+Slide 10: 8.2 CÚ PHÁP CỦA LOGIC BẬC NHẤT: CÁC KÝ HIỆU CƠ BẢN
+Người 1: Bước sang Mục 8.2, chúng ta làm quen với 7 khối ký hiệu tạo nên bảng chữ cái cú pháp của FOL: Một là Hằng (Constant symbols) chỉ tên riêng đối tượng như John, Richard, Paris, số 2. Hai là Biến (Variables) đại diện đối tượng chưa xác định như x, y, z, a, b. Ba là Vị từ (Predicate symbols) đặt tên quan hệ như Brother, King, dấu lớn hơn. Bốn là Hàm (Function symbols) như LeftLeg, Mother, dấu cộng.
+Người 2: Ngoài bốn nhóm ký hiệu tên gọi đó, ba thẻ ở hàng dưới gồm những thành phần nào thưa thầy?
+Người 1: Đó là năm Liên từ logic quen thuộc từ Chương 7 gồm Phủ định, Hội, Tuyển, Kéo theo và Tương đương; ký hiệu Đẳng thức dấu bằng; và hai Lượng từ toán học là Với mọi chữ A lộn ngược và Tồn tại chữ E quay ngược!
+
+Slide 11: HÌNH 8.3: NGỮ PHÁP BNF CỦA LOGIC BẬC NHẤT CÓ ĐẲNG THỨC
+Người 1: Hình 8.3 định nghĩa đầy đủ ngữ pháp Backus-Naur, viết tắt là BNF, cho toàn bộ ngôn ngữ Logic Bậc Nhất có Đẳng thức. Quy tắc đi từ trên xuống: Một Câu (Sentence) là Câu nguyên tử hoặc Câu phức hợp. Câu nguyên tử được tạo từ Vị từ áp dụng lên danh sách Thuật ngữ (Term), hoặc là phép so sánh bằng giữa hai Term.
+Người 2: Còn phần Thuật ngữ (Term) và Thứ tự ưu tiên toán tử ở dòng dưới cùng được quy định ra sao ạ?
+Người 1: Term có cấu trúc đệ quy rất đẹp: Term là Hằng, Biến, hoặc một Hàm áp dụng lên các Term con! Và dòng cuối chốt thứ tự ưu tiên từ cao xuống thấp: Cao nhất là Phủ định, tiếp theo là Dấu bằng, rồi đến phép Hội, phép Tuyển, phép Kéo theo và cuối cùng là Tương đương!
+
+Slide 12: KHÁI NIỆM THUẬT NGỮ (TERMS) & CÂU NGUYÊN TỬ
+Người 1: Hai mảnh ghép này làm rõ sự phân biệt sống còn giữa Thuật ngữ và Câu Nguyên tử. Bên trái, Thuật ngữ (Term) là biểu thức tham chiếu đối tượng: Nó có thể là Hằng, Biến, hoặc Hàm lồng ghép như LeftLeg(Richard) hay Mother(LeftLeg(John)). Ý nghĩa cốt lõi của Term là luôn luôn đại diện cho một Đối tượng chứ không có giá trị Đúng hay Sai.
+Người 2: Còn Câu Nguyên tử (Atomic Sentence) ở mảnh ghép bên phải thì sao ạ?
+Người 1: Câu Nguyên tử khẳng định một sự thật bằng cách gắn một Vị từ lên các Term hoặc đặt dấu bằng giữa hai Term, ví dụ Brother(Richard, John) hay Married(Father(John), Mother(John)). Khác với Term, mọi câu nguyên tử bắt buộc phải nhận giá trị chân lý Đúng hoặc Sai!
+
+Slide 13: CÂU PHỨC HỢP TRONG LOGIC BẬC NHẤT
+Người 1: Khi nối các câu nguyên tử lại bằng năm liên từ logic là Phủ định, Hội, Tuyển, Kéo theo và Tương đương, ta tạo thành Câu Phức hợp (Complex Sentences). Hãy xem ba ví dụ minh họa trên màn hình: Câu một, 'Anh trai của Richard là Vua John', được dịch thành Brother(Richard, John) VÀ King(John).
+Người 2: Hai câu tiếp theo sử dụng phép kéo theo và phép bằng như thế nào thưa thầy?
+Người 1: Câu hai, 'Nếu Richard là vua thì John không phải là vua', dùng phép suy ra và phủ định: King(Richard) suy ra Phủ định của King(John). Còn câu ba, 'John và Richard có cùng một người mẹ', dùng đẳng thức cực kỳ gọn ghẽ: Mother(John) bằng Mother(Richard)!
+
+Slide 14: SỨC MẠNH ĐẠI DIỆN: LƯỢNG TỪ PHỔ QUÁT
+Người 1: Để tránh viết lặp đi lặp lại từng đối tượng, FOL trang bị vũ khí đầu tiên: Lượng từ Phổ quát, ký hiệu chữ A lộn ngược, đọc là 'Với mọi...'. Với cú pháp 'Với mọi x, P(x)', chúng ta có thể khẳng định một tính chất bao trùm toàn bộ miền đối tượng mà không cần liệt kê từng cái tên.
+Người 2: Trong Khung Ngữ nghĩa Hình thức màu xanh, bản chất toán học của lượng từ Với mọi được định nghĩa như thế nào ạ?
+Người 1: Câu 'Với mọi x, P(x)' Đúng trong mô hình m khi và chỉ khi P(x) Đúng với mọi phép gán biến x vào bất kỳ đối tượng nào! Nói cách khác, lượng từ Với mọi thực chất tương đương với một phép Hội AND vô hạn: P(Obj1) VÀ P(Obj2) VÀ P(Obj3) kéo dài trên toàn bộ miền!
+
+Slide 15: CẢNH BÁO TỐI QUAN TRỌNG: LƯỢNG TỪ VỚI MỌI LUÔN ĐI VỚI PHÉP SUY RA
+Người 1: Đây là cảnh báo tối quan trọng bậc nhất của Chương 8: Lượng từ Với mọi phải luôn đi liền với phép Kéo theo! Bên trái dấu tích xanh NÊN LÀM là quy tắc vàng: Với mọi x, King(x) suy ra Person(x), đọc là mọi đối tượng x, nếu x là vị vua thì x là con người.
+Người 2: Nếu em lỡ viết nhầm dấu VÀ ở bên phải KHÔNG NÊN LÀM: Với mọi x, King(x) VÀ Person(x), thì sai lệch ở chỗ nào thưa thầy?
+Người 1: Câu sai đó khẳng định mọi thứ trong vũ trụ đều vừa là vua vừa là người! Kể cả hòn đá hay cái bàn cũng bị ép phải làm vua! Chỉ cần một hòn đá không phải là vua, toàn bộ câu nhận giá trị False ngay lập tức! Vì thế tuyệt đối phải dùng phép Kéo theo bên trong lượng từ Với mọi!
+
+Slide 16: LOGIC BẬC NHẤT (FOL): KHÁI NIỆM NÂNG CAO & ỨNG DỤNG
+Người 1: Sau khi làm chủ nền tảng cú pháp cơ bản và lượng từ phổ quát, chúng ta bước vào chặng tiếp theo: Khám phá các khái niệm nâng cao và ứng dụng của Logic Bậc Nhất! Sơ đồ bánh răng kết nối cho thấy các mảnh ghép đang khớp chặt với nhau: Từ Lượng từ Tồn tại, Lượng từ lồng nhau, tới Đẳng thức và Kỹ nghệ tri thức.
+Người 2: Vậy ngay sau đây chúng ta sẽ tìm hiểu chi tiết về Lượng từ Tồn tại và các quy tắc bẫy khi kết hợp lượng từ đúng không thầy?
+Người 1: Đúng vậy! Chúng ta hãy cùng mổ xẻ bản chất của lượng từ thứ hai ngay bây giờ!
+
+Slide 17: BẢN CHẤT CỦA LƯỢNG TỪ TỒN TẠI
+Người 1: Lượng từ thứ hai là Lượng từ Tồn tại, ký hiệu chữ E quay ngược, đọc là 'Tồn tại...' hoặc 'Có ít nhất một...'. Về ngữ nghĩa, câu 'Tồn tại x, P(x)' tương đương phép Tuyển OR mở rộng: P(Obj1) HOẶC P(Obj2) HOẶC P(Obj3)... tức chỉ cần ít nhất một đối tượng thỏa mãn! Bên trái là Quy tắc Vàng: Lượng từ Tồn tại luôn đi liền với phép VÀ: Tồn tại x, Crown(x) VÀ OnHead(x, John).
+Người 2: Còn bên phải cảnh báo Lỗi Sai Tai Hại nếu dùng phép Kéo theo với Tồn tại thì sẽ dẫn tới điều gì thưa thầy?
+Người 1: Nếu viết 'Tồn tại x, Crown(x) suy ra OnHead(x, John)', nhớ lại phép suy ra A kéo theo B luôn ĐÚNG khi vế trước A Sai! Lúc đó, chỉ cần trong phòng có một con mèo hay một củ khoai không phải vương miện, Crown(x) bị False, lập tức kéo toàn bộ câu thành True một cách vô nghĩa ngay cả khi John không đội vương miện!
+
+Slide 18: LƯỢNG TỪ LỒNG NHAU (NESTED QUANTIFIERS) & BÀI TOÁN THỨ TỰ
+Người 1: Khi đặt nhiều lượng từ trong cùng một câu, quy tắc cốt lõi là: Các lượng từ cùng loại được hoán vị tự do, nhưng hai lượng từ khác loại thì TUYỆT ĐỐI KHÔNG THỂ hoán vị! Hãy xét vị từ Loves(x, y) nghĩa là x yêu y. Ở bên trái, Với mọi đứng trước Tồn tại: Với mọi x, tồn tại y sao cho Loves(x, y) — nghĩa là mỗi người đều yêu một ai đó, mỗi người có một đối tượng riêng.
+Người 2: Thế còn ở bên phải khi ta đảo ngược cho Tồn tại đứng trước Với mọi thì ý nghĩa thay đổi ra sao ạ?
+Người 1: Khi viết Tồn tại y, với mọi x sao cho Loves(x, y), ý nghĩa biến thành: Tồn tại một người đặc biệt duy nhất mà tất cả mọi người trong thế giới đều yêu mến! Hình ảnh trái tim khổng lồ ở giữa cho thấy sự khác biệt một trời một vực khi đảo thứ tự lượng từ!
+
+Slide 19: MỐI LIÊN HỆ ĐỐI NGẪU GIỮA VỚI MỌI VÀ TỒN TẠI (ĐỊNH LÝ DE MORGAN)
+Người 1: Bốn khung biểu thức này trình bày mối liên hệ đối ngẫu De Morgan giữa hai lượng từ thông qua phép phủ định. Khung trên trái: Mọi người đều thích kem (Với mọi x, P(x)) tương đương với Không tồn tại ai không thích kem. Khung trên phải: Mọi người đều không thích đau ốm (Với mọi x, Phủ định P(x)) tương đương với Không có ai thích đau ốm.
+Người 2: Hai khung bên dưới dành cho Lượng từ Tồn tại cũng tuân theo quy luật đẩy dấu phủ định y hệt đúng không thầy?
+Người 1: Chính xác! Có ai đó thích toán tương đương Không phải tất cả mọi người đều ghét toán; và Có ai đó không đeo kính tương đương Không phải tất cả mọi người đều đeo kính. Mỗi khi đẩy dấu phủ định đi qua lượng từ, Với mọi biến thành Tồn tại và ngược lại!
+
+Slide 20: PHÉP ĐẲNG THỨC (=) TRONG LOGIC BẬC NHẤT
+Người 1: Phép Đẳng thức Term1 bằng Term2 khẳng định rằng hai thuật ngữ khác nhau thực chất cùng trỏ tới MỘT đối tượng duy nhất trong thế giới. Ba cột ở đây minh họa ba ứng dụng thiết yếu của dấu bằng. Cột trái khẳng định đồng nhất: Mother(x) bằng y tương đương Female(y) VÀ Parent(y, x), tức mẹ là cha mẹ nữ duy nhất. Cột giữa định nghĩa sự phân biệt: x khác y chính là Phủ định của x bằng y.
+Người 2: Còn cột bên phải dùng dấu bằng để định nghĩa số lượng chính xác 'Vua John chỉ có đúng hai người em trai' như thế nào ạ?
+Người 1: Rất chặt chẽ! Ta nói tồn tại x và y đều là em trai của John, đồng thời x khác y để bảo đảm có ít nhất hai người khác nhau; sau đó khóa lại bằng câu: Với mọi z, nếu z là em trai của John thì z bắt buộc phải bằng x HOẶC bằng y!
+
+Slide 21: VẬN HÀNH FOL: CƠ CHẾ TELL & ASK
+Người 1: Sơ đồ trung tâm này mô tả cách Tác nhân (Agent) giao tiếp với Cơ sở tri thức Ca Bê (KB) thông qua hai thao tác TELL và ASK trong FOL. Ở mũi tên trên, lệnh TELL đưa tri thức vào Ca Bê: Ta có thể khẳng định sự kiện cụ thể như TELL(KB, King(John)), hoặc nạp luật suy diễn tổng quát như TELL(KB, Với mọi x, King(x) suy ra Person(x)).
+Người 2: Khi Agent đặt câu hỏi bằng lệnh ASK thì kết quả trả về có gì khác biệt giữa truy vấn tĩnh và truy vấn có biến thưa thầy?
+Người 1: Nếu là truy vấn tĩnh như ASK(KB, King(John)), Ca Bê chỉ trả về Đúng (True). Nhưng nếu là truy vấn chứa biến như ASK(KB, Tồn tại x, Person(x)), bộ suy luận phải trả về một Danh sách ràng buộc gọi là Phép thế thê-ta bằng {x gạch chéo John}, chỉ rõ biến x nhận đối tượng nào để câu thành sự thật!
+
+Slide 22: MIỀN QUAN HỆ GIA ĐÌNH (THE KINSHIP DOMAIN)
+Người 1: Chúng ta cùng áp dụng FOL để tiên đề hóa Miền Quan hệ Gia đình ở hai cột trên màn hình. Ở cột trái là Thành phần Kiến tạo gồm các vị từ giới tính Male(x), Female(x), các vị từ trực hệ Parent(x, y), Child(x, y), cùng hai hàm trả về đối tượng duy nhất là Mother(x) và Father(x).
+Người 2: Cột bên phải mã hóa bốn nhóm tiên đề cho Mẹ, Cha, Con cái, Anh chị em ruột và Tổ tiên có điểm gì cần chú ý đặc biệt không ạ?
+Người 1: Chú ý hai điểm cực hay: Một là ở tiên đề Anh chị em ruột Sibling(x, y), ta bắt buộc phải thêm điều kiện x khác y để máy không suy ra một người là anh em ruột của chính mình! Hai là tiên đề Tổ tiên Ancestor(a, x) được viết bằng phép đệ quy tuyệt đẹp: a là cha mẹ của x, HOẶC tồn tại người trung gian z sao cho a là cha mẹ của z VÀ z là tổ tiên của x!
+
+Slide 23: TIÊN ĐỀ PEANO: ĐỊNH NGHĨA SỐ HỌC BẰNG FOL
+Người 1: Bậc thang vô tận này minh họa công trình vĩ đại năm 1889 của nhà toán học Giuseppe Peano: Toàn bộ hệ thống số tự nhiên và phép cộng đều có thể định nghĩa hoàn chỉnh trong FOL chỉ với hằng số 0 và hàm kế vị s(n) bằng n cộng 1. Theo đó, 1 là s(0), 2 là s(s(0)). Bốn tiên đề đầu xác lập nền tảng: NatNum(0); kế vị của số tự nhiên là số tự nhiên; 0 không phải kế vị của số nào; và hai số có cùng số kế vị thì bằng nhau.
+Người 2: Còn tiên đề thứ năm định nghĩa phép cộng đệ quy hoạt động như thế nào thưa thầy?
+Người 1: Vô cùng tao nhã với hai dòng: Cộng với 0 giữ nguyên giá trị, tức 0 cộng n bằng n; và với số kế vị, s(m) cộng n bằng s(m cộng n). Chỉ bấy nhiêu tiên đề là đủ để máy tính thực hiện phép cộng mọi số tự nhiên!
+
+Slide 24: LÝ THUYẾT TẬP HỢP (SETS) & CẤU TRÚC DANH SÁCH (LISTS)
+Người 1: Bên cạnh số học, hai cột ở đây chứng minh FOL diễn đạt trọn vẹn các cấu trúc dữ liệu nền tảng của Khoa học Máy tính. Bên trái là Lý thuyết Tập hợp với bốn tiên đề chuẩn: Tiên đề rỗng khẳng định không tồn tại phần tử nào thuộc tập rỗng; Tính đồng nhất phần tử Extensionality; Định nghĩa Tập con Subset; và Giao của hai tập hợp Intersection.
+Người 2: Còn bên phải biểu diễn Danh sách Lisp (Lists) khác gì so với Tập hợp thưa thầy?
+Người 1: Danh sách thì có thứ tự và cho phép phần tử lặp lại! Ta dùng hằng số danh sách rỗng Nil, toán tử Cons(x, l) để nối phần tử x vào đầu danh sách l, hàm Head hay Car để trích xuất phần tử đầu x, và hàm Tail hay Cdr để lấy phần đuôi danh sách l còn lại!
+
+Slide 25: KHÔNG GIAN MÔ HÌNH: CÁC MÔ HÌNH KHẢ DĨ
+Người 1: Hai khung hình kinh điển Figure 8.4 và Figure 8.5 giúp các em hình dung sự bùng nổ của Không gian Mô hình trong FOL. Nhìn sang Figure 8.4 bên trái: Chỉ với một ngôn ngữ có 2 hằng số là R và J, nếu không có thêm ràng buộc nào, ta đã có hai kịch bản mô hình khác nhau: R và J có thể cùng trỏ về một đối tượng duy nhất, hoặc trỏ về hai đối tượng phân biệt.
+Người 2: Còn Figure 8.5 bên phải minh họa điều gì khi ta thêm một ký hiệu quan hệ nhị phân giữa 2 đối tượng ạ?
+Người 1: Khi bổ sung chỉ một quan hệ nhị phân trên 2 đối tượng đó, số lượng mô hình tăng vọt theo các cách điền mũi tên khác nhau: Có thể chỉ có mũi tên một chiều từ trái sang phải, hai chiều qua lại giữa hai đối tượng, có thêm vòng tự trỏ vào chính mình, hoặc không có mũi tên nào cả! Thế giới FOL phong phú hơn Logic Mệnh đề gấp bội!
+
+Slide 26: ĐỐI CHIẾU NGỮ NGHĨA: CƠ SỞ DỮ LIỆU VS FOL CHUẨN
+Người 1: Bảng so sánh hai cột này chỉ ra sự khác biệt cốt tử giữa Hệ quản trị Cơ sở Dữ liệu DBMS ở bên trái và FOL Chuẩn ở bên phải. Để tăng tốc truy vấn, Cơ sở dữ liệu áp dụng 3 giả định thu hẹp: Một là Tên duy nhất (Unique-Names), mỗi hằng số chắc chắn trỏ tới một đối tượng riêng biệt như John khác Richard. Hai là Thế giới Đóng (Closed-World), mọi câu nguyên tử không có trong bảng dữ liệu đều mặc nhiên là SAI. Ba là Bao đóng Miền (Domain Closure), vũ trụ chỉ gồm đúng các đối tượng được đặt tên trong CSDL.
+Người 2: Thế còn Ngữ nghĩa FOL Chuẩn ở bên phải thì xử lý những điều chưa được ghi nhận như thế nào thưa thầy?
+Người 1: FOL Chuẩn đi theo Giả định Thế giới Mở (Open-World Assumption) và KHÔNG áp dụng cả ba giả định thu hẹp trên! Những gì chưa biết thì hệ thống trung thực coi là Chưa biết chứ không tự ý quy chụp là Sai, nhờ vậy đạt năng lực suy diễn tổng quát và sâu sắc hơn!
+
+Slide 27: KỸ NGHỆ TRI THỨC & LOGIC BẬC NHẤT
+Người 1: Bây giờ chúng ta chính thức chuyển sang Mục 8.4: Kỹ nghệ Tri thức và Logic Bậc Nhất! Hình ảnh bộ não kết hợp giữa bánh răng cơ khí và vi mạch bán dẫn báo hiệu hành trình thú vị từ Khung lý thuyết 7 Bước tiến thẳng tới Ứng dụng thực tế: Tự động xác minh và chẩn đoán lỗi Mạch Điện tử Số!
+Người 2: Như vậy từ đây chúng ta sẽ học cách làm việc của một Kỹ sư Tri thức thực thụ đúng không thầy?
+Người 1: Chính xác! Chúng ta hãy cùng khám phá chi tiết quy trình 7 bước chuẩn mực ngay sau đây!
+
+Slide 28: QUY TRÌNH CHUẨN MỰC: KỸ NGHỆ TRI THỨC FOL
+Người 1: Sơ đồ dải ruy-băng 7 bước này định nghĩa công việc của Kỹ nghệ Tri thức: Quá trình điều tra một miền bài toán thực tế, trừu tượng hóa các khái niệm và xây dựng một Cơ sở tri thức FOL hoàn chỉnh. Các bước nối tiếp gồm: Bước 1 Xác định nhiệm vụ và phạm vi; Bước 2 Thu thập tri thức chuyên gia; Bước 3 Lựa chọn từ vựng và Bản thể luận.
+Người 2: Từ Bước 4 đến Bước 7 tiếp theo diễn ra như thế nào thưa thầy?
+Người 1: Bước 4 là Mã hóa tri thức chung thành các Tiên đề; Bước 5 là Mã hóa thực thể cụ thể của bài toán; Bước 6 là Đặt truy vấn và suy luận; và Bước 7 là Gỡ lỗi, đánh giá độ chính xác của Cơ sở tri thức!
+
+Slide 29: KHỞI TẠO CƠ SỞ TRI THỨC: NHIỆM VỤ & DỮ LIỆU
+Người 1: Hãy đi sâu vào hai bước khởi tạo đầu tiên. Ở Bước 1 Xác định Nhiệm vụ: Tương tự phân tích PEAS cho tác nhân, ta phải chốt rõ Cơ sở tri thức cần trả lời những loại câu hỏi nào và giới hạn phạm vi bài toán, ví dụ hệ thống chỉ mô phỏng hoạt động hay phải chẩn đoán lỗi.
+Người 2: Còn ở Bước 2 Thu thập Tri thức thì Kỹ sư Tri thức làm việc với nguồn thông tin nào ạ?
+Người 1: Ta phỏng vấn chuyên gia miền nghiệp vụ (Domain Experts) để trích xuất tri thức thực tế (Knowledge Acquisition). Lưu ý ở giai đoạn thô này, tri thức mới chỉ nằm dưới dạng ngôn ngữ tự nhiên, sơ đồ và tài liệu kỹ thuật chứ chưa được hình thức hóa thành công thức logic!
+
+Slide 30: BƯỚC 3: THIẾT KẾ TỪ VỰNG & BẢN THỂ LUẬN (ONTOLOGY)
+Người 1: Bước 3 là trái tim sáng tạo của Kỹ sư Tri thức: Thiết kế Từ vựng và Bản thể luận (Ontology), tức xây dựng một lý thuyết hình thức về các thực thể tồn tại trong miền bài toán và mối quan hệ giữa chúng. Nhìn vào sơ đồ Quyết định Thiết kế Khái niệm tỏa ra 3 nhánh, Kỹ sư phải quyết định rạch ròi ba lựa chọn.
+Người 2: Ba lựa chọn thiết kế đó cụ thể như thế nào thưa thầy?
+Người 1: Nhánh 1 chọn Đối tượng cho các thực thể độc lập, ví dụ cổng logic X1. Nhánh 2 chọn Hàm cho thuộc tính trả về một giá trị duy nhất, ví dụ Type(X1) bằng XOR. Và Nhánh 3 chọn Vị từ cho các quan hệ mang giá trị Đúng hoặc Sai, ví dụ Connected(t1, t2) để mô tả dây nối!
+
+Slide 31: CHUYỂN HÓA TRI THỨC: TỪ TỔNG QUÁT ĐẾN CỤ THỂ
+Người 1: Bây giờ là quá trình chuyển hóa tri thức thành câu logic qua Bước 4 và Bước 5. Ở khung màu xanh trên là Bước 4: Mã hóa Tiên đề Chung (General Axioms) — viết các quy luật logic tổng quát chi phối toàn bộ miền bài toán và áp dụng cho mọi trường hợp, chẳng hạn quy luật hoạt động của cổng AND hay quy luật truyền tín hiệu trên dây dẫn.
+Người 2: Vậy khung màu vàng cam bên dưới về Bước 5 khác với Bước 4 ở điểm nào thưa thầy?
+Người 1: Bước 5 là Mã hóa Dữ kiện Cụ thể (Specific Instance): Khai báo các sự thật về đối tượng bài toán cụ thể đang cần giải quyết! Chẳng hạn với mạch C1, ta khai báo mạch này có bao nhiêu cổng và chân nào được hàn nối với chân nào!
+
+Slide 32: BƯỚC 6 & 7: VÒNG LẶP TRUY VẤN SUY LUẬN VÀ GỠ LỖI
+Người 1: Vòng lặp vô cực trên màn hình biểu diễn sự phối hợp khép kín giữa Bước 6 và Bước 7. Ở vòng bên trái là Bước 6 Truy vấn (Pose Queries): Ta dùng thuật toán suy luận FOL để trả lời câu hỏi qua lệnh ASK(KB, ...). Lợi ích lớn nhất như hộp xanh góc phải nhấn mạnh là tránh hoàn toàn việc phải viết mã thuật toán xử lý thủ công!
+Người 2: Và nếu câu trả lời suy luận ra chưa đúng thì vòng bên phải Bước 7 giúp ta phát hiện nguyên nhân gì ạ?
+Người 1: Bước 7 Gỡ lỗi và Đánh giá (Debug and Evaluate) đối chiếu kết quả suy luận với thực tế! Nếu thiếu tiên đề, hệ thống sẽ không suy diễn được câu trả lời; còn nếu tiên đề bị viết sai, máy sẽ sinh ra các kết luận sai lầm hoặc mâu thuẫn để ta kịp thời sửa chữa!
+
+Slide 33: ỨNG DỤNG THỰC TẾ: MIỀN MẠCH ĐIỆN TỬ SỐ
+Người 1: Để chứng minh sức mạnh của quy trình 7 bước, chúng ta áp dụng trọn vẹn vào một bài toán công nghiệp thực thụ: Miền Mạch Điện tử Số với Mạch Bộ cộng Đầy đủ 1 Bit (One-Bit Full Adder). Ba bệ cột trình bày 3 bài toán mục tiêu mà hệ thống AI cần chinh phục.
+Người 2: Thầy có thể phân biệt rõ 3 bài toán Mô phỏng, Xác minh và Chẩn đoán trên sơ đồ không ạ?
+Người 1: Thứ nhất là Mô phỏng (Simulation): Cho trước các giá trị đầu vào thì đầu ra của mạch là bao nhiêu? Thứ hai là Xác minh (Verification): Mạch có hoạt động đúng chức năng bộ cộng cho tất cả 8 trường hợp đầu vào hay không? Và thứ ba là Chẩn đoán (Diagnosis): Khi đầu ra bị sai lệch, những cổng logic nào bên trong đang bị hỏng?
+
+Slide 34: BẢN THỂ LUẬN CHO MẠCH BỘ CỘNG ĐẦY ĐỦ 1 BIT
+Người 1: Hãy nhìn vào Hình 8.6 ở chính giữa — Sơ đồ Mạch Bộ cộng Đầy đủ 1 Bit mang tên C1. Quan sát cấu tạo mạch: Mạch C1 gồm đúng 5 cổng logic là hai cổng XOR ký hiệu X1, X2, hai cổng AND ký hiệu A1, A2, và một cổng OR ký hiệu O1. Nó nhận 3 đầu vào In1, In2, In3 để tạo ra 2 đầu ra là bit tổng Sum và bit nhớ Carry.
+Người 2: Hai bảng hai bên liệt kê từ vựng Bản thể luận cho mạch C1 như thế nào thưa thầy?
+Người 1: Bảng trái liệt kê Đối tượng và Tín hiệu gồm: Mạch C1, năm cổng logic X1, X2, A1, A2, O1, các chân cắm Terminals, cùng hai giá trị tín hiệu 0 và 1. Bảng phải liệt kê Hàm và Vị từ: Type(g) trả về loại cổng; In(n, g) và Out(n, g) chỉ chân cắm thứ n của cổng g; Signal(t) trả về mức điện áp tại chân t; và vị từ Connected(t1, t2) khẳng định hai chân được nối dây với nhau!
+
+Slide 35: MÃ HÓA TIÊN ĐỀ HÀNH VI (GENERAL AXIOMS)
+Người 1: Sang Bước 4, ba thanh khối ngang ở đây mã hóa các Tiên đề Hành vi tổng quát cho mọi mạch số. Khối đầu tiên là Tiên đề Kết nối và Tín hiệu: Hai chân nối dây với nhau thì tín hiệu phải bằng nhau; và tín hiệu tại mọi chân chỉ có thể bằng 0 hoặc bằng 1, với 0 khác 1.
+Người 2: Hai khối bên dưới mã hóa quy luật vật lý cho cổng OR, cổng AND và cổng XOR như thế nào ạ?
+Người 1: Với cổng OR: Nếu Type(g) bằng OR thì đầu ra bằng 1 khi và chỉ khi có ít nhất một đầu vào bằng 1. Với cổng AND: Đầu ra bằng 1 khi và chỉ khi cả hai đầu vào cùng bằng 1. Và với cổng XOR: Đầu ra bằng 1 khi và chỉ khi hai đầu vào có tín hiệu khác nhau!
+
+Slide 36: MÃ HÓA SƠ ĐỒ ĐẤU NỐI MẠCH C1 (SPECIFIC INSTANCE)
+Người 1: Tiếp theo là Bước 5: Mã hóa trường hợp cụ thể của mạch C1 dựa trên sơ đồ Hình 8.6. Ở khung trên bên trái, ta khai báo kiểu cho từng cổng linh kiện: Type(X1) bằng XOR, Type(X2) bằng XOR, Type(A1) bằng AND, Type(A2) bằng AND, và Type(O1) bằng OR.
+Người 2: Còn khung bên phải dùng vị từ Connected để mô tả từng sợi dây nối trên mạch đúng không thầy?
+Người 1: Chuẩn xác! Ta khai báo lần lượt đường dây từ In(1, C1) và In(2, C1) nối vào X1 và A1; đầu ra Out(1, X1) nối vào chân 1 của X2 và chân 2 của A2; chân nhớ In(3, C1) nối vào X2 và A2; đầu ra của A2 và A1 nối vào cổng OR O1; cùng các kết nối ra chân Sum và Carry. Vậy là toàn bộ sơ đồ mạch đã vào Ca Bê!
+
+Slide 37: TRUY VẤN HỆ THỐNG: XÁC MINH & CHẨN ĐOÁN LỖI
+Người 1: Giao diện System Dashboard ở đây trình diễn Bước 6 đầy uy lực! Ở Bảng Trái về Xác minh Tính đúng đắn (Verification): Ta gửi truy vấn tổng quát với mọi bộ ba đầu vào i1, i2, i3. Kết quả bộ lập luận chứng minh được đẳng thức: i1 cộng i2 cộng i3 luôn bằng 2 nhân Signal(Out(2, C1)) cộng Signal(Out(1, C1)). Như vậy mạch được chứng minh đúng 100% bằng toán học mà không cần thử tay!
+Người 2: Còn Bảng Phải về Chẩn đoán Lỗi Tự động (Diagnosis) hoạt động thế nào khi mạch gặp sự cố thưa thầy?
+Người 1: Khi cấp đầu vào 1, 0, 1, kỳ vọng Sum bằng 0, Carry bằng 1, nhưng đo thực tế lại ra Sum bằng 1, Carry bằng 0! Ta gửi truy vấn chẩn đoán ASK tìm cổng không còn khỏe mạnh, tức Phủ định Healthy(g). Hệ thống suy luận lần ngược và phát hiện ngay cổng A2 hoặc O1 đang bị hỏng Faulty — nền tảng của AI kiểm thử vi mạch bán dẫn!
+
+Slide 38: PHÂN TÍCH ĐỐI CHIẾU: LOGIC MỆNH ĐỀ VS LOGIC BẬC NHẤT
+Người 1: Bảng tổng hợp này đối chiếu toàn diện giữa Logic Mệnh đề và Logic Bậc Nhất qua sáu tiêu chí cốt lõi: Thứ nhất về Bản thể luận: Mệnh đề chỉ có Sự thật Đúng/Sai; FOL có Đối tượng, Thuộc tính, Quan hệ và Hàm. Thứ hai về Lượng từ: Mệnh đề không có; FOL sở hữu Với mọi và Tồn tại. Thứ ba về Biểu đạt: Mệnh đề cồng kềnh, dễ bùng nổ; FOL ngắn gọn, thanh lịch và khái quát cao.
+Người 2: Còn ba dòng cuối về Đẳng thức, Độ phức tạp suy diễn và Ứng dụng thì sao thưa thầy?
+Người 1: Mệnh đề không có phép bằng, trong khi FOL có phép bằng. Về Suy diễn: Logic Mệnh đề thuộc lớp NP-đầy đủ với DPLL, WalkSAT; còn FOL mang tính Bán quyết định (Semi-decidable), tức câu đúng thì chắc chắn chứng minh được, nhưng câu sai có thể khiến thuật toán chạy mãi. Nhờ thế, Mệnh đề mạnh về SAT solvers và lập lịch, còn FOL ngự trị ở Cơ sở tri thức, Web ngữ nghĩa và Robot!
+
+Slide 39: TRIẾT LÝ XÂY DỰNG TRI THỨC: CHẨN ĐOÁN VS NHÂN QUẢ
+Người 1: Khi viết luật cho Cơ sở tri thức, các Kỹ sư Tri thức thường đứng trước hai triết lý ngược chiều nhau. Bên trái là Quy tắc Chẩn đoán (Diagnostic Rules): Đi từ Triệu chứng quan sát được suy ra Nguyên nhân ẩn, ví dụ trong Wumpus: Với mọi x, nếu Breezy(x) thì suy ra tồn tại ô y kề bên x và y có Hố. Hướng này rất trực quan với bác sĩ hay kỹ thuật viên.
+Người 2: Thế còn Quy tắc Nhân quả (Causal Rules) ở bên phải thì đi theo chiều nào và có ưu điểm gì ạ?
+Người 1: Quy tắc Nhân quả đi từ Bản chất nguyên nhân suy ra Hệ quả tất yếu: Với mọi x và y, nếu x có Hố VÀ x kề y thì suy ra y có Gió! Dù ít giống phản xạ lâm sàng, quy tắc nhân quả phản ánh sâu sắc bản chất vật lý của thế giới, nên cực kỳ dễ mở rộng và ít bị thiếu sót trường hợp!
+
+Slide 40: TỔNG KẾT CHƯƠNG 8: BỐN THÔNG ĐIỆP CỐT LÕI
+Người 1: Bốn mảnh ghép lập phương khép lại phần lý thuyết Chương 8 bằng bốn thông điệp cốt lõi. Mảnh xanh dương — Khắc phục Giới hạn: FOL giải quyết triệt để sự nghèo nàn của Logic Mệnh đề bằng Đối tượng, Quan hệ và Lượng từ. Mảnh xanh lá — Cú pháp Chặt chẽ: Luôn phân biệt rành mạch Thuật ngữ (Term chỉ đối tượng) và Câu (Sentence nhận giá trị Đúng/Sai).
+Người 2: Hai mảnh cam và tím ở hàng dưới nhấn mạnh điều gì thưa thầy?
+Người 1: Mảnh cam nhắc lại Hai Quy tắc Vàng Lượng từ: Luôn dùng Kéo theo với Với mọi để tránh phép VÀ; và luôn dùng phép VÀ với Tồn tại để tránh phép Kéo theo! Còn mảnh tím tổng kết Kỹ nghệ Tri thức: Quy trình 7 bước biến tri thức chuyên gia thành tiên đề hình thức giúp máy tự động suy luận và chẩn đoán!
+
+Slide 41: TRÍ TUỆ NHÂN TẠO: LOGIC BẬC NHẤT (FOL) - THỰC HÀNH & THẢO LUẬN
+Người 1: Khép lại bốn module lý thuyết, bây giờ chúng ta bước sang phần cuối cùng nhưng hào hứng nhất của buổi học 150 phút: Phần Thực hành dịch câu, Gỡ lỗi tiên đề và Thảo luận mở! Đây là cơ hội để các em vận dụng trực tiếp hai quy tắc vàng lượng từ và tư duy kỹ sư tri thức ngay tại giảng đường.
+Người 2: Dạ chúng em đã sẵn sàng giấy bút để cùng thầy giải mã các bài tập thực hành và câu hỏi thảo luận ngay ạ!
+
+Slide 42: BÀI TẬP 1: DỊCH PHÁT BIỂU TỰ NHIÊN SANG FOL (PHẦN 1)
+Người 1: Hãy thử sức với hai câu dịch ngôn ngữ tự nhiên sang FOL đầu tiên. Câu một: 'Mọi sinh viên khoa Công nghệ Thông tin đều học môn Trí tuệ Nhân tạo'. Vì nói tới mọi sinh viên, ta dùng lượng từ Với mọi: Với mọi x, nếu Student(x) VÀ Major(x, IT), thì suy ra Studies(x, AI).
+Người 2: Câu hai: 'Có ít nhất một sinh viên đạt điểm 10 trong kỳ thi' thì mình dịch như thế nào cho đúng chuẩn ạ?
+Người 1: Thấy chữ 'có ít nhất một', ta gọi ngay lượng từ Tồn tại kết hợp phép VÀ: Tồn tại x sao cho Student(x) VÀ Score(x, Exam) bằng 10! Lưu ý đẳng thức dấu bằng giúp so sánh trực tiếp giá trị hàm điểm thi với con số 10!
+
+Slide 43: BÀI TẬP 1: DỊCH PHÁT BIỂU TỰ NHIÊN SANG FOL (PHẦN 2)
+Người 1: Trên bảng trắng của Kỹ sư AI là hai câu có độ khó nâng cao hơn. Câu trên: 'Không có giáo viên nào thích sinh viên lười biếng'. Cách viết súc tích nhất là phủ định sự tồn tại của cặp thầy trò đó: Phủ định của (Tồn tại t, s sao cho Teacher(t) VÀ Student(s) VÀ Lazy(s) VÀ Likes(t, s)).
+Người 2: Còn câu bên dưới: 'Mỗi người chỉ có duy nhất một người mẹ ruột' xử lý tính duy nhất ra sao thưa thầy?
+Người 1: Với mỗi người x, ta khẳng định Tồn tại m là mẹ của x qua Mother(m, x), VÀ khóa chặt tính duy nhất bằng đẳng thức: Với mọi y, nếu Mother(y, x) thì y bắt buộc phải bằng m! Nhờ vậy không ai có thể có hai người mẹ ruột khác nhau!
+
+Slide 44: BÀI TẬP 2: THIẾT KẾ CƠ SỞ TRI THỨC THƯ VIỆN ĐẠI HỌC ĐÔNG Á
+Người 1: Chuyển sang Bài tập 2 gắn liền với thực tế trường chúng ta: Thiết kế Cơ sở tri thức cho hệ thống quản lý mượn trả sách của Đại học Đông Á! Áp dụng Bước 3 trong quy trình kỹ nghệ tri thức, sơ đồ cây chia làm 3 nhánh rõ rệt: Nhánh Đối tượng gồm Student, Book, Copy tức bản sao cuốn sách, và Librarian tức thủ thư.
+Người 2: Còn hai nhánh Vị từ và Hàm ở giữa và bên phải có vai trò gì trong mô hình thư viện này ạ?
+Người 1: Nhánh Vị từ khai báo các quan hệ và trạng thái Đúng/Sai gồm Borrowed(s, b) nghĩa là sinh viên s đang mượn sách b, và Overdue(b) nghĩa là sách đang quá hạn. Còn nhánh Hàm chứa DueDate trả về đúng ngày hạn chót phải trả sách!
+
+Slide 45: BÀI TẬP 2 (TIẾP THEO): MÃ HÓA QUY TẮC MƯỢN TRẢ SÁCH
+Người 1: Dựa trên bộ từ vựng vừa xây dựng, hãy mã hóa quy tắc nghiệp vụ cốt lõi sau sang FOL: 'Một sinh viên không được phép mượn sách mới nếu đang giữ ít nhất một cuốn sách quá hạn chưa trả'. Công thức chuẩn xác hiện lên dưới mũi tên xanh: Với mọi s, mở ngoặc Tồn tại b sao cho Borrowed(s, b) VÀ Overdue(b) đóng ngoặc, kéo theo Phủ định của CanBorrow(s)!
+Người 2: Ôi thật là gọn gàng và thanh lịch! Chỉ đúng một dòng FOL là hệ thống phần mềm thư viện tự động chặn quyền mượn sách của sinh viên còn giữ sách quá hạn rồi ạ!
+Người 1: Chính xác! Một quy tắc nghiệp vụ phức tạp được diễn đạt chặt chẽ, không một kẽ hở!
+
+Slide 46: BÀI TẬP 3: GỠ LỖI TIÊN ĐỀ LOGIC - LỖI SAI KINH ĐIỂN 1
+Người 1: Bài tập Spot the Bug đưa ra hai bẫy sai kinh điển mà sinh viên rất hay mắc khi làm bài thi. Trường hợp một: 'Có một quả táo màu đỏ'. Nếu viết Tồn tại x, Apple(x) suy ra Red(x) thì SAI ở đâu?
+Người 2: Dạ vì phép suy ra đúng khi tiền đề sai! Chỉ cần trong nhà có một vật không phải quả táo, Apple(x) bị False, thế là câu đó trở thành True một cách vô nghĩa ạ! Ta phải sửa lại bằng phép VÀ: Tồn tại x, Apple(x) VÀ Red(x)!
+Người 1: Tuyệt vời! Thế còn trường hợp hai: 'Tất cả chim đều biết bay', nếu viết Với mọi x, Bird(x) VÀ Flies(x) thì lại sai vì bắt cả vũ trụ từ cái bàn đến cục đá đều vừa là chim vừa biết bay! Câu đúng ở khung xanh phải dùng phép kéo theo: Với mọi x, Bird(x) suy ra Flies(x)!
+
+Slide 47: BÀI TẬP 3: GỠ LỖI TIÊN ĐỀ LOGIC - LỖI SAI KINH ĐIỂN 2
+Người 1: Thêm một bài kiểm tra nhanh phản xạ gỡ lỗi với câu toán học quen thuộc: 'Mọi số nguyên tố đều lớn hơn 1'. Nhìn vào khung dấu X màu đỏ bên trái: Công thức Với mọi x, Prime(x) VÀ x lớn hơn 1 mắc lỗi gì?
+Người 2: Dạ công thức đó khẳng định mọi con số hay mọi vật thể trên đời đều là số nguyên tố VÀ đều lớn hơn 1, nên chỉ cần thế số 0 hay số âm vào là sai bét ngay! Câu sửa đúng ở khung xanh bên phải bắt buộc phải là: Với mọi x, Prime(x) suy ra x lớn hơn 1!
+Người 1: Quá xuất sắc! Hai quy tắc vàng lượng từ từ giờ chắc chắn không thể làm khó các em được nữa!
+
+Slide 48: THẢO LUẬN 1: GIẢ ĐỊNH THẾ GIỚI ĐÓNG (CWA) VS THẾ GIỚI MỞ (OWA)
+Người 1: Bước vào phần thảo luận mở, câu hỏi số một đặt ra một thực tế thú vị: Tại sao các hệ cơ sở dữ liệu quan hệ SQL và nhiều ứng dụng thực tiễn xây trên web ngữ nghĩa lại ưa chuộng Giả định Thế giới Đóng (Closed-World Assumption) hơn là Thế giới Mở của FOL chuẩn?
+Người 2: Em xin phép trả lời theo góc nhìn ứng dụng doanh nghiệp: Trong hệ thống bán vé hay ngân hàng, dữ liệu trong SQL là toàn bộ sự thật đã biết. Nếu khách hỏi có chuyến bay lúc 2 giờ sáng không mà tìm không thấy trong bảng, hệ thống cần trả lời dứt khoát là Không có để khách đặt chuyến khác, chứ không thể trả lời lấp lửng là Chưa biết như Thế giới Mở ạ!
+Người 1: Lập luận rất thực tế! Thế giới Đóng giúp phần mềm thương mại phản hồi nhanh, dứt khoát và tiết kiệm tài nguyên tính toán; tuy nhiên với tri thức khoa học tổng quát hay OWL chuẩn ở cấp độ tri thức mở, Giả định Thế giới Mở của FOL vẫn rất cần thiết để tránh kết luận vội vàng khi chưa đủ bằng chứng!
+
+Slide 49: THẢO LUẬN 2: LLM, ĐỒ THỊ TRI THỨC FOL & NEURO-SYMBOLIC AI
+Người 1: Câu hỏi thảo luận số hai mang tính thời sự nóng hổi: Trong kỷ nguyên bùng nổ của Mô hình Ngôn ngữ Lớn LLM như ChatGPT, vai trò của Kỹ sư Tri thức và Logic hình thức FOL thay đổi ra sao? Liệu FOL có bị LLM thay thế hoàn toàn hay không? Hãy nhìn vào biểu đồ giao thoa Venn ở đây.
+Người 2: Thưa thầy, vòng tròn LLM bên trái rất mạnh về ngôn ngữ tự nhiên và trực giác, nhưng lại mắc điểm yếu cố hữu là ảo giác (hallucination) và thiếu khả năng suy luận logic chính xác tuyệt đối; trong khi vòng tròn Đồ thị Tri thức FOL bên phải lại có khả năng suy diễn chính xác tuyệt đối!
+Người 1: Chính xác! Do đó LLM không hề xóa sổ FOL mà mở ra phần giao thoa vàng mang tên Neuro-Symbolic AI: Kết hợp sức mạnh ngôn ngữ của mạng nơ-ron với bộ não suy luận biểu tượng chặt chẽ của Đồ thị Tri thức FOL để triệt tiêu ảo giác cho các hệ thống y tế, pháp lý và kỹ thuật!
+
+Slide 50: TÀI LIỆU HỌC TẬP & CHUẨN BỊ CHƯƠNG 9: SUY LUẬN TRONG FOL
+Người 1: Để củng cố bài học Chương 8, các em nhớ đọc kỹ Tài liệu học tập bắt buộc: Chương 8 First-Order Logic từ trang 251 đến 279 trong giáo trình AIMA ấn bản lần 4 của Stuart Russell và Peter Norvig, kết hợp bản dịch Tiếng Việt Giáo trình Trí tuệ Nhân tạo của Đại học Đông Á.
+Người 2: Để chuẩn bị cho buổi học Chương 9 tiếp theo về Suy luận trong FOL, chúng em cần xem trước những nội dung trọng tâm nào thưa thầy?
+Người 1: Các em hãy tìm hiểu trước ba chủ đề lớn: Thuật toán Hợp giải (Unification), Quy tắc Phân giải cho FOL (First-Order Resolution), và Chuỗi suy diễn tiến cùng suy diễn lùi trong ngôn ngữ lập trình logic Prolog! Bây giờ chúng ta chuyển sang phần Hỏi và Đáp trên lớp. Cảm ơn các em đã đồng hành trọn vẹn trong buổi học hôm nay!
+
