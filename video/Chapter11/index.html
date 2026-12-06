@@ -418,7 +418,7 @@
 
   <script>
     /* ===================== CẤU HÌNH ===================== */
-    const TOTAL_SLIDES = 24;
+    const TOTAL_SLIDES = 38;
     const IMAGE_PREFIX = 'images/slide-';
     const AUDIO_PREFIX = 'audio/slide_';
     const IMG_EXT = '.png';
@@ -759,7 +759,7 @@
     closeVideoBtn.addEventListener('click', closeVideo);
 
     /* ================= LOGIC CHÍNH ================= */
-        async function showSlide(index) {
+    async function showSlide(index) {
       // Validate index
       if (index < 1) index = 1;
       if (index > TOTAL_SLIDES) index = TOTAL_SLIDES;
@@ -775,46 +775,34 @@
       nextBtn.disabled = (index === TOTAL_SLIDES);
       slideCounter.textContent = `${index} / ${TOTAL_SLIDES}`;
 
-      // Media Session API cho Lock Screen
-      if ('mediaSession' in navigator) {
-        navigator.mediaSession.metadata = new MediaMetadata({
-          title: `Slide ${index} / ${TOTAL_SLIDES}`,
-          artist: 'Bài giảng'
-        });
-      }
-
       try {
-        // 1. Gán source Audio và phát NGAY LẬP TỨC trên thẻ <audio> chính.
-        // Tuyệt đối không await việc tải Ảnh ở đây, vì khi tắt màn hình, 
-        // trình duyệt (đặc biệt iOS/Android) sẽ ngưng tải Image khiến Audio không bao giờ được play.
+        // 1. Tải resources của slide hiện tại (hoặc lấy từ cache)
+        await resourceManager.loadSlide(index);
+
+        // 2. Gán source (lúc này đã nằm trong cache trình duyệt)
+        slideImage.src = `${IMAGE_PREFIX}${index}${IMG_EXT}`;
         slideAudio.src = `${AUDIO_PREFIX}${index}${AUD_EXT}`;
-        
-        slideAudio.play().then(() => {
+
+        // 3. Reset view
+        slideViewer.scrollTop = 0;
+        showLoading(false);
+
+        // 4. Phát audio & Auto-scroll
+        try {
+          await slideAudio.play();
           startAutoScrollIfNeeded();
-        }).catch(err => {
+        } catch (err) {
           console.log("Autoplay blocked or waiting for interaction", err);
-          playPauseBtn.innerHTML = '▶️'; 
-        });
+          playPauseBtn.innerHTML = '▶️'; // Hiển thị nút play
+        }
 
-        // 2. Tải ảnh chạy ngầm, xong lúc nào thì hiển thị lúc đó
-        resourceManager.loadImage(index).then(() => {
-          slideImage.src = `${IMAGE_PREFIX}${index}${IMG_EXT}`;
-          slideViewer.scrollTop = 0;
-          showLoading(false);
-        }).catch(err => {
-          console.warn("Lỗi tải ảnh:", err);
-          showLoading(false);
-        });
-
-        // 3. Vẫn tải audio vào cache manager để tương thích
-        resourceManager.loadAudio(index).catch(e => {});
-
-        // 4. Preload các slide tiếp theo
+        // 5. Preload các slide tiếp theo (Chiến lược thông minh)
         preloadNextSlides(index);
 
       } catch (error) {
         console.error(error);
         showLoading(true, "Mạng không ổn định. Đang thử lại...");
+        // Tự động thử lại sau 3s nếu lỗi
         setTimeout(() => showSlide(index), 3000);
       }
     }
@@ -1017,23 +1005,12 @@
     window.addEventListener('resize', checkOrientation);
     window.addEventListener('orientationchange', checkOrientation);
 
-        /* ================= INIT ================= */
+    /* ================= INIT ================= */
     window.addEventListener('load', () => {
       loadVideoLinks(); // Tải link video
       showControlsAndResetTimer();
       syncAutoscrollUI();
       checkOrientation(); // Kiểm tra hướng ngay khi tải
-      
-      // Khởi tạo Media Session Action Handlers
-      if ('mediaSession' in navigator) {
-        navigator.mediaSession.setActionHandler('previoustrack', () => {
-          if (currentSlideIndex > 1) showSlide(currentSlideIndex - 1);
-        });
-        navigator.mediaSession.setActionHandler('nexttrack', () => {
-          if (currentSlideIndex < TOTAL_SLIDES) showSlide(currentSlideIndex + 1);
-        });
-      }
-      
       // Bắt đầu
       showSlide(currentSlideIndex);
     });
