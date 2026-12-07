@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề Kiểm Tra Giữa Kỳ Thực Hành — Trí Tuệ Nhân Tạo (IT23M)</title>
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --primary-dark: #1557b0;
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text: #0f172a;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --danger: #dc2626;
+            --success: #16a34a;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.5;
+        }
+        .lock-wrap {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 36px 20px 50px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+            padding: 30px 28px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(26, 115, 232, 0.1);
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            letter-spacing: 0.4px;
+        }
+        h1 {
+            font-size: 1.65rem;
+            font-weight: 800;
+            margin: 14px 0 8px;
+            color: var(--text);
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 22px;
+        }
+        .form-label {
+            display: block;
+            font-weight: 700;
+            font-size: 0.92rem;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+        .pass-group {
+            position: relative;
+            margin-bottom: 14px;
+        }
+        .pass-input {
+            width: 100%;
+            padding: 13px 46px 13px 14px;
+            border: 1.5px solid var(--border);
+            border-radius: 9px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .pass-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+        }
+        .toggle-btn {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.15rem;
+            color: var(--muted);
+            line-height: 1;
+        }
+        .err-box {
+            display: none;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: var(--danger);
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 18px;
+            border-radius: 9px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s, transform 0.08s;
+        }
+        .btn:active { transform: translateY(1px); }
+        .btn-primary {
+            width: 100%;
+            background: var(--primary);
+            color: #ffffff;
+        }
+        .btn-primary:hover { background: var(--primary-dark); }
+        .btn-sm {
+            padding: 7px 12px;
+            font-size: 0.84rem;
+            border-radius: 7px;
+        }
+        .btn-outline {
+            background: #f8fafc;
+            color: var(--text);
+            border: 1px solid #cbd5e1;
+        }
+        .btn-outline:hover { background: #e2e8f0; }
+        .btn-green {
+            background: var(--success);
+            color: #ffffff;
+        }
+        .btn-green:hover { background: #15803d; }
+        .btn-dark {
+            background: #0f172a;
+            color: #ffffff;
+        }
+        .btn-dark:hover { background: #1e293b; }
+        .note-box {
+            margin-top: 20px;
+            padding: 14px 16px;
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 10px;
+            font-size: 0.86rem;
+            color: #475569;
+        }
+        .note-box ul {
+            padding-left: 18px;
+            margin-top: 6px;
+        }
+        .note-box li {
+            margin-bottom: 4px;
+        }
+
+        /* Viewer screen */
+        .viewer-wrap {
+            display: none;
+            flex-direction: column;
+            height: 100vh;
+            background: #ffffff;
+        }
+        .viewer-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 10px 16px;
+            background: #f1f5f9;
+            border-bottom: 1px solid var(--border);
+        }
+        .viewer-title {
+            font-weight: 800;
+            font-size: 0.96rem;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .status-pill {
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #86efac;
+            padding: 3px 10px;
+            border-radius: 16px;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+        .viewer-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .mobile-hint {
+            background: #eff6ff;
+            border-bottom: 1px solid #bfdbfe;
+            color: #1e40af;
+            font-size: 0.82rem;
+            padding: 6px 16px;
+            display: none;
+        }
+        .pdf-frame {
+            flex: 1;
+            width: 100%;
+            min-height: 700px;
+            border: none;
+            background: #e2e8f0;
+        }
+        @media (max-width: 768px) {
+            .lock-wrap { padding: 18px 12px 30px; }
+            .card { padding: 20px 16px; }
+            h1 { font-size: 1.35rem; }
+            .mobile-hint { display: block; }
+            .pdf-frame { min-height: 520px; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="lock-screen" class="lock-wrap">
+    <div style="text-align: center; margin-bottom: 20px;">
+        <span class="badge">💻 PHẦN KIỂM TRA THỰC HÀNH — CHƯƠNG 1 ĐẾN CHƯƠNG 8</span>
+        <h1>Đề Kiểm Tra Giữa Kỳ (Thực Hành)</h1>
+        <p class="subtitle">Môn Trí Tuệ Nhân Tạo • Lớp <strong>IT23M</strong> • Thời gian làm bài: <strong>60 phút</strong></p>
+    </div>
+
+    <div class="card">
+        <form id="unlock-form" onsubmit="unlockPracticalExam(event)">
+            <label for="practical-pass" class="form-label">🔐 Mật khẩu mở đề thực hành *</label>
+            <div class="pass-group">
+                <input
+                    type="password"
+                    id="practical-pass"
+                    class="pass-input"
+                    required
+                    autocomplete="off"
+                    placeholder="Nhập mật khẩu do Giảng viên cung cấp để hiển thị đề..."
+                    oninput="clearPracticalError()"
+                >
+                <button type="button" class="toggle-btn" onclick="togglePracticalPass()" title="Hiện / Ẩn mật khẩu">👁️</button>
+            </div>
+
+            <div id="pass-err" class="err-box">
+                ❌ Mật khẩu mở đề thực hành không chính xác! Vui lòng kiểm tra lại mật khẩu do Giảng viên đọc tại phòng thi.
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                🔓 MỞ ĐỀ KIỂM TRA THỰC HÀNH
+            </button>
+        </form>
+
+        <div class="note-box">
+            <strong>📌 Lưu ý trước khi mở đề thực hành:</strong>
+            <ul>
+                <li>Đề bài gồm các bài tập thiết kế thuật toán, viết mã giả/code và ứng dụng thực tế từ Chương 1 – Chương 8.</li>
+                <li>Tham số dữ liệu từng câu phụ thuộc vào <strong>chữ số cuối MSSV</strong> và hậu tố tên hàm theo 3 số cuối MSSV.</li>
+                <li>Sinh viên được sử dụng tài liệu giấy; <strong>NGHIÊM CẤM</strong> dùng ChatGPT, Copilot, Gemini hay công cụ AI giải hộ.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div id="viewer-screen" class="viewer-wrap">
+    <div class="viewer-topbar">
+        <div class="viewer-title">
+            <span class="status-pill">🔓 ĐÃ MỞ KHÓA</span>
+            <span>Đề Kiểm Tra Giữa Kỳ (Thực Hành) — Lớp IT23M (60 phút)</span>
+        </div>
+        <div class="viewer-actions">
+            <button type="button" class="btn btn-sm btn-outline" onclick="togglePracticalFullscreen()">🖥️ Toàn màn hình</button>
+            <a id="btn-open-tab" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-green">📄 Mở tab mới</a>
+            <a id="btn-download-pdf" href="#" class="btn btn-sm btn-outline">⬇️ Tải PDF</a>
+            <button type="button" class="btn btn-sm btn-dark" onclick="lockPracticalExam()">🔒 Ẩn / Khóa đề</button>
+        </div>
+    </div>
+    <div class="mobile-hint">
+        📱 Nếu trình duyệt điện thoại không tự hiển thị PDF trong khung bên dưới, vui lòng nhấn nút <strong>"📄 Mở tab mới"</strong> hoặc <strong>"⬇️ Tải PDF"</strong> ở phía trên.
+    </div>
+    <iframe id="pdf-frame" class="pdf-frame" src="about:blank" title="Đề kiểm tra giữa kỳ thực hành"></iframe>
+</div>
+
+<script>
+    const PRACTICAL_PASS_HASH = "8a9bcf1e51e812d0af8465a8dbcc9f741064bf0af3b3d08e6b0246437c19f7fb";
+    const ENC_URL_BYTES = [
+        215, 132, 59, 37, 96, 127, 178, 208, 169, 121, 104, 138, 147, 206, 83, 94,
+        71, 102, 208, 147, 67, 70, 227, 74, 117, 0, 170, 242, 150, 132, 110, 82,
+        8, 60, 250, 40, 222, 82, 252, 30, 203, 35, 5, 214, 94, 116, 233, 170,
+        16, 241, 62, 251, 16, 149, 45, 138, 163, 9, 107, 84, 136, 37, 146, 31,
+        5, 40, 175
+    ];
+
+    function sha256BytesSync(str) {
+        const bytes = new TextEncoder().encode(str);
+        const K = new Uint32Array([
+            0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+            0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+            0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+            0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+            0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+            0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+            0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+            0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+        ]);
+        const H = new Uint32Array([
+            0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19
+        ]);
+        const bitLen = bytes.length * 8;
+        const paddedLen = Math.ceil((bytes.length + 9) / 64) * 64;
+        const padded = new Uint8Array(paddedLen);
+        padded.set(bytes);
+        padded[bytes.length] = 0x80;
+        const view = new DataView(padded.buffer);
+        view.setUint32(paddedLen - 8, Math.floor(bitLen / 0x100000000), false);
+        view.setUint32(paddedLen - 4, bitLen >>> 0, false);
+        const w = new Uint32Array(64);
+        const rotr = (n, x) => (x >>> n) | (x << (32 - n));
+        for (let off = 0; off < paddedLen; off += 64) {
+            for (let i = 0; i < 16; i++) w[i] = view.getUint32(off + i * 4, false);
+            for (let i = 16; i < 64; i++) {
+                const s0 = rotr(7, w[i-15]) ^ rotr(18, w[i-15]) ^ (w[i-15] >>> 3);
+                const s1 = rotr(17, w[i-2]) ^ rotr(19, w[i-2]) ^ (w[i-2] >>> 10);
+                w[i] = (w[i-16] + s0 + w[i-7] + s1) >>> 0;
+            }
+            let [a, b, c, d, e, f, g, h] = H;
+            for (let i = 0; i < 64; i++) {
+                const S1 = rotr(6, e) ^ rotr(11, e) ^ rotr(25, e);
+                const ch = (e & f) ^ (~e & g);
+                const temp1 = (h + S1 + ch + K[i] + w[i]) >>> 0;
+                const S0 = rotr(2, a) ^ rotr(13, a) ^ rotr(22, a);
+                const maj = (a & b) ^ (a & c) ^ (b & c);
+                const temp2 = (S0 + maj) >>> 0;
+                h = g; g = f; f = e; e = (d + temp1) >>> 0;
+                d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+            }
+            H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+            H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;
+        }
+        const out = new Uint8Array(32);
+        const ov = new DataView(out.buffer);
+        for (let i = 0; i < 8; i++) ov.setUint32(i * 4, H[i], false);
+        return out;
+    }
+
+    function sha256HexSync(str) {
+        return Array.from(sha256BytesSync(str)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    function decryptPdfPath(pass) {
+        const out = new Uint8Array(ENC_URL_BYTES.length);
+        let blk = 0;
+        let offset = 0;
+        while (offset < ENC_URL_BYTES.length) {
+            const ks = sha256BytesSync(pass + ":uda-ai-practical:" + blk);
+            for (let i = 0; i < ks.length && offset < ENC_URL_BYTES.length; i++, offset++) {
+                out[offset] = ENC_URL_BYTES[offset] ^ ks[i];
+            }
+            blk++;
+        }
+        return new TextDecoder().decode(out);
+    }
+
+    function togglePracticalPass() {
+        const inp = document.getElementById('practical-pass');
+        inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    function clearPracticalError() {
+        const err = document.getElementById('pass-err');
+        const inp = document.getElementById('practical-pass');
+        if (err) err.style.display = 'none';
+        if (inp) inp.style.borderColor = 'var(--border)';
+    }
+
+    function unlockPracticalExam(e) {
+        if (e) e.preventDefault();
+        const inp = document.getElementById('practical-pass');
+        const err = document.getElementById('pass-err');
+        const pass = (inp.value || '').trim();
+
+        if (sha256HexSync(pass) !== PRACTICAL_PASS_HASH) {
+            if (err) err.style.display = 'block';
+            inp.style.borderColor = 'var(--danger)';
+            inp.focus();
+            return;
+        }
+
+        const pdfUrl = decryptPdfPath(pass);
+        const fileName = pdfUrl.split('/').pop() || 'de_thuc_hanh.pdf';
+
+        document.getElementById('pdf-frame').src = pdfUrl + '#toolbar=1&navpanes=0';
+        const openTab = document.getElementById('btn-open-tab');
+        openTab.href = pdfUrl;
+        const dlBtn = document.getElementById('btn-download-pdf');
+        dlBtn.href = pdfUrl;
+        dlBtn.setAttribute('download', fileName);
+
+        inp.value = '';
+        document.getElementById('lock-screen').style.display = 'none';
+        document.getElementById('viewer-screen').style.display = 'flex';
+    }
+
+    function lockPracticalExam() {
+        const frame = document.getElementById('pdf-frame');
+        const openTab = document.getElementById('btn-open-tab');
+        const dlBtn = document.getElementById('btn-download-pdf');
+        frame.src = 'about:blank';
+        openTab.href = '#';
+        dlBtn.href = '#';
+        dlBtn.removeAttribute('download');
+        if (document.fullscreenElement && document.exitFullscreen) {
+            document.exitFullscreen().catch(() => {});
+        }
+        document.getElementById('viewer-screen').style.display = 'none';
+        document.getElementById('lock-screen').style.display = 'block';
+    }
+
+    function togglePracticalFullscreen() {
+        const el = document.getElementById('viewer-screen');
+        if (document.fullscreenElement) {
+            if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+            return;
+        }
+        const req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+        if (req) Promise.resolve(req.call(el)).catch(() => {});
+    }
+
+    document.addEventListener('contextmenu', (e) => e.preventDefault());
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key.toUpperCase())) || (e.ctrlKey && e.key.toLowerCase() === 'u')) {
+            e.preventDefault();
+        }
+    });
+</script>
+
+</body>
+</html>

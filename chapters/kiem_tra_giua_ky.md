@@ -32,3 +32,19 @@
 </div>
 
 <iframe src="quizzes/MidtermExam/index.html" style="width: 100%; height: 92vh; min-height: 820px; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,0.08); background: #ffffff;" allowfullscreen allow="fullscreen"></iframe>
+
+---
+
+### 💻 PHẦN BÀI TẬP THỰC HÀNH (60 PHÚT — LỚP IT23M)
+
+<div style="background: #eff6ff; border-left: 5px solid #1a73e8; border-radius: 8px; padding: 14px 18px; margin-bottom: 16px; color: #1e3a8a; font-size: 0.92rem; line-height: 1.6;">
+  <strong>🔐 Đề thi thực hành được bảo vệ bằng mật khẩu:</strong> Sinh viên nhập mật khẩu do Giảng viên cung cấp trực tiếp tại phòng thi vào khung bên dưới để mở đề. Mọi bài làm phải ghi rõ <strong>MSSV</strong>, đặt tên hàm theo quy định hậu tố <code>_SSS</code> và <strong>NGHIÊM CẤM</strong> dùng công cụ AI giải hộ.
+</div>
+
+<div style="margin: 0 0 18px 0; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+  <a href="quizzes/MidtermExam/practical.html" target="_blank" rel="noopener noreferrer" class="btn-fullscreen" style="display: inline-flex; align-items: center; gap: 8px; background: #0f172a; color: white !important; padding: 10px 18px; border-radius: 8px; font-weight: 600; text-decoration: none; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);">
+    💻 Mở Cổng Đề Thực Hành Toàn Màn Hình
+  </a>
+</div>
+
+<iframe src="quizzes/MidtermExam/practical.html" style="width: 100%; height: 88vh; min-height: 760px; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,0.08); background: #ffffff;" allowfullscreen allow="fullscreen"></iframe>
