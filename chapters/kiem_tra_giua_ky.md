@@ -35,10 +35,10 @@
 
 ---
 
-### 💻 PHẦN BÀI TẬP THỰC HÀNH (60 PHÚT — LỚP IT23M)
+### 💻 PHẦN BÀI TẬP THỰC HÀNH (3 MÃ ĐỀ: 01, 02, 03 — 60 PHÚT — LỚP IT23M)
 
 <div style="background: #eff6ff; border-left: 5px solid #1a73e8; border-radius: 8px; padding: 14px 18px; margin-bottom: 16px; color: #1e3a8a; font-size: 0.92rem; line-height: 1.6;">
-  <strong>🔐 Đề thi thực hành được bảo vệ bằng mật khẩu:</strong> Sinh viên nhập mật khẩu do Giảng viên cung cấp trực tiếp tại phòng thi vào khung bên dưới để mở đề. Mọi bài làm phải ghi rõ <strong>MSSV</strong>, đặt tên hàm theo quy định hậu tố <code>_SSS</code> và <strong>NGHIÊM CẤM</strong> dùng công cụ AI giải hộ.
+  <strong>🔐 Đề thi thực hành được bảo vệ bằng mật khẩu:</strong> Sinh viên chọn chế độ nhận đề theo MSSV (hoặc đúng Mã Đề <code>01</code> / <code>02</code> / <code>03</code> do Giảng viên chỉ định) và nhập mật khẩu do Giảng viên cung cấp trực tiếp tại phòng thi vào khung bên dưới để mở đề. Mọi bài làm phải ghi rõ <strong>MSSV</strong>, đặt tên hàm theo quy định hậu tố <code>_SSS</code> và <strong>NGHIÊM CẤM</strong> dùng công cụ AI giải hộ.
 </div>
 
 <div style="margin: 0 0 18px 0; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
