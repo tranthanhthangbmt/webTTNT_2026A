@@ -1,0 +1,4376 @@
+{
+  "1": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Theo giáo trình, Trí tuệ nhân tạo (AI) được định nghĩa theo bao nhiêu cách tiếp cận chính?",
+      "options": [
+        "2 cách tiếp cận (Suy nghĩ và Hành động).",
+        "3 cách tiếp cận (Suy nghĩ, Hành động, Cảm nhận).",
+        "4 cách tiếp cận (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "5 cách tiếp cận (bao gồm cả khía cạnh cảm xúc học)."
+      ],
+      "answer": 2,
+      "feedback": "AI được chia làm 4 cách tiếp cận: Acting humanly, Thinking humanly, Thinking rationally, và Acting rationally. (Giải thích thêm: (chia theo suy nghĩ/hành động và con người/hợp lý))",
+      "uid": "AI_CH01_Q01",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 2,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu của cách tiếp cận 'Hành động như con người' (Acting humanly) là gì?",
+      "options": [
+        "Tạo ra máy tính có khả năng tính toán nhanh hơn con người.",
+        "Tạo ra máy tính có thể vượt qua bài kiểm tra Turing (Turing Test).",
+        "Mô phỏng chính xác cấu trúc sinh học của não bộ con người.",
+        "Xây dựng hệ thống giải quyết các bài toán logic tuyệt đối."
+      ],
+      "answer": 1,
+      "feedback": "Cách tiếp cận 'Acting humanly' được đặc trưng bởi bài kiểm tra Turing Test, nhằm đo lường khả năng hành xử giống người của máy tính.",
+      "uid": "AI_CH01_Q02",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 3,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Theo cách tiếp cận 'Hành động hợp lý' (Acting rationally), một tác tử (agent) hợp lý được định nghĩa là gì?",
+      "options": [
+        "Một thực thể luôn thực hiện những hành động hoàn hảo không có lỗi.",
+        "Một thực thể hoạt động để đạt được kết quả tốt nhất có thể (best outcome).",
+        "Một thực thể suy nghĩ giống hệt con người trong mọi tình huống.",
+        "Một thực thể chỉ sử dụng các định luật logic toán học tuyệt đối."
+      ],
+      "answer": 1,
+      "feedback": "Một tác tử hợp lý là tác tử hành động để đạt được kết quả tốt nhất, hoặc kết quả kỳ vọng tốt nhất khi có sự không chắc chắn.",
+      "uid": "AI_CH01_Q03",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Thuật ngữ 'Trí tuệ nhân tạo' (Artificial Intelligence) lần đầu tiên được giới thiệu bởi Alan Turing vào năm 1950.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Thuật ngữ này được John McCarthy giới thiệu lần đầu tiên tại hội thảo Dartmouth năm 1956.",
+      "uid": "AI_CH01_Q04",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 5,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Ai là người đã đề xuất mô hình tế bào thần kinh nhân tạo (artificial neuron) đầu tiên vào năm 1943?",
+      "options": [
+        "Alan Turing và John von Neumann.",
+        "Warren McCulloch và Walter Pitts.",
+        "John McCarthy và Marvin Minsky.",
+        "Allen Newell và Herbert Simon."
+      ],
+      "answer": 1,
+      "feedback": "Năm 1943, McCulloch và Pitts đã đề xuất mô hình toán học đầu tiên của một nơ-ron, đặt nền móng cho mạng nơ-ron nhân tạo.",
+      "uid": "AI_CH01_Q05",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 6,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Môn học nào sau đây cung cấp nền tảng về tính toán, thuật toán và máy Turing cho AI?",
+      "options": [
+        "Triết học (Philosophy)",
+        "Toán học (Mathematics)",
+        "Kinh tế học (Economics)",
+        "Sinh học thần kinh (Neuroscience)"
+      ],
+      "answer": 1,
+      "feedback": "Toán học cung cấp các nền tảng về logic, tính toán (máy Turing, NP-completeness) và xác suất.",
+      "uid": "AI_CH01_Q06",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 7,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Để vượt qua bài kiểm tra Turing toàn diện (Total Turing Test), máy tính cần bổ sung thêm các khả năng nào so với Turing Test tiêu chuẩn?",
+      "options": [
+        "Lập luận tự động (Automated reasoning) và Máy học (Machine learning)",
+        "Tầm nhìn máy tính (Computer vision) và Robot học (Robotics)",
+        "Xử lý ngôn ngữ tự nhiên (NLP) và Biểu diễn tri thức",
+        "Mạng nơ-ron sâu (Deep Neural Networks) và Dữ liệu lớn"
+      ],
+      "answer": 1,
+      "feedback": "Total Turing Test yêu cầu máy tính phải có khả năng tương tác vật lý (nhìn vật thể, thao tác vật lý), do đó cần Computer vision và Robotics.",
+      "uid": "AI_CH01_Q07",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Cách tiếp cận 'Suy nghĩ hợp lý' (Thinking rationally) chủ yếu dựa trên truyền thống của môn học nào?",
+      "options": [
+        "Tâm lý học (Psychology)",
+        "Logic học (Logic)",
+        "Triết học (Philosophy)",
+        "Xã hội học (Sociology)"
+      ],
+      "answer": 1,
+      "feedback": "Nền tảng của 'Thinking rationally' là logic học (luật tư duy - laws of thought) bắt nguồn từ thời Aristotle.",
+      "uid": "AI_CH01_Q08",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 9,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Các môn học nào sau đây được coi là nguồn tảng (foundations) đã đóng góp vào sự phát triển của Trí tuệ nhân tạo? (Chọn tất cả đáp án đúng)",
+      "options": [
+        "Triết học (Philosophy)",
+        "Chiêm tinh học (Astrology)",
+        "Kinh tế học (Economics)",
+        "Lý thuyết điều khiển (Control theory)"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Triết học, Kinh tế học, Lý thuyết điều khiển, Toán học, Tâm lý học, Ngôn ngữ học... đều là các nền tảng của AI. Chiêm tinh học không phải là khoa học.",
+      "uid": "AI_CH01_Q09",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 10,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Điểm khác biệt chính yếu giữa chương trình AI và chương trình máy tính truyền thống là gì?",
+      "options": [
+        "AI xử lý dữ liệu nhanh hơn máy tính truyền thống.",
+        "AI tập trung vào các quy trình lý luận, không chỉ tính toán số học.",
+        "AI không bao giờ mắc lỗi logic, còn máy tính truyền thống có thể mắc lỗi.",
+        "AI không cần dữ liệu đầu vào mà vẫn có thể sinh ra kết quả đúng."
+      ],
+      "answer": 1,
+      "feedback": "Sự khác biệt nằm ở chỗ AI không chỉ xử lý số liệu mà còn có khả năng lập luận, học hỏi và biểu diễn tri thức.",
+      "uid": "AI_CH01_Q10",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 11,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Theo tác giả của sách AIMA, cách tiếp cận 'Tác tử hợp lý' (Rational agent) có ưu điểm lớn hơn so với cách tiếp cận 'Quy luật tư duy' (Laws of thought) vì nó bao quát hơn và thích ứng với môi trường thực tế.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Hành động hợp lý bao quát hơn suy nghĩ hợp lý (đôi khi hành động hợp lý không yêu cầu quá trình suy nghĩ logic dài dòng, ví dụ: phản xạ).",
+      "uid": "AI_CH01_Q11",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 12,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Môn học liên quan đến nghiên cứu trực tiếp các cấu trúc và hoạt động của não bộ sinh học là ____________.",
+      "options": [
+        "Tâm lý học (Psychology)",
+        "Sinh học thần kinh (Neuroscience)",
+        "Lý thuyết tính toán (Computation theory)",
+        "Toán học (Mathematics)"
+      ],
+      "answer": 1,
+      "feedback": "Neuroscience (Khoa học thần kinh / Sinh học thần kinh) tập trung nghiên cứu bộ não vật lý.",
+      "uid": "AI_CH01_Q12",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 13,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Chương trình ELIZA do Joseph Weizenbaum viết năm 1965 hoạt động dựa trên cơ chế nào?",
+      "options": [
+        "Phân tích ngữ nghĩa chuyên sâu và học máy sâu.",
+        "Mạng nơ-ron nhân tạo đa lớp.",
+        "Mẫu so khớp mẫu đơn giản tạo cảm giác thấu hiểu.",
+        "Công cụ suy luận logic bậc nhất."
+      ],
+      "answer": 2,
+      "feedback": "ELIZA là một chatbot nổi tiếng sớm nhất, hoạt động bằng cách khớp các từ khóa (pattern matching) mà không thực sự hiểu ngữ nghĩa. (Giải thích thêm: (Deep Learning)) (Giải thích thêm: (First-order logic))",
+      "uid": "AI_CH01_Q13",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 14,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Hệ chuyên gia (Expert Systems) đầu tiên như DENDRAL có mục đích chính là gì?",
+      "options": [
+        "Giải quyết các bài toán toán học tổng quát.",
+        "Phân tích quang phổ để suy luận ra cấu trúc phân tử hóa học.",
+        "Chẩn đoán các bệnh lý về máu trong y khoa.",
+        "Chơi cờ vua ở cấp độ kiện tướng quốc tế."
+      ],
+      "answer": 1,
+      "feedback": "DENDRAL được phát triển để suy luận cấu trúc phân tử hóa học từ thông tin phổ khối lượng.",
+      "uid": "AI_CH01_Q14",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 15,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Những lý do nào đã dẫn đến 'Mùa đông AI' (AI Winter) đầu tiên vào thập niên 1970? (Chọn các đáp án đúng)",
+      "options": [
+        "Sự thiếu hụt dữ liệu huấn luyện quy mô lớn.",
+        "Sức mạnh tính toán quá thấp, không đủ đáp ứng thuật toán.",
+        "Sự thất bại của hệ chuyên gia MYCIN.",
+        "Những hứa hẹn phóng đại không thể hiện thực hóa từ các nhà nghiên cứu."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "feedback": "Phần cứng quá yếu và những lời hứa hão huyền không đạt được đã khiến nguồn tài trợ bị cắt giảm (AI Winter).",
+      "uid": "AI_CH01_Q15",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Trong AI, quá trình xây dựng mô hình suy nghĩ bằng cách yêu cầu con người nói ra những gì họ nghĩ trong lúc giải bài toán được gọi là 'Introspection' (Nội quan).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Introspection (Nội quan) là quá trình tự quan sát diễn biến tư duy của chính mình.",
+      "uid": "AI_CH01_Q16",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 17,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Sự kiện nào đánh dấu sự trưởng thành của AI như một ngành khoa học (AI becomes a science) vào cuối thập niên 1980?",
+      "options": [
+        "Sự ra đời của hệ chuyên gia XCON tại DEC.",
+        "Sự trở lại mạnh mẽ của phương pháp thống kê và lý thuyết xác suất.",
+        "Chiến thắng của Deep Blue trước nhà vô địch cờ vua thế giới.",
+        "Sự bùng nổ của dữ liệu lớn (Big Data) trên Internet."
+      ],
+      "answer": 1,
+      "feedback": "Vào cuối thập niên 80, AI bắt đầu sử dụng mạnh mẽ các phương pháp dựa trên xác suất, thống kê (như HMM) và thực nghiệm khoa học khắt khe. (Giải thích thêm: (Bayes))",
+      "uid": "AI_CH01_Q17",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 18,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Kinh tế học đóng góp cho AI thông qua việc xây dựng lý thuyết về _____________, giải thích cách một tác tử tối đa hóa lợi ích trong quá trình ra quyết định.",
+      "options": [
+        "Lý thuyết trò chơi (Game theory)",
+        "Lý thuyết độ phức tạp (Complexity theory)",
+        "Lý thuyết tiện ích (Utility theory)",
+        "Lý thuyết điều khiển (Control theory)"
+      ],
+      "answer": 2,
+      "feedback": "Kinh tế học đóng góp Decision theory (Lý thuyết quyết định), trong đó bao gồm Utility theory (Lý thuyết tiện ích).",
+      "uid": "AI_CH01_Q18",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 19,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Theo định lý Gödel (Gödel's Incompleteness Theorem), giới hạn nào của toán học ảnh hưởng đến AI?",
+      "options": [
+        "Máy tính không thể thực hiện các phép toán với số thập phân vô hạn.",
+        "Luôn tồn tại những mệnh đề đúng trong các hệ thống logic hình thức mà không thể chứng minh được.",
+        "Xác suất không bao giờ đạt tới giá trị bằng 1 hoặc 0 tuyệt đối.",
+        "Mọi bài toán thuộc lớp NP-Complete đều không có thuật toán giải chính xác."
+      ],
+      "answer": 1,
+      "feedback": "Định lý bất toàn của Gödel chứng minh rằng có những mệnh đề đúng nhưng không thể chứng minh trong bất kỳ hệ thống suy diễn hình thức nào.",
+      "uid": "AI_CH01_Q19",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 20,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Hai kỹ thuật chính được sử dụng phổ biến trong các hệ thống xử lý ngôn ngữ tự nhiên (NLP) hiện đại (từ 2000s) là gì?",
+      "options": [
+        "Ngữ pháp phi ngữ cảnh (Context-free grammar)",
+        "Mô hình ngôn ngữ xác suất (Probabilistic language models)",
+        "Hệ chuyên gia dựa trên luật (Rule-based expert systems)",
+        "Học máy / Học sâu (Machine Learning / Deep Learning)"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "feedback": "NLP hiện đại từ bỏ phần lớn các hệ thống dựa trên luật cứng ngắc để chuyển sang các mô hình thống kê xác suất và học máy.",
+      "uid": "AI_CH01_Q20",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 21,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Việc giải quyết một bài toán cờ vua là ví dụ điển hình của cách tiếp cận Acting Humanly (Hành động như con người).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Giải quyết cờ vua tập trung vào Acting rationally (hành động hợp lý) để tìm nước cờ dẫn tới kết quả thắng tốt nhất.",
+      "uid": "AI_CH01_Q21",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 22,
+      "type": "fill_blank",
+      "difficulty": "Dễ",
+      "question": "Ngôn ngữ học kết hợp với khoa học máy tính tạo thành lĩnh vực ____________, tập trung vào cách máy tính hiểu ngôn ngữ con người.",
+      "options": [
+        "Thần kinh học",
+        "Trí tuệ nhân tạo (AI)",
+        "Xử lý ngôn ngữ tự nhiên (NLP)",
+        "Khoa học dữ liệu (Data Science)"
+      ],
+      "answer": 2,
+      "feedback": "Xử lý ngôn ngữ tự nhiên (Natural Language Processing - NLP).",
+      "uid": "AI_CH01_Q22",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 23,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Aristotle đã đóng góp quan trọng nào cho cách tiếp cận 'Suy nghĩ hợp lý' (Thinking rationally)?",
+      "options": [
+        "Phát minh ra máy tính cơ học đầu tiên.",
+        "Phát triển hệ thống các tam đoạn luận dùng trong suy luận logic.",
+        "Nghiên cứu về cơ chế truyền tín hiệu qua các nơ-ron thần kinh.",
+        "Đề xuất mô hình kinh tế tối đa hóa lợi nhuận."
+      ],
+      "answer": 1,
+      "feedback": "Aristotle là người đầu tiên hệ thống hóa logic học thông qua các phép tam đoạn luận (syllogisms).",
+      "uid": "AI_CH01_Q23",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 24,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Điều nào sau đây là đặc trưng của một hệ thống thuộc loại Weak AI (AI yếu)?",
+      "options": [
+        "Có khả năng tự nhận thức về sự tồn tại của mình.",
+        "Chỉ được thiết kế để giải quyết một bài toán cụ thể.",
+        "Sở hữu trí tuệ tương đương bộ não của con người.",
+        "Có thể học bất cứ kỹ năng nào một cách độc lập."
+      ],
+      "answer": 1,
+      "feedback": "Weak AI (AI hẹp/yếu) là các hệ thống chỉ được lập trình để thực hiện một nhóm các tác vụ nhất định.",
+      "uid": "AI_CH01_Q24",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 25,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Để hành động một cách hợp lý (Act rationally), một agent có nhất thiết phải thực hiện quá trình suy diễn (inference) một cách liên tục không?",
+      "options": [
+        "Có, suy diễn là nền tảng cốt lõi của mọi hành động hợp lý.",
+        "Không, đôi khi các hành động phản xạ lại đạt hiệu quả hợp lý nhất.",
+        "Có, nếu không có suy diễn, agent không thể tồn tại.",
+        "Không, trong môi trường chưa biết, agent nên ngẫu nhiên thử."
+      ],
+      "answer": [
+        1
+      ],
+      "feedback": "Hành động hợp lý bao hàm cả phản xạ (như rụt tay khỏi bếp nóng) mà không cần qua suy diễn dài dòng. (Giải thích thêm: (reflexes))",
+      "uid": "AI_CH01_Q25",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 26,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Bài kiểm tra Turing yêu cầu máy tính phải tạo ra những lời nói có âm điệu giống hệt giọng của con người thật.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Turing Test tiêu chuẩn chỉ kiểm tra qua giao diện văn bản (teletype), không kiểm tra âm thanh hay ngoại hình vật lý.",
+      "uid": "AI_CH01_Q26",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 27,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Phương pháp tiếp cận AI trong đó mô hình hóa cấu trúc não bộ ở mức độ sinh học thấp nhất được gọi là chủ nghĩa ____________.",
+      "options": [
+        "Kết nối (Connectionism)",
+        "Ký hiệu (Symbolism)",
+        "Tiến hóa (Evolutionism)",
+        "Hành vi (Behaviorism)"
+      ],
+      "answer": 0,
+      "feedback": "Chủ nghĩa kết nối (Connectionism) là cơ sở của Mạng nơ-ron, mô phỏng kết nối các nơ-ron.",
+      "uid": "AI_CH01_Q27",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 28,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Sự xuất hiện của 'Dữ liệu lớn' (Big Data) vào đầu thập niên 2000 có tác động gì đến AI?",
+      "options": [
+        "Giúp các thuật toán học máy đơn giản hoạt động cực kỳ hiệu quả mà không cần thiết kế thuật toán quá phức tạp.",
+        "Khiến máy tính trở nên chậm chạp hơn do bị quá tải dữ liệu đầu vào.",
+        "Làm giảm đi tầm quan trọng của các nhà khoa học dữ liệu do mọi thứ đều tự động.",
+        "Gây ra 'Mùa đông AI' lần thứ 3 do thiếu không gian lưu trữ cứng."
+      ],
+      "answer": 0,
+      "feedback": "Dữ liệu lớn giúp các thuật toán học máy phát huy sức mạnh vượt trội, chứng minh rằng dữ liệu dồi dào đôi khi quan trọng hơn thuật toán tinh vi.",
+      "uid": "AI_CH01_Q28",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối các cách tiếp cận cốt lõi của AI với định nghĩa hoặc thước đo tương ứng của chúng:",
+      "pairs": [
+        {
+          "left": "Acting humanly (Hành động như người)",
+          "right": "Turing Test"
+        },
+        {
+          "left": "Thinking humanly (Suy nghĩ như người)",
+          "right": "Khoa học nhận thức"
+        },
+        {
+          "left": "Thinking rationally (Suy nghĩ hợp lý)",
+          "right": "Quy luật tư duy (Logic)"
+        },
+        {
+          "left": "Acting rationally (Hành động hợp lý)",
+          "right": "Tác tử tối đa hóa lợi ích"
+        }
+      ],
+      "feedback": "Đây là 4 chiều định nghĩa cốt lõi của Trí tuệ nhân tạo (Hành động/Suy nghĩ x Con người/Hợp lý).",
+      "uid": "AI_CH01_Q29",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    },
+    {
+      "id": 30,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp các sự kiện lịch sử của AI theo thứ tự thời gian từ cũ nhất đến mới nhất:",
+      "items": [
+        "Mô hình nơ-ron nhân tạo đầu tiên của McCulloch & Pitts",
+        "Turing Test được Alan Turing đề xuất",
+        "Hội thảo Dartmouth (thuật ngữ Trí tuệ nhân tạo ra đời)",
+        "Kỷ nguyên của các Hệ chuyên gia (như R1/XCON)",
+        "Sự trỗi dậy của Dữ liệu lớn và Deep Learning"
+      ],
+      "feedback": "Thứ tự: Nơ-ron (1943) -> Turing Test (1950) -> Dartmouth (1956) -> Hệ chuyên gia (những năm 80) -> Big Data & Học sâu (sau 2001).",
+      "uid": "AI_CH01_Q30",
+      "chapter": 1,
+      "chapterName": "Chương 1: Giới thiệu về AI (Introduction)"
+    }
+  ],
+  "2": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Tác tử (Agent) là bất cứ thứ gì có khả năng nhận thức môi trường thông qua ____________ và hành động trong môi trường đó thông qua ____________.",
+      "options": [
+        "Bộ xử lý (Processors) / Mạng (Networks)",
+        "Cảm biến (Sensors) / Cơ cấu chấp hành (Actuators)",
+        "Mắt (Eyes) / Tay (Hands)",
+        "Phần mềm (Software) / Phần cứng (Hardware)"
+      ],
+      "answer": 1,
+      "feedback": "Agent giao tiếp với môi trường bằng cách dùng Sensors để nhận thức (perceive) và Actuators để hành động (act).",
+      "uid": "AI_CH02_Q01",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Tính hợp lý (Rationality) đồng nghĩa với tính toàn tri (Omniscience). Một tác tử hợp lý bắt buộc phải biết trước mọi kết quả hành động của mình.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Omniscience (Toàn tri) là biết trước kết quả thực tế, trong khi Rationality (Hợp lý) chỉ là tối đa hóa hiệu suất kỳ vọng dựa trên những gì tác tử nhận thức được cho đến hiện tại.",
+      "uid": "AI_CH02_Q02",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 3,
+      "type": "multiple_select",
+      "difficulty": "Dễ",
+      "question": "Đánh giá hiệu suất (Performance Measure) của một tác tử hút bụi lý tưởng có thể dựa trên các yếu tố nào sau đây? (Chọn các đáp án đúng)",
+      "options": [
+        "Lượng bụi đã hút được.",
+        "Lượng điện năng tiêu thụ (càng ít càng tốt).",
+        "Lượng thời gian bỏ ra để dọn dẹp.",
+        "Kích thước bộ nhớ RAM của tác tử."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Đánh giá hiệu suất dựa trên kết quả ở môi trường: sạch bụi, tiết kiệm điện, nhanh chóng. Dung lượng RAM chỉ là cấu trúc bên trong, không phải tiêu chí đánh giá thành quả.",
+      "uid": "AI_CH02_Q03",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 4,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "PEAS là mô tả về môi trường tác vụ, viết tắt của: Performance measure, Environment, Actuators, và ____________.",
+      "options": [
+        "Software",
+        "Sensors",
+        "States",
+        "System"
+      ],
+      "answer": 1,
+      "feedback": "PEAS = Performance (Hiệu suất), Environment (Môi trường), Actuators (Cơ cấu chấp hành), Sensors (Cảm biến).",
+      "uid": "AI_CH02_Q04",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối các thành phần PEAS với ví dụ tương ứng đối với Tác tử Lái xe taxi tự động:",
+      "pairs": [
+        {
+          "left": "Performance",
+          "right": "Đến nơi an toàn, nhanh chóng, đúng luật, tối đa lợi nhuận"
+        },
+        {
+          "left": "Environment",
+          "right": "Đường xá, các xe khác, người đi bộ, khách hàng"
+        },
+        {
+          "left": "Actuators",
+          "right": "Vô lăng, chân ga, phanh, xi-nhan, còi"
+        },
+        {
+          "left": "Sensors",
+          "right": "Camera, sonar, GPS, công tơ mét"
+        }
+      ],
+      "feedback": "Đây là cách phân tích PEAS kinh điển cho bài toán lái xe tự động.",
+      "uid": "AI_CH02_Q05",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 6,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp quá trình hoạt động cơ bản của một Tác tử có học (Learning Agent) theo thứ tự luồng thông tin:",
+      "items": [
+        "Cảm biến (Sensors) nhận thông tin từ môi trường",
+        "Nhà phê bình (Critic) đánh giá chất lượng dựa trên tiêu chuẩn hiệu suất",
+        "Thành phần học (Learning Element) nhận phản hồi và đưa ra cải tiến",
+        "Thành phần hoạt động (Performance Element) quyết định hành động tiếp theo",
+        "Cơ cấu chấp hành (Actuators) thực thi hành động ra môi trường"
+      ],
+      "feedback": "Sensors -> Critic -> Learning Element -> Performance Element -> Actuators.",
+      "uid": "AI_CH02_Q06",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 7,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Nếu cảm biến của tác tử cung cấp quyền truy cập vào trạng thái hoàn chỉnh của môi trường tại mọi thời điểm, môi trường đó được gọi là:",
+      "options": [
+        "Quan sát toàn phần (Fully observable)",
+        "Quan sát một phần (Partially observable)",
+        "Tất định (Deterministic)",
+        "Động (Dynamic)"
+      ],
+      "answer": 0,
+      "feedback": "Môi trường là Fully observable nếu sensors lấy được đầy đủ trạng thái cần thiết ở mỗi bước.",
+      "uid": "AI_CH02_Q07",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 8,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Trò chơi Cờ vua đối kháng với một người chơi khác là một môi trường Tác tử đơn (Single-agent).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Đây là môi trường Đa tác tử (Multiagent) và có tính cạnh tranh (competitive).",
+      "uid": "AI_CH02_Q08",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 9,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Một môi trường mà trạng thái tiếp theo được xác định hoàn toàn bởi trạng thái hiện tại và hành động do tác tử thực hiện, nhưng ngoại trừ hành động của các tác tử khác, thì được gọi là:",
+      "options": [
+        "Tất định (Deterministic)",
+        "Ngẫu nhiên (Stochastic)",
+        "Chiến lược (Strategic)",
+        "Giai đoạn (Episodic)"
+      ],
+      "answer": 2,
+      "feedback": "Theo AIMA, nếu môi trường deterministic ngoại trừ hành động của agent khác thì gọi là Strategic (Chiến lược).",
+      "uid": "AI_CH02_Q09",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 10,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Trong môi trường ____________ (Episodic), kinh nghiệm của tác tử được chia thành các tình huống độc lập. Hành động ở mỗi tình huống không ảnh hưởng đến các tình huống sau.",
+      "options": [
+        "Tuần tự (Sequential)",
+        "Giai đoạn (Episodic)",
+        "Rời rạc (Discrete)",
+        "Tĩnh (Static)"
+      ],
+      "answer": 1,
+      "feedback": "Episodic (Giai đoạn/Tập): Các quyết định hiện tại không làm thay đổi bài toán ở giai đoạn tiếp theo (ví dụ: phân loại hình ảnh).",
+      "uid": "AI_CH02_Q10",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 11,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối đặc tính của môi trường với định nghĩa đúng của nó:",
+      "pairs": [
+        {
+          "left": "Static (Tĩnh)",
+          "right": "Môi trường không thay đổi trong khi tác tử đang suy nghĩ."
+        },
+        {
+          "left": "Dynamic (Động)",
+          "right": "Môi trường thay đổi liên tục trong lúc tác tử đang ra quyết định."
+        },
+        {
+          "left": "Semidynamic (Bán động)",
+          "right": "Môi trường không đổi, nhưng điểm hiệu suất (thời gian) thay đổi khi tác tử nghĩ."
+        }
+      ],
+      "feedback": "Static: Giải ô chữ không bấm giờ. Dynamic: Lái xe taxi. Semidynamic: Chơi cờ vua có đồng hồ bấm giờ.",
+      "uid": "AI_CH02_Q11",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 12,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Tác tử phản xạ đơn giản (Simple reflex agent) ra quyết định dựa trên điều gì?",
+      "options": [
+        "Lịch sử nhận thức toàn bộ từ trước đến nay.",
+        "Nhận thức hiện tại, bỏ qua toàn bộ lịch sử nhận thức.",
+        "Dự đoán về tương lai của môi trường.",
+        "Kế hoạch dài hạn mà nó đã lập ra."
+      ],
+      "answer": 1,
+      "feedback": "Tác tử phản xạ đơn giản chỉ quan tâm đến percept hiện tại, sử dụng luật điều kiện-hành động (condition-action rules).",
+      "uid": "AI_CH02_Q12",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 13,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Hạn chế lớn nhất của Tác tử phản xạ đơn giản là gì? (Chọn đáp án đúng)",
+      "options": [
+        "Nó đòi hỏi quá nhiều bộ nhớ để lưu trữ.",
+        "Nó chỉ hoạt động tốt nếu môi trường là quan sát toàn phần.",
+        "Nó dễ rơi vào vòng lặp vô hạn trong môi trường quan sát một phần.",
+        "Nó không thể dùng luật điều kiện-hành động."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "feedback": "Vì bỏ qua quá khứ, nếu môi trường không fully observable, nó sẽ không thể biết được trạng thái thực sự và dễ bị lặp vô hạn. (Giải thích thêm: (fully observable))",
+      "uid": "AI_CH02_Q13",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 14,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Tác tử phản xạ dựa trên mô hình (Model-based reflex agent) sử dụng bộ nhớ nội bộ để duy trì thông tin về trạng thái thế giới hiện tại, giúp xử lý các môi trường quan sát một phần.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. 'Mô hình' ở đây là kiến thức về cách thế giới hoạt động để nó tự cập nhật trạng thái nội bộ.",
+      "uid": "AI_CH02_Q14",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Một tác tử biết được trạng thái môi trường nhưng cần thêm ____________ (Goal) để quyết định hành động nào sẽ đưa nó đến tình huống mong muốn.",
+      "options": [
+        "Phần thưởng (Reward)",
+        "Luật lệ (Rules)",
+        "Mục tiêu (Goal)",
+        "Tiện ích (Utility)"
+      ],
+      "answer": 2,
+      "feedback": "Goal-based agent (Tác tử dựa trên mục tiêu) sử dụng thông tin mục tiêu để lựa chọn hành động dẫn tới mục tiêu.",
+      "uid": "AI_CH02_Q15",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 16,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa Tác tử dựa trên mục tiêu (Goal-based) và Tác tử dựa trên tiện ích (Utility-based) là gì?",
+      "options": [
+        "Mục tiêu chỉ phân biệt trạng thái 'đạt/không đạt', còn tiện ích đo lường mức độ 'tốt/hạnh phúc' của trạng thái đó.",
+        "Mục tiêu dùng cho môi trường động, còn tiện ích dùng cho môi trường tĩnh.",
+        "Tiện ích không quan tâm đến trạng thái, chỉ quan tâm đến hành động (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Không có sự khác biệt, hai khái niệm này là một (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": 0,
+      "feedback": "Tiện ích (Utility) là một hàm ánh xạ trạng thái sang số thực, biểu diễn độ thỏa mãn. Mục tiêu chỉ là hệ nhị phân (Goal/Not goal).",
+      "uid": "AI_CH02_Q16",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 17,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp các cấp độ tác tử từ cơ bản/đơn giản nhất đến phức tạp/linh hoạt nhất theo giáo trình AIMA:",
+      "items": [
+        "Tác tử phản xạ đơn giản (Simple reflex agent)",
+        "Tác tử phản xạ dựa trên mô hình (Model-based reflex agent)",
+        "Tác tử dựa trên mục tiêu (Goal-based agent)",
+        "Tác tử dựa trên tiện ích (Utility-based agent)"
+      ],
+      "feedback": "Đơn giản nhất là Simple Reflex -> Model-based -> Goal-based -> phức tạp nhất là Utility-based.",
+      "uid": "AI_CH02_Q17",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 18,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Trong kiến trúc Tác tử học (Learning Agent), thành phần 'Bộ tạo vấn đề' (Problem Generator) có vai trò gì?",
+      "options": [
+        "Tạo ra các lỗi để hệ thống tự sập và khởi động lại.",
+        "Đề xuất các hành động mới để khám phá môi trường, thay vì chỉ khai thác tối ưu hiện tại.",
+        "Sinh ra các bài toán ngẫu nhiên cho người dùng giải.",
+        "Ngăn cản tác tử làm những hành động an toàn theo lối mòn."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "feedback": "Problem Generator có nhiệm vụ xúi giục tác tử khám phá (exploration) thực hiện những hành động mới có thể tối ưu hơn trong tương lai, thay vì chỉ dậm chân tại chỗ.",
+      "uid": "AI_CH02_Q18",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 19,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Bản mô tả phần mềm biến một chuỗi nhận thức thành một hành động cụ thể được gọi là gì?",
+      "options": [
+        "Chương trình tác tử (Agent Program)",
+        "Kiến trúc tác tử (Agent Architecture)",
+        "Môi trường (Environment)",
+        "Bộ cảm biến (Sensor)"
+      ],
+      "answer": 0,
+      "feedback": "Agent = Architecture (phần cứng/nền tảng tính toán) + Program (chương trình phần mềm).",
+      "uid": "AI_CH02_Q19",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 20,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Một môi trường 'Rời rạc' (Discrete) là môi trường có số lượng các trạng thái, nhận thức và hành động là vô hạn và không thể đếm được.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Discrete là hữu hạn hoặc vô hạn đếm được (như cờ vua). Continuous (Liên tục) mới là không đếm được (như lái xe thực tế).",
+      "uid": "AI_CH02_Q20",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 21,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Nối loại Môi trường với một ứng dụng đặc trưng nhất:",
+      "pairs": [
+        {
+          "left": "Cờ vua (không bấm giờ)",
+          "right": "Fully observable, Multiagent, Deterministic, Static, Discrete"
+        },
+        {
+          "left": "Lái xe taxi tự động",
+          "right": "Partially observable, Multiagent, Stochastic, Dynamic, Continuous"
+        },
+        {
+          "left": "Phân loại hình ảnh y tế",
+          "right": "Fully observable, Single-agent, Episodic, Static, Continuous"
+        },
+        {
+          "left": "Giao dịch cổ phiếu",
+          "right": "Partially observable, Multiagent, Stochastic, Dynamic, Discrete"
+        }
+      ],
+      "feedback": "Đây là các ví dụ phân loại môi trường nổi tiếng trong sách AIMA (Bảng 2.6).",
+      "uid": "AI_CH02_Q21",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 22,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Môi trường mà tác tử biết trước hoàn toàn 'luật chơi' hay các quy luật vật lý tác động đến kết quả hành động được gọi là môi trường ____________ (Known).",
+      "options": [
+        "Tất định (Deterministic)",
+        "Toàn phần (Fully observable)",
+        "Đã biết (Known)",
+        "Liên tục (Continuous)"
+      ],
+      "answer": 2,
+      "feedback": "Known/Unknown liên quan đến kiến thức của tác tử về quy luật môi trường. Fully/Partially observable liên quan đến những gì cảm biến nhìn thấy hiện tại.",
+      "uid": "AI_CH02_Q22",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 23,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trong môi trường máy tính/Internet, một 'Tác tử phần mềm' (Software Agent / Softbot) thường sử dụng gì để làm Actuators?",
+      "options": [
+        "Bánh xe, cánh tay robot (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Gửi các gói tin mạng, ghi file, hiện hiển thị lên màn hình.",
+        "Camera, bàn phím, chuột (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Động cơ điện, loa ngoài (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": 1,
+      "feedback": "Softbot không có cơ thể vật lý. Actuators của nó là các hàm API ghi file, gửi mạng, hiển thị GUI.",
+      "uid": "AI_CH02_Q23",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 24,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Trạng thái nội bộ (Internal state) trong Tác tử phản xạ dựa trên mô hình phụ thuộc vào 2 loại tri thức nào?",
+      "options": [
+        "Cách thế giới tiến hóa độc lập và Cách hành động của tác tử ảnh hưởng đến thế giới.",
+        "Trạng thái tương lai hoàn hảo và Hàm phần thưởng (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Kiến thức về các tác tử khác và Luật đạo đức (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Thuật toán tìm kiếm và Cây quyết định (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": 0,
+      "feedback": "Để duy trì mô hình thế giới, tác tử cần biết (1) thế giới tự tiến hóa ra sao, và (2) hành động của mình làm thế giới thay đổi thế nào.",
+      "uid": "AI_CH02_Q24",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 25,
+      "type": "multiple_select",
+      "difficulty": "Dễ",
+      "question": "Tính tự chủ (Autonomy) của một tác tử thể hiện qua việc:",
+      "options": [
+        "Hành vi của nó được xác định dựa trên chính kinh nghiệm và khả năng học hỏi của nó.",
+        "Nó hoàn toàn không có bất kỳ kiến thức nền nào từ người tạo ra nó.",
+        "Nó có thể thay thế hoàn toàn con người trong mọi công việc.",
+        "Nó không phụ thuộc 100% vào các giả định cứng nhắc do lập trình viên thiết lập."
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "feedback": "Autonomy là khả năng tự bù đắp phần kiến thức còn thiếu thông qua việc tự học (learning), không dựa dẫm hoàn toàn vào kiến thức lập trình sẵn. (Giải thích thêm: (hard-coded))",
+      "uid": "AI_CH02_Q25",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 26,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Môi trường mà hệ thống gợi ý sản phẩm (như Amazon, Netflix) hoạt động là môi trường Tập/Giai đoạn (Episodic) hoàn toàn độc lập.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Hệ thống gợi ý mang tính Tuần tự (Sequential) vì các gợi ý hiện tại ảnh hưởng trực tiếp đến sở thích và tương tác của người dùng trong tương lai.",
+      "uid": "AI_CH02_Q26",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 27,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Điều nào sau đây là Môi trường của 'Tác tử chẩn đoán y tế'?",
+      "options": [
+        "Màn hình, máy in.",
+        "Nhập thông tin triệu chứng từ bàn phím.",
+        "Bệnh nhân, bệnh viện, nhân viên y tế.",
+        "Chẩn đoán đúng bệnh, bệnh nhân khỏe lại."
+      ],
+      "answer": 2,
+      "feedback": "Bệnh nhân và bệnh viện là Environment. Chẩn đoán đúng là Performance. Màn hình là Actuator. Bàn phím là Sensor.",
+      "uid": "AI_CH02_Q27",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 28,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Cấu trúc hàm đánh giá (Evaluation function) của Tác tử dựa trên ___________ (Utility) ánh xạ từ một trạng thái (hoặc chuỗi trạng thái) sang một số thực thể hiện mức độ hài lòng.",
+      "options": [
+        "Reflex (Phản xạ)",
+        "Utility (Tiện ích)",
+        "Goal (Mục tiêu)",
+        "Learning (Học)"
+      ],
+      "answer": 1,
+      "feedback": "Tác tử Utility dùng hàm utility để gán điểm số thực (thể hiện sự thỏa mãn) cho mỗi trạng thái.",
+      "uid": "AI_CH02_Q28",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối kiến trúc Tác tử với nguyên lý cốt lõi của nó:",
+      "pairs": [
+        {
+          "left": "Simple reflex agent",
+          "right": "Nếu Điều kiện X đúng, thực hiện Hành động Y (Không cần nhớ quá khứ)"
+        },
+        {
+          "left": "Model-based reflex agent",
+          "right": "Cập nhật trạng thái nội bộ dựa trên việc theo dõi thế giới diễn biến ra sao"
+        },
+        {
+          "left": "Goal-based agent",
+          "right": "Tìm kiếm và Lập kế hoạch để đi đến một trạng thái đích mong muốn"
+        },
+        {
+          "left": "Learning agent",
+          "right": "Dùng phản hồi từ nhà phê bình để cải thiện hành vi thông qua tự học"
+        }
+      ],
+      "feedback": "Đây là 4 nguyên lý của 4 kiến trúc tác tử căn bản.",
+      "uid": "AI_CH02_Q29",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    },
+    {
+      "id": 30,
+      "type": "ordering",
+      "difficulty": "Dễ",
+      "question": "Một vòng lặp tương tác cơ bản giữa Tác tử và Môi trường diễn ra theo thứ tự nào?",
+      "items": [
+        "Môi trường sinh ra tín hiệu/trạng thái",
+        "Tác tử nhận thức thông qua cảm biến (Sensors)",
+        "Chương trình tác tử quyết định hành động",
+        "Tác tử thực thi thông qua cơ cấu chấp hành (Actuators)",
+        "Môi trường thay đổi dựa trên tác động của tác tử"
+      ],
+      "feedback": "Môi trường (trạng thái) -> Nhận thức -> Xử lý (Program) -> Hành động -> Môi trường thay đổi.",
+      "uid": "AI_CH02_Q30",
+      "chapter": 2,
+      "chapterName": "Chương 2: Tác tử thông minh (Intelligent Agents)"
+    }
+  ],
+  "3": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Quá trình xem xét và quyết định những hành động, trạng thái nào cần đưa vào xem xét để tìm kiếm giải pháp được gọi là gì?",
+      "options": [
+        "Kiểm tra mục tiêu (Goal Test)",
+        "Định dạng bài toán (Problem Formulation)",
+        "Đo lường hiệu suất (Performance Measure)",
+        "Tìm kiếm Heuristic (Heuristic Search)"
+      ],
+      "answer": 1,
+      "feedback": "Problem formulation (định dạng bài toán) là quá trình trích xuất các hành động và trạng thái cần thiết để tạo thành một bài toán tìm kiếm từ một mục tiêu ban đầu.",
+      "uid": "AI_CH03_Q01",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 2,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Một bài toán tìm kiếm (Search Problem) được định nghĩa chính thức bao gồm những thành phần nào sau đây? (Chọn các đáp án đúng)",
+      "options": [
+        "Trạng thái ban đầu (Initial State)",
+        "Mô hình chuyển đổi & Hành động",
+        "Kiểm tra mục tiêu & Chi phí đường đi",
+        "Hàm Heuristic (Heuristic Function)"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Một bài toán tìm kiếm gốc không bắt buộc phải có hàm Heuristic. Hàm Heuristic chỉ là tri thức bổ sung để giải bài toán nhanh hơn (Informed Search). (Giải thích thêm: (Transition Model) (Actions)) (Giải thích thêm: (Goal Test) (Path Cost))",
+      "uid": "AI_CH03_Q02",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 3,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Trong cây tìm kiếm, thuật toán ____________ Search (Tìm kiếm theo đồ thị) khác với Tree Search ở chỗ nó duy trì một 'tập đã khám phá' (explored set / closed list) để tránh việc lặp lại các trạng thái đã xét.",
+      "options": [
+        "Heuristic",
+        "Graph",
+        "Tree",
+        "Bidirectional"
+      ],
+      "answer": 1,
+      "feedback": "Graph Search lưu lại các trạng thái đã duyệt trong 'explored set' để tránh vòng lặp vô hạn hoặc tốn công duyệt lại, trong khi Tree Search không lưu.",
+      "uid": "AI_CH03_Q03",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 4,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối các tiêu chí đánh giá hiệu suất của một thuật toán tìm kiếm với ý nghĩa của nó:",
+      "pairs": [
+        {
+          "left": "Completeness (Tính đầy đủ)",
+          "right": "Đảm bảo luôn tìm thấy nghiệm (nếu tồn tại nghiệm)"
+        },
+        {
+          "left": "Optimality (Tính tối ưu)",
+          "right": "Đảm bảo tìm được nghiệm có chi phí thấp nhất"
+        },
+        {
+          "left": "Time complexity (Độ phức tạp thời gian)",
+          "right": "Mất bao lâu để tìm ra một giải pháp"
+        },
+        {
+          "left": "Space complexity (Độ phức tạp không gian)",
+          "right": "Cần bao nhiêu bộ nhớ trong quá trình tìm kiếm"
+        }
+      ],
+      "feedback": "Đây là 4 tiêu chí cốt lõi để đánh giá và so sánh bất kỳ thuật toán tìm kiếm nào.",
+      "uid": "AI_CH03_Q04",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 5,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Với Tìm kiếm theo chiều rộng (BFS - Breadth-First Search), cấu trúc dữ liệu nào thường được sử dụng cho tập biên (Frontier)?",
+      "options": [
+        "Ngăn xếp (Stack - LIFO)",
+        "Hàng đợi (Queue - FIFO)",
+        "Hàng đợi ưu tiên (Priority Queue)",
+        "Danh sách liên kết đôi (Doubly Linked List)"
+      ],
+      "answer": 1,
+      "feedback": "BFS sử dụng FIFO Queue (Vào trước ra trước) để luôn mở rộng các nút ở độ sâu nông nhất trước.",
+      "uid": "AI_CH03_Q05",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 6,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Tìm kiếm theo chiều rộng (BFS) luôn luôn là thuật toán tìm ra nghiệm Tối ưu (Optimal) trong mọi trường hợp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. BFS chỉ tối ưu khi tất cả các bước (hành động) đều có chi phí ngang nhau. Nếu chi phí khác nhau, BFS sẽ chỉ tìm ra đường đi ngắn nhất về số bước, chưa chắc là chi phí thấp nhất.",
+      "uid": "AI_CH03_Q06",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 7,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Nhược điểm lớn nhất của Tìm kiếm theo chiều rộng (BFS) là gì?",
+      "options": [
+        "Không bao giờ tìm được nghiệm (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Tiêu tốn quá nhiều bộ nhớ (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Dễ bị mắc kẹt vào vòng lặp vô hạn (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Không thể giải các bài toán có không gian trạng thái rời rạc."
+      ],
+      "answer": 1,
+      "feedback": "Độ phức tạp không gian của BFS là O(b^d). Với b (hệ số phân nhánh) lớn, bộ nhớ sẽ cạn kiệt rất nhanh trước khi thuật toán kịp hết thời gian chạy. (Giải thích thêm: (Độ phức tạp không gian rất lớn))",
+      "uid": "AI_CH03_Q07",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 8,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán nào mở rộng nút có chi phí đường đi g(n) từ nút gốc thấp nhất?",
+      "options": [
+        "BFS (Tìm kiếm chiều rộng)",
+        "DFS (Tìm kiếm chiều sâu)",
+        "Uniform-Cost Search (Tìm kiếm chi phí đồng nhất)",
+        "Greedy Best-First Search (Tìm kiếm tham lam)"
+      ],
+      "answer": 2,
+      "feedback": "Uniform-Cost Search (UCS) sắp xếp tập biên bằng hàng đợi ưu tiên theo g(n). Nhờ đó nó hoàn chỉnh và tối ưu với mọi chi phí bước đi > 0.",
+      "uid": "AI_CH03_Q08",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "difficulty": "Dễ",
+      "question": "Tìm kiếm theo chiều sâu (DFS) sử dụng cấu trúc dữ liệu ____________ (LIFO) cho tập biên, ưu tiên mở rộng nút sâu nhất hiện tại.",
+      "options": [
+        "Hàng đợi (Queue)",
+        "Cây (Tree)",
+        "Ngăn xếp (Stack)",
+        "Mảng (Array)"
+      ],
+      "answer": 2,
+      "feedback": "DFS dùng Stack (LIFO - Vào sau ra trước) để đi sâu xuống một nhánh cho đến khi kết thúc rồi mới quay lui.",
+      "uid": "AI_CH03_Q09",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 10,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Tìm kiếm theo chiều sâu (DFS) phiên bản Tree Search luôn luôn hoàn chỉnh (Complete) trong không gian trạng thái hữu hạn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Dù không gian hữu hạn, Tree Search DFS vẫn có thể đi vào vòng lặp vô hạn (chu trình) dẫn đến không bao giờ dừng. Phải dùng Graph Search (hoặc hạn chế vòng lặp) mới hoàn chỉnh.",
+      "uid": "AI_CH03_Q10",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 11,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Nối các thuật toán tìm kiếm mù (Uninformed) với độ phức tạp Không gian (Space complexity) của chúng (b = hệ số phân nhánh, d = độ sâu nghiệm, m = độ sâu tối đa):",
+      "pairs": [
+        {
+          "left": "BFS (Breadth-First Search)",
+          "right": "O(b^d)"
+        },
+        {
+          "left": "DFS (Depth-First Search)",
+          "right": "O(b * m)"
+        },
+        {
+          "left": "IDS (Iterative Deepening Search)",
+          "right": "O(b * d)"
+        },
+        {
+          "left": "Bidirectional Search",
+          "right": "O(b^(d/2))"
+        }
+      ],
+      "feedback": "Điểm mạnh tuyệt đối của DFS và IDS là không gian nhớ tuyến tính (O(bm) hoặc O(bd)), rất tiết kiệm RAM so với O(b^d) của BFS.",
+      "uid": "AI_CH03_Q11",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 12,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp quá trình hoạt động của thuật toán Tìm kiếm sâu dần (Iterative Deepening Search - IDS):",
+      "items": [
+        "Thiết lập giới hạn độ sâu ban đầu L = 0",
+        "Thực hiện Tìm kiếm sâu hạn chế (DLS) với độ sâu tối đa L",
+        "Nếu DLS tìm thấy nghiệm, trả về nghiệm đó",
+        "Nếu DLS không tìm thấy nghiệm (do chạm đáy L), tăng L lên L = L + 1",
+        "Bắt đầu lại DLS từ trạng thái gốc với giới hạn L mới"
+      ],
+      "feedback": "IDS thực chất là việc gọi lại DLS lặp đi lặp lại với độ sâu L tăng dần (0, 1, 2...) cho đến khi chạm được nghiệm.",
+      "uid": "AI_CH03_Q12",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 13,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Tại sao thuật toán Tìm kiếm sâu dần (Iterative Deepening Search - IDS) thường được coi là thuật toán tìm kiếm mù tốt nhất cho các không gian tìm kiếm lớn?",
+      "options": [
+        "Nó đòi hỏi rất ít bộ nhớ (giống DFS) (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Nó luôn tìm thấy nghiệm và tìm nghiệm tối ưu nếu chi phí các bước bằng nhau.",
+        "Nó chạy nhanh hơn BFS hàng nghìn lần trong mọi trường hợp.",
+        "Nó là thuật toán có thông tin nên biết trước đường đi."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "feedback": "IDS kết hợp được ưu điểm của cả BFS (Hoàn chỉnh & Tối ưu) và DFS (Tiết kiệm bộ nhớ). Mặc dù duyệt lại các nút nông nhiều lần, tổng thời gian vẫn cùng cấp O(b^d) với BFS. (Giải thích thêm: (giống BFS)) (Giải thích thêm: (informed search))",
+      "uid": "AI_CH03_Q13",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 14,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Các thuật toán BFS, DFS, UCS thuộc nhóm tìm kiếm mù (Uninformed Search) bởi vì:",
+      "options": [
+        "Chúng không biết cách kiểm tra mục tiêu (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Chúng không được cung cấp thông tin nào khác ngoài định nghĩa cơ bản của bài toán.",
+        "Chúng luôn chọn ngẫu nhiên các đường đi (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Chúng không thể tìm thấy nghiệm (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": 1,
+      "feedback": "Uninformed (Blind) search chỉ biết mở rộng nút theo trạng thái và luật chơi, không có 'gợi ý' (Heuristic) về việc nút nào gần đích hơn. (Giải thích thêm: (Goal Test))",
+      "uid": "AI_CH03_Q14",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán tìm kiếm ____________ (Informed/Heuristic Search) sử dụng một hàm đánh giá f(n) kết hợp với tri thức đặc thù của miền để ưu tiên mở rộng các nút hứa hẹn nhất.",
+      "options": [
+        "Có thông tin (Informed)",
+        "Mù (Uninformed)",
+        "Sâu dần (Iterative)",
+        "Hai chiều (Bidirectional)"
+      ],
+      "answer": 0,
+      "feedback": "Informed search sử dụng hàm Heuristic h(n) mang 'thông tin' ước tính để hướng tìm kiếm thẳng về phía đích.",
+      "uid": "AI_CH03_Q15",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 16,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Hàm heuristic h(n) biểu diễn ý nghĩa gì?",
+      "options": [
+        "Chi phí thực tế để đi từ gốc đến nút n.",
+        "Ước lượng chi phí rẻ nhất để đi từ nút n đến mục tiêu đích.",
+        "Tổng số trạng thái đã được duyệt cho đến hiện tại.",
+        "Độ sâu của nút n trong cây tìm kiếm."
+      ],
+      "answer": 1,
+      "feedback": "h(n) là hàm ước tính (estimated cost). Ví dụ: khoảng cách đường chim bay từ thành phố hiện tại đến thành phố đích.",
+      "uid": "AI_CH03_Q16",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 17,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Tìm kiếm tốt nhất đầu tiên tham lam (Greedy Best-First Search) sử dụng hàm đánh giá f(n) như thế nào?",
+      "options": [
+        "f(n) = g(n) (chỉ quan tâm đến chi phí từ gốc)",
+        "f = h",
+        "f(n) = g(n) + h(n)",
+        "f(n) = g(n) - h(n)"
+      ],
+      "answer": 1,
+      "feedback": "Greedy Best-First chỉ quan tâm xem nút nào có vẻ gần đích nhất (f(n) = h(n)) mà hoàn toàn lờ đi cái giá đã phải trả để đến được nút đó (g(n)). (Giải thích thêm: (n) (n) (chỉ quan tâm đến chi phí ước tính đến đích))",
+      "uid": "AI_CH03_Q17",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 18,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán Greedy Best-First Search luôn luôn tìm được đường đi tối ưu (ngắn nhất) đến đích.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Vì nó có tính 'tham lam', nó chỉ nhìn vào đích trước mắt mà lờ đi tổng chi phí đường đi, dẫn đến việc thường xuyên chọn sai đường tối ưu, thậm chí mắc kẹt (incomplete).",
+      "uid": "AI_CH03_Q18",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 19,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán A* (A-star) kết hợp hàm g(n) và h(n) để tạo thành hàm f(n) = g(n) + h(n). Ý nghĩa của f(n) là gì?",
+      "options": [
+        "Ước tính chi phí của đường đi rẻ nhất bắt đầu từ gốc, đi qua nút n, và đến đích.",
+        "Chi phí thực tế từ n đến mục tiêu (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Thời gian dự kiến thuật toán sẽ chạy để xét xong nút n.",
+        "Chênh lệch chi phí giữa hành động tốt nhất và tệ nhất."
+      ],
+      "answer": 0,
+      "feedback": "g(n) là chi phí đã trả (từ gốc tới n). h(n) là chi phí dự kiến (từ n tới đích). Vậy f(n) là tổng chi phí đường đi ước tính đi qua n.",
+      "uid": "AI_CH03_Q19",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 20,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các hàm đánh giá f(n) với tên thuật toán tương ứng:",
+      "pairs": [
+        {
+          "left": "f(n) = g(n)",
+          "right": "Uniform-Cost Search (UCS)"
+        },
+        {
+          "left": "f(n) = h(n)",
+          "right": "Greedy Best-First Search"
+        },
+        {
+          "left": "f(n) = g(n) + h(n)",
+          "right": "A* Search"
+        }
+      ],
+      "feedback": "A* là sự kết hợp điểm mạnh của cả UCS (tối ưu, chắc chắn) và Greedy (hướng đích nhanh).",
+      "uid": "AI_CH03_Q20",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 21,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Để thuật toán A* đảm bảo tìm được nghiệm Tối ưu (Optimal) trong tìm kiếm trên đồ thị (Graph Search), hàm heuristic h(n) phải thỏa mãn những điều kiện nào?",
+      "options": [
+        "Phải luôn bằng 0.",
+        "Phải Chấp nhận được.",
+        "Phải Nhất quán (Consistent / Monotonic).",
+        "Phải lớn hơn hàm g(n)."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "feedback": "Trong Tree Search, h(n) chỉ cần Admissible. Nhưng trong Graph Search (có lưu tập đã xét), h(n) phải Consistent (nhất quán) để tránh việc vô tình loại bỏ một đường đi tốt hơn vừa tìm thấy. (Giải thích thêm: (Admissible - không bao giờ đánh giá quá cao chi phí đến đích))",
+      "uid": "AI_CH03_Q21",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 22,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Một hàm heuristic h(n) được gọi là ____________ (Admissible) nếu nó không bao giờ đánh giá quá cao chi phí để đi tới đích. Nghĩa là h(n) ≤ h*(n) với mọi n (trong đó h* là chi phí thực sự).",
+      "options": [
+        "Chấp nhận được (Admissible)",
+        "Nhất quán (Consistent)",
+        "Áp đảo (Dominant)",
+        "Tối ưu (Optimal)"
+      ],
+      "answer": 0,
+      "feedback": "Admissible (Chấp nhận được / Lạc quan): Luôn nghĩ con đường tới đích rẻ hơn hoặc bằng thực tế, không bao giờ bi quan.",
+      "uid": "AI_CH03_Q22",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 23,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Tính Nhất quán (Consistency) của hàm heuristic h(n) được biểu diễn bằng bất đẳng thức tam giác nào sau đây (với c là chi phí bước đi từ n sang n')?",
+      "options": [
+        "h(n) ≤ c(n, a, n') + h(n')",
+        "h(n) ≥ c(n, a, n') + h(n')",
+        "h(n) = g(n) + h(n')",
+        "h(n) + h(n') ≤ c(n, a, n')"
+      ],
+      "answer": 0,
+      "feedback": "Tính nhất quán (Monotonicity): Chi phí ước tính từ n đến đích không được lớn hơn chi phí bước đi c từ n đến n' cộng với chi phí ước tính từ n' đến đích.",
+      "uid": "AI_CH03_Q23",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 24,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Nếu một hàm heuristic h(n) là Nhất quán (Consistent), thì nó tự động được đảm bảo là Chấp nhận được (Admissible).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Consistency là một điều kiện khắt khe hơn Admissibility. Mọi hàm Consistent đều Admissible, nhưng ngược lại thì không chắc chắn.",
+      "uid": "AI_CH03_Q24",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 25,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Giả sử bạn có 2 hàm heuristic h1 và h2 đều admissible. Nếu với mọi nút n, ta luôn có h2(n) ≥ h1(n), điều nào sau đây là ĐÚNG?",
+      "options": [
+        "h1 trội hơn h2 và h1 sẽ duyệt ít nút hơn.",
+        "h2 trội hơn h1 và A* dùng h2 sẽ duyệt ít nút hơn.",
+        "Cả 2 hàm sẽ duyệt chính xác cùng số lượng nút.",
+        "h2 không còn admissible nữa."
+      ],
+      "answer": 1,
+      "feedback": "Tính trội (Dominance): Hàm nào có giá trị lớn hơn (nhưng vẫn <= h*) thì sẽ càng gần với giá trị thực h* hơn, giúp thuật toán A* cắt tỉa không gian tìm kiếm tốt hơn và duyệt ít nút hơn. (Giải thích thêm: (dominates)) (Giải thích thêm: (dominates) (hoặc bằng))",
+      "uid": "AI_CH03_Q25",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 26,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Đặc điểm nào sau đây thuộc về thuật toán A* (A-star)? (Chọn các đáp án đúng)",
+      "options": [
+        "Hoàn chỉnh (Complete) - chắc chắn tìm được nghiệm nếu tồn tại.",
+        "Tối ưu - luôn tìm được nghiệm ngắn nhất nếu heuristic admissible/consistent.",
+        "Tối ưu về số lượng nút mở rộng (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Bộ nhớ sử dụng cực thấp, hoạt động tương tự DFS."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "A* hoàn chỉnh, tối ưu và mở rộng ít nút nhất có thể. Tuy nhiên, nó lại ngốn rất nhiều RAM (không gian lưu trữ) do phải lưu mọi nút vào bộ nhớ. (Giải thích thêm: (Optimal)) (Giải thích thêm: không có thuật toán nào mở rộng ít nút hơn A* với cùng một hàm heuristic.)",
+      "uid": "AI_CH03_Q26",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 27,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp độ phức tạp Không gian (RAM) của các thuật toán tìm kiếm từ TIẾT KIỆM BỘ NHỚ NHẤT đến TỐN BỘ NHỚ NHẤT:",
+      "items": [
+        "DFS (Depth-First Search)",
+        "IDS (Iterative Deepening Search)",
+        "BFS (Breadth-First Search)",
+        "A* (A-star Graph Search)"
+      ],
+      "feedback": "DFS và IDS rất tiết kiệm bộ nhớ (O(bm)). BFS lưu toàn bộ biên (O(b^d)). A* còn tồi tệ hơn vì phải lưu toàn bộ đồ thị đã duyệt vào RAM (explored set).",
+      "uid": "AI_CH03_Q27",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 28,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán IDA* (Iterative Deepening A*) giải quyết điểm yếu lớn nhất của A* là ____________, bằng cách mượn cơ chế duyệt lặp của IDS, chỉ lưu trữ một nhánh đường đi tại một thời điểm.",
+      "options": [
+        "Tính hoàn chỉnh (Completeness)",
+        "Tiêu tốn quá nhiều bộ nhớ (Space Complexity)",
+        "Thời gian chạy chậm (Time Complexity)",
+        "Tính tối ưu (Optimality)"
+      ],
+      "answer": 1,
+      "feedback": "Điểm nghẽn lớn nhất của A* là bộ nhớ. IDA* giải quyết điều này bằng cách kết hợp A* với kỹ thuật duyệt DFS/IDS để giảm RAM xuống mức tuyến tính.",
+      "uid": "AI_CH03_Q28",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Trong bài toán 8-puzzle (Trò chơi xếp 8 ô vuông), ghép nối cách tính của 2 hàm heuristic kinh điển:",
+      "pairs": [
+        {
+          "left": "h1(n): Số ô đặt sai vị trí",
+          "right": "Đếm xem có bao nhiêu ô hiện tại không nằm ở vị trí đích"
+        },
+        {
+          "left": "h2(n): Khoảng cách Manhattan",
+          "right": "Tổng khoảng cách theo hàng và cột từ vị trí hiện tại của mỗi ô đến vị trí đích"
+        }
+      ],
+      "feedback": "Cả hai đều admissible, nhưng h2 luôn lớn hơn hoặc bằng h1, tức là h2 trội (dominates) h1, do đó h2 hiệu quả hơn cho A*.",
+      "uid": "AI_CH03_Q29",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    },
+    {
+      "id": 30,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Làm thế nào để tạo ra một hàm heuristic 'chấp nhận được' (admissible) cho một bài toán phức tạp?",
+      "options": [
+        "Nhân đôi chi phí thực tế lên 2 lần (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Tạo ra một 'bài toán nới lỏng' bằng cách loại bỏ một số luật lệ cấm, và giải bài toán dễ hơn đó.",
+        "Chọn ngẫu nhiên một con số bất kỳ (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Đếm tổng số trạng thái có thể có (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "Relaxed problem (Bài toán nới lỏng) là phương pháp kinh điển để thiết kế hàm heuristic. Ví dụ: bỏ qua vật cản, tính đường chim bay sẽ ra khoảng cách tối thiểu -> luôn admissible. (Giải thích thêm: (relaxed problem))",
+      "uid": "AI_CH03_Q30",
+      "chapter": 3,
+      "chapterName": "Chương 3: Giải quyết vấn đề bằng Tìm kiếm"
+    }
+  ],
+  "4": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Tìm kiếm cục bộ (Local Search) khác biệt cốt lõi nhất với tìm kiếm hệ thống (như A*, BFS) ở điểm nào?",
+      "options": [
+        "Nó luôn tìm được giải pháp tối ưu toàn cục (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Nó giữ toàn bộ cây tìm kiếm trong bộ nhớ để quay lui khi cần.",
+        "Nó chỉ hoạt động với trạng thái hiện tại và thường không giữ lại lịch sử tìm kiếm.",
+        "Nó chạy chậm hơn rất nhiều (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 2,
+      "feedback": "Local search di chuyển từ trạng thái này sang trạng thái lân cận mà không lưu lại đường đi (path) trong RAM, giúp tiết kiệm không gian bộ nhớ. (Giải thích thêm: (hoặc một số trạng thái))",
+      "uid": "AI_CH04_Q01",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 2,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán tìm kiếm ____________ (Hill-climbing) liên tục di chuyển về hướng tăng giá trị của hàm mục tiêu (hoặc giảm chi phí) và dừng lại khi đạt đỉnh.",
+      "options": [
+        "Leo đồi (Hill-climbing)",
+        "Luyện kim (Simulated Annealing)",
+        "Chùm tia (Beam Search)",
+        "Di truyền (Genetic Algorithm)"
+      ],
+      "answer": 0,
+      "feedback": "Hill-climbing (Leo đồi) là thuật toán tìm kiếm cục bộ cơ bản nhất, giống như việc 'leo lên núi trong sương mù'.",
+      "uid": "AI_CH04_Q02",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 3,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán leo đồi (Hill-climbing) thường gặp phải những vấn đề nan giải nào khiến nó bị kẹt lại? (Chọn các đáp án đúng)",
+      "options": [
+        "Cực đại địa phương (Local Maxima).",
+        "Gờ / Dãy núi (Ridges).",
+        "Hết bộ nhớ (Out of Memory).",
+        "Cao nguyên / Bằng phẳng (Plateaux)."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Hill-climbing không tốn bộ nhớ (O(1) memory), nhưng nó dễ bị kẹt ở cực đại địa phương, ridges, hoặc di chuyển lặp lại vô nghĩa trên cao nguyên (plateaux).",
+      "uid": "AI_CH04_Q03",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Thuật toán leo đồi luôn luôn hoàn chỉnh (Complete) - tức là chắc chắn tìm được mục tiêu nếu mục tiêu tồn tại.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Vì nó có thể bị kẹt vĩnh viễn ở cực đại địa phương (local maxima) và không bao giờ đến được đích.",
+      "uid": "AI_CH04_Q04",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 5,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Thuật toán Luyện kim nhân tạo (Simulated Annealing) có khả năng thoát khỏi cực đại địa phương bằng cách nào?",
+      "options": [
+        "Nó quay lui (backtrack) về trạng thái khởi đầu (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Nó thỉnh thoảng chấp nhận các bước đi tồi tệ với một xác suất giảm dần theo thời gian.",
+        "Nó gọi thuật toán A* để tìm đường thoát (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Nó kiểm tra tất cả các đỉnh núi (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": 1,
+      "feedback": "Simulated Annealing dùng một 'nhiệt độ' T. Ban đầu T lớn, nó dễ chấp nhận bước đi tồi (để nhảy ra khỏi local maxima). Về sau T giảm dần (nguội đi), nó biến thành hill-climbing bình thường. (Giải thích thêm: (bad moves) (Nhiệt độ T giảm))",
+      "uid": "AI_CH04_Q05",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 6,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Ghép nối các thuật toán tìm kiếm cục bộ với đặc trưng cốt lõi của chúng:",
+      "pairs": [
+        {
+          "left": "Stochastic hill-climbing",
+          "right": "Chọn ngẫu nhiên một trong số các bước đi đi lên (tốt hơn)"
+        },
+        {
+          "left": "First-choice hill-climbing",
+          "right": "Sinh ngẫu nhiên các trạng thái lân cận cho đến khi tìm được trạng thái tốt hơn thì chọn luôn"
+        },
+        {
+          "left": "Random-restart hill-climbing",
+          "right": "Tiến hành leo đồi nhiều lần từ các trạng thái khởi đầu ngẫu nhiên khác nhau"
+        },
+        {
+          "left": "Simulated annealing",
+          "right": "Chấp nhận bước đi tệ hơn với xác suất e^(ΔE/T)"
+        }
+      ],
+      "feedback": "Đây là các biến thể nổi tiếng nhất để khắc phục điểm yếu của Hill-climbing truyền thống.",
+      "uid": "AI_CH04_Q06",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 7,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán Tìm kiếm chùm tia cục bộ (Local Beam Search) duy trì bao nhiêu trạng thái tại mỗi bước?",
+      "options": [
+        "1 trạng thái duy nhất.",
+        "k trạng thái (với k là một số nguyên dương).",
+        "Toàn bộ trạng thái đã từng sinh ra.",
+        "Không giới hạn."
+      ],
+      "answer": 1,
+      "feedback": "Local Beam Search giữ k trạng thái (beam width). Khác với chạy k thuật toán leo đồi độc lập, các trạng thái này chia sẻ thông tin với nhau để tập trung tài nguyên vào vùng hứa hẹn nhất.",
+      "uid": "AI_CH04_Q07",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán ____________ (Genetic Algorithm) là một dạng tìm kiếm chùm tia ngẫu nhiên (stochastic beam search) trong đó các trạng thái thế hệ sau được sinh ra bằng cách kết hợp 2 trạng thái thế hệ trước.",
+      "options": [
+        "Tiến hóa (Evolution)",
+        "Chùm tia (Beam)",
+        "Di truyền (Genetic)",
+        "Luyện kim (Annealing)"
+      ],
+      "answer": 2,
+      "feedback": "Genetic Algorithm (GA) dựa trên mô phỏng chọn lọc tự nhiên: Lai ghép (Crossover) và Đột biến (Mutation).",
+      "uid": "AI_CH04_Q08",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 9,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp thứ tự các bước cơ bản trong một vòng lặp của Thuật toán Di truyền (Genetic Algorithm):",
+      "items": [
+        "Đánh giá độ thích nghi (Fitness function) của từng cá thể",
+        "Chọn lọc (Selection) các cá thể khỏe mạnh làm cha mẹ",
+        "Lai ghép (Crossover) để sinh ra cá thể con",
+        "Đột biến (Mutation) ngẫu nhiên trên cá thể con",
+        "Tạo ra quần thể thế hệ mới thay thế quần thể cũ"
+      ],
+      "feedback": "Quy trình: Fitness Evaluation -> Selection -> Crossover -> Mutation -> New Generation.",
+      "uid": "AI_CH04_Q09",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 10,
+      "type": "multiple_select",
+      "difficulty": "Dễ",
+      "question": "Trong Thuật toán Di truyền (GA), hàm thích nghi (Fitness Function) có tác dụng gì? (Chọn đáp án đúng)",
+      "options": [
+        "Tính toán khoảng cách ngắn nhất đến đích (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Đo lường mức độ 'tốt' của một trạng thái để quyết định xác suất được chọn làm cha mẹ.",
+        "Xác định điểm cực tiểu của hàm chi phí (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Đánh giá chất lượng của giải pháp (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "feedback": "Fitness Function (Hàm thích nghi) trả về một điểm số. Cá thể có điểm càng cao thì xác suất được chọn để duy trì nòi giống (lai ghép) càng lớn. (Giải thích thêm: (cá thể))",
+      "uid": "AI_CH04_Q10",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 11,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Tại sao đột biến (Mutation) lại cần thiết trong thuật toán di truyền?",
+      "options": [
+        "Để giảm tốc độ chạy của thuật toán.",
+        "Để xóa sổ những cá thể có hàm thích nghi cao.",
+        "Để duy trì sự đa dạng di truyền, giúp thoát khỏi cực đại địa phương.",
+        "Để đảm bảo thuật toán kết thúc nhanh hơn."
+      ],
+      "answer": 2,
+      "feedback": "Nếu không có đột biến, thuật toán sẽ hội tụ quá nhanh về một local maxima (cực đại địa phương). Đột biến thêm vào các gen mới ngẫu nhiên để duy trì đa dạng.",
+      "uid": "AI_CH04_Q11",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 12,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Trong không gian trạng thái liên tục (Continuous Spaces), số lượng trạng thái là vô hạn, vì vậy ta không thể áp dụng các thuật toán như BFS hay A* một cách trực tiếp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Trong không gian liên tục (VD: tọa độ robot x,y), số lượng trạng thái và hành động (góc độ) là không đếm được. Do đó phải dùng đạo hàm/gradient hoặc rời rạc hóa (discretization).",
+      "uid": "AI_CH04_Q12",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 13,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các phương pháp tối ưu hóa không gian liên tục với đặc điểm của chúng:",
+      "pairs": [
+        {
+          "left": "Gradient Descent (Hạ gradient)",
+          "right": "Sử dụng đạo hàm bậc 1 để di chuyển ngược hướng dốc nhằm tìm cực tiểu"
+        },
+        {
+          "left": "Newton-Raphson",
+          "right": "Sử dụng đạo hàm bậc 2 (ma trận Hessian) để tìm cực trị nhanh hơn"
+        },
+        {
+          "left": "Discretization (Rời rạc hóa)",
+          "right": "Chia không gian liên tục thành các ô lưới (grid) để áp dụng thuật toán tìm kiếm rời rạc"
+        }
+      ],
+      "feedback": "Gradient descent và Newton-Raphson là công cụ toán học cơ bản trong học máy (machine learning) để tìm cực tiểu hàm chi phí.",
+      "uid": "AI_CH04_Q13",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 14,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Trong môi trường có hành động không tất định (Nondeterministic actions), giải pháp của một bài toán tìm kiếm không còn là một chuỗi hành động (path) nữa, mà là gì?",
+      "options": [
+        "Một đồ thị vô hướng.",
+        "Một mạng nơ-ron.",
+        "Một chiến lược dạng cây if-then.",
+        "Một trạng thái duy nhất."
+      ],
+      "answer": 2,
+      "feedback": "Vì môi trường trả về kết quả ngẫu nhiên (nondeterministic), giải pháp phải là 'Nếu kết quả là A thì làm X, nếu kết quả là B thì làm Y'. (Giải thích thêm: (Contingency plan / Strategy))",
+      "uid": "AI_CH04_Q14",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Cây tìm kiếm giải quyết hành động không tất định được gọi là cây tìm kiếm AND-____________. Các nút OR do tác tử chọn hành động, các nút AND do môi trường chọn kết quả.",
+      "options": [
+        "XOR",
+        "NAND",
+        "NOT",
+        "OR"
+      ],
+      "answer": 3,
+      "feedback": "AND-OR Search Trees. OR node: Agent chọn 1 hành động trong tập các hành động. AND node: Môi trường có thể phản hồi bằng bất kỳ kết quả nào, nên Agent phải chuẩn bị kịch bản cho TẤT CẢ (AND) các kết quả đó.",
+      "uid": "AI_CH04_Q15",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 16,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Trong môi trường Không thể quan sát hoàn toàn (Partially Observable), tác tử cần phải duy trì 'Trạng thái niềm tin' (Belief state). Belief state là gì?",
+      "options": [
+        "Một tôn giáo hoặc hệ tư tưởng của tác tử.",
+        "Tập hợp tất cả các trạng thái vật lý mà tác tử nghĩ rằng nó CÓ THỂ đang ở đó.",
+        "Một con số duy nhất thể hiện độ tin cậy của phần cứng.",
+        "Đại diện cho những gì tác tử biết về môi trường hiện tại dựa trên chuỗi nhận thức."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "feedback": "Belief State = Tập các trạng thái vật lý khả thi (tương thích với nhận thức hiện tại). Thay vì tìm kiếm trên không gian vật lý, tác tử tìm kiếm trên Không gian Belief State.",
+      "uid": "AI_CH04_Q16",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Nếu một bài toán có N trạng thái vật lý (Physical states), thì số lượng trạng thái niềm tin (Belief states) có thể lên tới 2^N.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Một belief state là một tập con của tập các trạng thái vật lý. Một tập hợp có N phần tử sẽ có 2^N tập con.",
+      "uid": "AI_CH04_Q17",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 18,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Một bài toán hoàn toàn không có cảm biến (Sensorless / Conformant problem) có đặc điểm gì?",
+      "options": [
+        "Tác tử không cần làm gì cả vì không thể cảm nhận (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Tác tử phải tìm ra một chuỗi hành động đảm bảo đạt được mục tiêu bất kể trạng thái ban đầu và quá trình chuyển đổi ra sao.",
+        "Tác tử sẽ tự động tắt để tiết kiệm điện (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Tác tử sử dụng thuật toán Luyện kim nhân tạo (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "Sensorless problem yêu cầu tìm một chuỗi hành động ép môi trường (belief state) hội tụ về trạng thái đích dù ban đầu không biết mình ở đâu.",
+      "uid": "AI_CH04_Q18",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 19,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp chu kỳ hoạt động của thuật toán Online Search (Tác tử tìm kiếm trực tuyến) khi nó khám phá một môi trường chưa biết:",
+      "items": [
+        "Nhận nhận thức (percept) s' cho biết trạng thái hiện tại",
+        "Cập nhật bản đồ (trạng thái, hành động, kết quả) nếu s' là trạng thái mới",
+        "Đánh giá xem s' có phải là đích (Goal) không. Nếu có thì dừng lại",
+        "Sử dụng thuật toán (như LRTA*) để chọn hành động tốt nhất a từ trạng thái s'",
+        "Thực thi hành động a trong môi trường vật lý"
+      ],
+      "feedback": "Online agent thực thi trong môi trường thực đan xen với việc tính toán: Nhận thức -> Cập nhật bản đồ -> Kiểm tra đích -> Quyết định hành động -> Thực thi.",
+      "uid": "AI_CH04_Q19",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 20,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt cốt lõi giữa Offline Search (Tìm kiếm ngoại tuyến) và Online Search (Tìm kiếm trực tuyến) là gì?",
+      "options": [
+        "Offline chạy trên máy tính không có internet, Online cần có Wi-Fi.",
+        "Offline tính toán ra toàn bộ kế hoạch trước khi hành động.",
+        "Offline tốn nhiều RAM hơn Online (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Online nhanh hơn Offline (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "Offline Search 'nhắm mắt tính toán' trong mô hình rồi mới chạy. Online Search khám phá môi trường thực tế từng bước một (interleaving computation and action). (Giải thích thêm: Online hành động xen kẽ với tính toán trong môi trường thực.)",
+      "uid": "AI_CH04_Q20",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 21,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Trong Online Search, một trạng thái được gọi là ____________ (Dead end) nếu từ đó không có bất kỳ đường nào dẫn đến đích.",
+      "options": [
+        "Mù (Blind)",
+        "Ngõ cụt (Dead end)",
+        "An toàn (Safe)",
+        "Đỉnh đồi (Peak)"
+      ],
+      "answer": 1,
+      "feedback": "Ngõ cụt (Dead end). Tác tử trực tuyến nếu đi vào ngõ cụt sẽ thất bại vì môi trường thực không cho phép 'tua lại' thời gian như trong máy tính.",
+      "uid": "AI_CH04_Q21",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 22,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối thuật ngữ Online Search với định nghĩa của nó:",
+      "pairs": [
+        {
+          "left": "Competitive ratio (Tỷ lệ cạnh tranh)",
+          "right": "Tỷ số giữa chi phí đường đi thực tế của tác tử và chi phí đường đi ngắn nhất (nếu biết trước bản đồ)"
+        },
+        {
+          "left": "Dead end (Ngõ cụt)",
+          "right": "Trạng thái không thể đi đến đích"
+        },
+        {
+          "left": "Safely explorable (Khám phá an toàn)",
+          "right": "Không gian trạng thái mà từ bất kỳ trạng thái nào cũng luôn có cách đi tới đích"
+        }
+      ],
+      "feedback": "Tỷ lệ cạnh tranh là thước đo xem tác tử trực tuyến hoạt động kém hơn bao nhiêu lần so với tác tử toàn tri (biết trước bản đồ).",
+      "uid": "AI_CH04_Q22",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 23,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán LRTA* (Learning Real-Time A*) là một thuật toán Tìm kiếm Trực tuyến (Online Search).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. LRTA* xây dựng và cập nhật hàm heuristic H(s) theo thời gian thực mỗi khi nó đi qua các trạng thái để dần dần học được đường đi tối ưu.",
+      "uid": "AI_CH04_Q23",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 24,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Thuật toán LRTA* hoạt động bằng cách cập nhật ước lượng hàm Heuristic H(s). Nó cập nhật H(s) như thế nào?",
+      "options": [
+        "Luôn cho H(s) = 0 (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "H được cập nhật bằng chi phí của hành động tốt nhất cộng với ước lượng của trạng thái tiếp theo.",
+        "Nếu đi vào trạng thái cũ, nó cập nhật H để 'trừng phạt' việc đứng yên, buộc nó phải khám phá nơi mới.",
+        "H(s) không bao giờ bị thay đổi (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "feedback": "LRTA* dùng nguyên lý tối ưu Bellman: H(s) = min_a ( c(s,a,s') + H(s') ). Nó học được đường đi thực tế và thoát khỏi local minima nhờ việc đẩy H(s) tăng lên mỗi khi đi vào ngõ cụt.",
+      "uid": "AI_CH04_Q24",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 25,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Trong không gian trạng thái, một 'Ridge' (Gờ / Sống núi) là gì đối với thuật toán leo đồi?",
+      "options": [
+        "Một điểm thấp nhất của hàm chi phí (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Một khu vực bằng phẳng rộng lớn (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Một chuỗi các đỉnh núi dốc đứng ở 2 bên nhưng lại có độ dốc hẹp nhô lên dần, khiến thuật toán leo đồi dễ dao động zic-zắc.",
+        "Một vùng toàn ngõ cụt (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": 2,
+      "feedback": "Ridges (Sống núi) rất khó khăn cho Hill-climbing vì các di chuyển cơ bản (Bắc Nam Đông Tây) có thể không trùng với hướng của sống núi, dẫn đến phải đi zic-zắc rất chậm.",
+      "uid": "AI_CH04_Q25",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 26,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Trong Di truyền (Genetic Algorithm), việc biểu diễn một cá thể (ví dụ bài toán N-Queens) thường dùng chuỗi các chữ số hoặc bit (chromosome).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Mã hóa (Encoding) trạng thái thành chuỗi bit/số là bắt buộc để có thể thực hiện Lai ghép và Đột biến.",
+      "uid": "AI_CH04_Q26",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 27,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp cấu trúc giải quyết bài toán với Nondeterministic actions (Cây AND-OR) từ Gốc xuống Nhánh:",
+      "items": [
+        "Trạng thái ban đầu (OR node)",
+        "Tác tử chọn hành động (A)",
+        "Kết quả có thể xảy ra (AND node)",
+        "Môi trường phản hồi với các trạng thái kết quả (S', S'')",
+        "Tác tử đưa ra hành động tiếp theo cho từng trạng thái kết quả"
+      ],
+      "feedback": "OR (tác tử chọn) -> Hành động -> AND (Môi trường trả kết quả ngẫu nhiên) -> Các trạng thái con -> OR tiếp theo.",
+      "uid": "AI_CH04_Q27",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 28,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Trong không gian liên tục, thay vì tối ưu hóa bằng cách thử từng bước nhỏ, ta có thể giải phương trình ∇f(x) = 0 để tìm cực trị trực tiếp. Nếu không có phương pháp giải tích, ta dùng phương pháp đạo hàm lặp gọi là ____________ (Gradient Descent).",
+      "options": [
+        "Mô phỏng (Simulation)",
+        "Tuyến tính (Linear)",
+        "Hạ gradient (Gradient Descent)",
+        "Rời rạc (Discrete)"
+      ],
+      "answer": 2,
+      "feedback": "Gradient descent lặp lại công thức x = x - α * ∇f(x) để đi xuống dốc tìm cực tiểu của hàm liên tục.",
+      "uid": "AI_CH04_Q28",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "difficulty": "Dễ",
+      "question": "Nối các bài toán kinh điển với thuật toán hoặc kỹ thuật thích hợp nhất cho chúng:",
+      "pairs": [
+        {
+          "left": "Lập thời khóa biểu giảng dạy",
+          "right": "Tìm kiếm cục bộ (Local Search) hoặc Di truyền"
+        },
+        {
+          "left": "Tìm đường ngắn nhất trên bản đồ",
+          "right": "A* Search"
+        },
+        {
+          "left": "Robot thám hiểm sao Hỏa (không biết bản đồ trước)",
+          "right": "Online Search (LRTA*)"
+        }
+      ],
+      "feedback": "Bài toán tối ưu như thời khóa biểu có không gian quá lớn, dùng Local search (leo đồi/di truyền) là nhanh nhất để ra kết quả đủ tốt.",
+      "uid": "AI_CH04_Q29",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    },
+    {
+      "id": 30,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Khi sử dụng Local Beam Search với tham số k, sự khác biệt của nó so với chạy k thuật toán leo đồi song song độc lập là gì?",
+      "options": [
+        "Không có sự khác biệt, hai cách làm là giống hệt nhau (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Trong Beam Search, k trạng thái sinh ra 1 tập các trạng thái kế tiếp, và thuật toán chỉ chọn giữ lại k trạng thái tốt nhất trong TOÀN BỘ tập đó.",
+        "Chạy độc lập k leo đồi thì các trạng thái không truyền thông tin cho nhau (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Beam Search tốn ít bộ nhớ hơn Hill-climbing (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "feedback": "Beam Search luôn chọn k cá thể xuất sắc nhất từ tất cả con cháu, nghĩa là nếu 1 nhánh hứa hẹn, nó sẽ chiếm cả k slot, nếu 1 nhánh tệ nó sẽ bị loại bỏ hoàn toàn (chia sẻ thông tin sinh tồn). (Giải thích thêm: (có thể k thuật toán đều kẹt ở 1 vùng))",
+      "uid": "AI_CH04_Q30",
+      "chapter": 4,
+      "chapterName": "Chương 4: Tìm kiếm trong môi trường phức tạp"
+    }
+  ],
+  "5": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Trong Bài toán Thỏa mãn Ràng buộc (CSP), một trạng thái được định nghĩa bởi các thành phần cơ bản nào?",
+      "options": [
+        "Một tập hợp các quy tắc (Rules) và Mệnh đề (Clauses).",
+        "Một tập hợp các Biến (Variables) và Tập giá trị (Domains).",
+        "Trạng thái ban đầu (Initial state) và Hàm Heuristic.",
+        "Tác tử (Agent) và Môi trường (Environment)."
+      ],
+      "answer": 1,
+      "feedback": "Một CSP được cấu thành từ 3 yếu tố: Tập các biến X, Tập các miền giá trị D (Domains), và Tập các ràng buộc C (Constraints).",
+      "uid": "AI_CH05_Q01",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Một phép gán (assignment) được gọi là 'Nhất quán' (Consistent) hoặc 'Hợp lệ' (Legal) nếu nó không vi phạm bất kỳ ràng buộc nào.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Trong CSP, consistent assignment nghĩa là không có biến nào được gán giá trị làm phá vỡ luật (ràng buộc) của bài toán.",
+      "uid": "AI_CH05_Q02",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 3,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Giải pháp (solution) cho một CSP là một phép gán vừa nhất quán vừa ____________ (nghĩa là mọi biến đều đã được gán một giá trị).",
+      "options": [
+        "Tối ưu (Optimal)",
+        "Cục bộ (Local)",
+        "Toàn phần (Complete)",
+        "Độc lập (Independent)"
+      ],
+      "answer": 2,
+      "feedback": "Giải pháp = Complete assignment (mọi biến đều có giá trị) + Consistent (không vi phạm ràng buộc).",
+      "uid": "AI_CH05_Q03",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 4,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán tìm kiếm CSP có lợi thế gì so với thuật toán tìm kiếm trạng thái chuẩn (như A* hay BFS)? (Chọn đáp án đúng)",
+      "options": [
+        "Trạng thái trong CSP có cấu trúc, không phải 'hộp đen' như trạng thái chuẩn.",
+        "CSP luôn luôn giải được trong thời gian tuyến tính (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Có thể viết các hàm Heuristic chung hoạt động cho mọi CSP mà không cần chuyên gia cung cấp tri thức đặc thù.",
+        "CSP không bao giờ cần thuật toán quay lui (backtracking) (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "feedback": "Vì trạng thái CSP có cấu trúc rõ ràng (biến = giá trị), ta có thể viết các Heuristic tổng quát (như MRV, LCV) áp dụng cho MỌI bài toán CSP mà không cần người dùng tự nghĩ ra hàm heuristic h(n). (Giải thích thêm: (bộ Biến - Giá trị)) (Giải thích thêm: (domain-independent))",
+      "uid": "AI_CH05_Q04",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 5,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Trong bài toán Tô màu bản đồ (Map-Coloring), nếu 2 vùng kề nhau không được cùng màu, đó là loại ràng buộc gì?",
+      "options": [
+        "Ràng buộc một ngôi (Unary Constraint).",
+        "Ràng buộc hai ngôi (Binary Constraint).",
+        "Ràng buộc toàn cục (Global Constraint).",
+        "Ràng buộc sở thích (Preference Constraint)."
+      ],
+      "answer": 1,
+      "feedback": "Ràng buộc giữa chính xác 2 biến (ví dụ WA ≠ NT) được gọi là Binary Constraint (Ràng buộc hai ngôi).",
+      "uid": "AI_CH05_Q05",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 6,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các loại Ràng buộc (Constraint) với đặc điểm của chúng:",
+      "pairs": [
+        {
+          "left": "Unary constraint (Một ngôi)",
+          "right": "Giới hạn giá trị của một biến duy nhất (VD: SA ≠ Green)"
+        },
+        {
+          "left": "Binary constraint (Hai ngôi)",
+          "right": "Liên kết chính xác hai biến với nhau (VD: SA ≠ WA)"
+        },
+        {
+          "left": "Global constraint (Toàn cục)",
+          "right": "Liên quan đến một số lượng biến tùy ý (VD: Alldiff - tất cả các biến phải khác nhau)"
+        },
+        {
+          "left": "Preference constraint (Sở thích)",
+          "right": "Không bắt buộc tuyệt đối nhưng chỉ ra giải pháp nào được ưu tiên hơn (Dẫn đến tối ưu hóa)"
+        }
+      ],
+      "feedback": "Phân loại ràng buộc giúp hệ thống tìm kiếm biết cách thu hẹp không gian giá trị (Lan truyền ràng buộc) một cách hiệu quả nhất.",
+      "uid": "AI_CH05_Q06",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 7,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Một bài toán CSP có các miền giá trị (Domains) liên tục (như lịch trình thời gian chính xác) không thể giải được bằng bất kỳ thuật toán nào.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Miền liên tục vẫn có thể giải được thông qua Quy hoạch tuyến tính (Linear Programming) hoặc đưa về các phương trình bất đẳng thức đại số.",
+      "uid": "AI_CH05_Q07",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 8,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Kỹ thuật 'Lan truyền ràng buộc' (Constraint Propagation) đóng vai trò gì trong CSP?",
+      "options": [
+        "Tạo ra thêm nhiều biến mới để bài toán dễ giải hơn (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Sử dụng các ràng buộc để giảm bớt số lượng giá trị hợp lệ trong miền của các biến, trước hoặc trong khi tìm kiếm.",
+        "Nhảy ngẫu nhiên sang trạng thái khác khi bị kẹt (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Gán tất cả các biến cùng một lúc (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "Constraint propagation (như thuật toán AC-3) loại bỏ các giá trị chắc chắn sẽ dẫn đến thất bại, giúp cây tìm kiếm nhỏ đi rất nhiều.",
+      "uid": "AI_CH05_Q08",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Một biến X được gọi là Nhất quán cung (____________ Consistency) với biến Y nếu đối với mọi giá trị x trong miền của X, luôn tồn tại một giá trị y hợp lệ trong miền của Y thỏa mãn ràng buộc giữa X và Y.",
+      "options": [
+        "Đỉnh (Node)",
+        "Đường (Path)",
+        "Cung (Arc)",
+        "Đồ thị (Graph)"
+      ],
+      "answer": 2,
+      "feedback": "Arc Consistency (Nhất quán cung) là khái niệm cốt lõi trong thuật toán AC-3 để lan truyền ràng buộc giữa từng cặp biến.",
+      "uid": "AI_CH05_Q09",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 10,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp quá trình hoạt động của thuật toán AC-3 (Arc Consistency 3):",
+      "items": [
+        "Đưa tất cả các cung (arcs) trong bài toán vào một hàng đợi (Queue).",
+        "Lấy ra một cung (X, Y) từ hàng đợi.",
+        "Làm cho X nhất quán cung với Y (loại bỏ các giá trị sai khỏi miền của X).",
+        "Nếu miền của X bị thay đổi, đưa tất cả các cung (Z, X) (với Z là hàng xóm của X) trở lại hàng đợi.",
+        "Lặp lại cho đến khi hàng đợi rỗng hoặc có miền giá trị bị rỗng (thất bại)."
+      ],
+      "feedback": "AC-3 hoạt động bằng cách kiểm tra từng cung, và nếu miền của một biến bị thu hẹp, nó bắt buộc phải kiểm tra lại các hàng xóm của biến đó.",
+      "uid": "AI_CH05_Q10",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 11,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Nếu sau khi chạy thuật toán AC-3, một biến bị mất hết tất cả các giá trị trong miền của nó (miền rỗng), điều đó có nghĩa là gì?",
+      "options": [
+        "Thuật toán chạy sai, cần chạy lại.",
+        "Bài toán chắc chắn không có giải pháp (vô nghiệm).",
+        "Ta đã tìm được giải pháp tối ưu.",
+        "Biến đó không có ràng buộc nào."
+      ],
+      "answer": 1,
+      "feedback": "Khi một miền trở nên rỗng (Empty domain), nghĩa là không có cách nào gán giá trị hợp lệ cho biến đó -> CSP không có nghiệm.",
+      "uid": "AI_CH05_Q11",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 12,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Thuật toán tìm kiếm Quay lui (Backtracking Search) cơ bản cho CSP khác biệt với Tìm kiếm theo chiều sâu (DFS) thông thường ở điểm nào?",
+      "options": [
+        "Nó mở rộng nhiều nhánh cùng lúc (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Nó gán giá trị cho một biến duy nhất tại mỗi bước (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Nó kiểm tra ràng buộc ngay lập tức khi gán, nếu vi phạm thì quay lui ngay mà không cần xét các biến còn lại.",
+        "Nó không bao giờ dùng thuật toán đệ quy (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "feedback": "Backtracking tận dụng tính giao hoán của CSP (gán X rồi gán Y cũng giống gán Y rồi gán X) nên mỗi độ sâu chỉ gán 1 biến. Nó cũng kiểm tra ngay lập tức, cắt tỉa nhánh từ rất sớm (early checking). (Giải thích thêm: (chứ không thử mọi hoán vị))",
+      "uid": "AI_CH05_Q12",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 13,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Trong thuật toán Backtracking, hãy nối các Heuristic chọn thứ tự với chiến lược của nó:",
+      "pairs": [
+        {
+          "left": "Minimum Remaining Values (MRV)",
+          "right": "Chọn biến CÓ ÍT giá trị hợp lệ nhất còn lại (ưu tiên biến sắp 'chết')"
+        },
+        {
+          "left": "Degree Heuristic",
+          "right": "Chọn biến CÓ NHIỀU ràng buộc nhất với các biến chưa được gán (để giảm nhanh số lượng nhánh)"
+        },
+        {
+          "left": "Least Constraining Value (LCV)",
+          "right": "Chọn giá trị ÍT LOẠI BỎ các lựa chọn của các biến xung quanh nhất (để giữ lại nhiều đường lui)"
+        }
+      ],
+      "feedback": "MRV và Degree dùng để chọn 'Biến nào gán tiếp theo' (Fail-first). LCV dùng để chọn 'Gán giá trị nào cho biến đó' (Fail-last).",
+      "uid": "AI_CH05_Q13",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 14,
+      "type": "fill_blank",
+      "difficulty": "Dễ",
+      "question": "Heuristic MRV (Minimum Remaining Values) còn được gọi là heuristic 'Fail-____________' (Thất bại trước), bởi vì nó ưu tiên chọn biến có khả năng dẫn đến ngõ cụt sớm nhất để cắt tỉa cây tìm kiếm nhanh chóng.",
+      "options": [
+        "Last",
+        "Safe",
+        "First",
+        "Fast"
+      ],
+      "answer": 2,
+      "feedback": "Fail-first heuristic (Thất bại sớm). Triết lý: Nếu đằng nào cũng thất bại, hãy phát hiện nó càng sớm càng tốt để đỡ tốn công tìm kiếm sâu.",
+      "uid": "AI_CH05_Q14",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 15,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Heuristic LCV (Least Constraining Value) hướng tới mục tiêu 'Fail-first' giống như MRV.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. LCV là 'Fail-last'. Vì ta chỉ cần TÌM RA MỘT nghiệm, ta nên chọn giá trị an toàn nhất (ít ràng buộc người khác nhất) để tăng tối đa cơ hội thành công.",
+      "uid": "AI_CH05_Q15",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 16,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Kỹ thuật 'Kiểm tra tiến' (Forward Checking) làm gì trong khi tìm kiếm Backtracking?",
+      "options": [
+        "Dự đoán toàn bộ cây tìm kiếm trong tương lai (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Mỗi khi gán giá trị cho một biến, nó xóa các giá trị mâu thuẫn khỏi miền của các biến hàng xóm chưa được gán.",
+        "Tự động chạy lại thuật toán nếu bị sai (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Lưu lại toàn bộ lịch sử các phép gán vào ổ cứng (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": 1,
+      "feedback": "Forward Checking theo dõi sự thu hẹp miền của các biến hàng xóm. Nếu có hàng xóm nào bị rỗng miền, nó báo hiệu phải Backtrack ngay lập tức.",
+      "uid": "AI_CH05_Q16",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 17,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt giữa Forward Checking (FC) và MAC (Maintaining Arc Consistency) là gì?",
+      "options": [
+        "FC chỉ kiểm tra nhất quán cung giữa biến vừa gán và các hàng xóm trực tiếp.",
+        "MAC mạnh hơn FC vì nó lan truyền sự nhất quán cung đi xa hơn, kiểm tra cả hàng xóm của hàng xóm.",
+        "FC tốn thời gian tính toán ở mỗi bước nhiều hơn MAC (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "MAC không phát hiện được ngõ cụt sớm bằng FC (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "feedback": "FC chỉ nhìn trước 1 bước (các biến kề). MAC gọi toàn bộ thuật toán AC-3 sau mỗi phép gán, giúp lan truyền ràng buộc ra toàn bộ đồ thị, phát hiện lỗi sớm hơn rất nhiều so với FC. (Giải thích thêm: (Arc Consistency))",
+      "uid": "AI_CH05_Q17",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 18,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp thứ tự các bước trong một vòng lặp của thuật toán Backtracking kết hợp MAC:",
+      "items": [
+        "Chọn một biến chưa được gán (dùng MRV & Degree)",
+        "Lặp qua từng giá trị khả dĩ của biến đó (dùng LCV)",
+        "Gán giá trị cho biến và chạy AC-3 (MAC) để lan truyền ràng buộc",
+        "Nếu AC-3 không trả về miền rỗng, tiếp tục đệ quy gán biến tiếp theo",
+        "Nếu thất bại, thu hồi phép gán (backtrack) và khôi phục miền giá trị"
+      ],
+      "feedback": "Lựa chọn Biến -> Lựa chọn Giá trị -> Lan truyền MAC -> Đệ quy / Cắt tỉa nhánh -> Backtrack.",
+      "uid": "AI_CH05_Q18",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 19,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Thuật toán Tìm kiếm cục bộ (Local Search) ứng dụng cho CSP thường khởi đầu như thế nào?",
+      "options": [
+        "Bắt đầu với các biến hoàn toàn trống rỗng (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Bắt đầu bằng một phép gán hoàn chỉnh nhưng có thể vi phạm rất nhiều ràng buộc.",
+        "Bắt đầu từ mục tiêu và đi ngược về khởi thủy (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Khởi tạo một bảng băm (hash table) (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 1,
+      "feedback": "Trái với Backtracking gán từng biến, Local Search (như Min-Conflicts) gán ngẫu nhiên TẤT CẢ các biến ngay từ đầu, sau đó sửa dần các chỗ sai. (Giải thích thêm: (mọi biến đều có giá trị))",
+      "uid": "AI_CH05_Q19",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 20,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Heuristic cốt lõi của Local Search trong CSP là thuật toán ____________ (Xung đột tối thiểu). Ở mỗi bước, nó chọn đổi giá trị của một biến sao cho số lượng ràng buộc bị vi phạm là nhỏ nhất.",
+      "options": [
+        "Min-Conflicts",
+        "Max-Value",
+        "Min-Cost",
+        "Zero-Sum"
+      ],
+      "answer": 0,
+      "feedback": "Min-Conflicts heuristic cực kỳ hiệu quả. Trong bài toán N-Queens (với N lên tới hàng triệu), Min-Conflicts có thể tìm ra nghiệm trong thời gian gần như hằng số.",
+      "uid": "AI_CH05_Q20",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 21,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Nối các khái niệm về cấu trúc bài toán CSP với lợi ích của chúng:",
+      "pairs": [
+        {
+          "left": "Independent Subproblems (Các bài toán con độc lập)",
+          "right": "Đồ thị bị ngắt kết nối. Chia bài toán lớn thành các bài toán nhỏ giải nhanh hơn theo cấp số mũ"
+        },
+        {
+          "left": "Tree-structured CSP (CSP dạng cây)",
+          "right": "Đồ thị không có vòng lặp (cycles). Có thể giải chắc chắn trong thời gian tuyến tính O(nd^2)"
+        },
+        {
+          "left": "Cutset Conditioning (Điều kiện hóa tập cắt)",
+          "right": "Gán cứng một số biến để biến đồ thị có vòng lặp thành đồ thị dạng cây"
+        },
+        {
+          "left": "Tree Decomposition (Phân rã cây)",
+          "right": "Nhóm các biến thành các 'siêu biến' (mega-variables) để tạo thành một cây"
+        }
+      ],
+      "feedback": "Phân tích cấu trúc đồ thị ràng buộc (Topology) giúp tối ưu hóa thời gian chạy cực độ, đôi khi biến bài toán NP-Khó thành bài toán tuyến tính.",
+      "uid": "AI_CH05_Q21",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 22,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Bất kỳ bài toán CSP nào có cấu trúc đồ thị dạng cây (Tree-structured) đều có thể được giải trong thời gian tuyến tính tỷ lệ thuận với số lượng biến.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Bằng cách định hướng cây từ gốc đến lá và áp dụng Arc Consistency ngược từ lá lên gốc, ta chỉ cần O(nd^2) thời gian (Tuyến tính theo số biến n).",
+      "uid": "AI_CH05_Q22",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 23,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Kỹ thuật 'Điều kiện hóa tập cắt' (Cutset Conditioning) hoạt động dựa trên nguyên lý nào?",
+      "options": [
+        "Loại bỏ các ràng buộc khó nhất khỏi bài toán (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Tìm một tập hợp các biến sao cho nếu gán giá trị cho chúng, phần còn lại của đồ thị trở thành một cây không có vòng lặp.",
+        "Cắt đôi cây tìm kiếm để giảm thiểu bộ nhớ (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Tăng số lượng miền giá trị lên gấp đôi (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 1,
+      "feedback": "Bằng cách gán giá trị cố định cho một số ít biến (gọi là cycle cutset), ta phá vỡ các vòng lặp (cycles) trong đồ thị. Phần còn lại là một cây và có thể giải cực nhanh. (Giải thích thêm: (cutset))",
+      "uid": "AI_CH05_Q23",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 24,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Bài toán giải Sudoku là một ví dụ kinh điển của bài toán nào trong Trí tuệ nhân tạo?",
+      "options": [
+        "Bài toán Lập kế hoạch tự động (Automated Planning).",
+        "Mạng nơ-ron sâu (Deep Neural Networks).",
+        "Bài toán Thỏa mãn Ràng buộc (CSP).",
+        "Trò chơi đối kháng (Adversarial Game)."
+      ],
+      "answer": 2,
+      "feedback": "Sudoku là một CSP hoàn hảo: Biến là 81 ô trống, Miền là {1..9}, Ràng buộc là không được trùng số trên hàng, cột, và khối 3x3 (Alldiff constraint).",
+      "uid": "AI_CH05_Q24",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 25,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Một bài toán CSP có thể được biểu diễn dưới dạng Đồ thị ràng buộc (Constraint Graph). Trong đó, các đỉnh đại diện cho ____________ và các cạnh đại diện cho ____________.",
+      "options": [
+        "Biến / Ràng buộc",
+        "Trạng thái / Hành động",
+        "Miền / Cung",
+        "Người chơi / Nước đi"
+      ],
+      "answer": 0,
+      "feedback": "Constraint Graph: Đỉnh (Nodes) = Variables (Biến). Cạnh (Edges) = Constraints (Ràng buộc).",
+      "uid": "AI_CH05_Q25",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 26,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Khi áp dụng Heuristic MRV (Minimum Remaining Values), nếu có nhiều biến cùng có số lượng giá trị hợp lệ còn lại ít nhất (hòa nhau), ta thường dùng Heuristic nào để 'phá vỡ thế hòa' (tie-breaker)?",
+      "options": [
+        "LCV (Least Constraining Value).",
+        "Degree Heuristic.",
+        "Random (Chọn ngẫu nhiên).",
+        "Min-Conflicts."
+      ],
+      "answer": [
+        1
+      ],
+      "feedback": "Degree Heuristic (Chọn biến tham gia vào nhiều ràng buộc nhất) là công cụ hoàn hảo để làm tie-breaker cho MRV.",
+      "uid": "AI_CH05_Q26",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 27,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Ràng buộc 'Alldiff' (Yêu cầu n biến phải có giá trị khác nhau hoàn toàn) chỉ có thể được mô phỏng bằng cách tạo ra n(n-1)/2 ràng buộc hai ngôi (Binary constraints) độc lập.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Mặc dù CÓ THỂ mô phỏng bằng các ràng buộc hai ngôi, xử lý Alldiff trực tiếp dưới dạng 'Global constraint' (bằng thuật toán luồng cực đại hoặc ghép cặp lưỡng phân) sẽ cắt tỉa miền giá trị mạnh mẽ và nhanh hơn rất nhiều.",
+      "uid": "AI_CH05_Q27",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 28,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp độ phức tạp hoặc thời gian chạy của các kỹ thuật 'Lan truyền ràng buộc' từ MẠNH NHẤT (cắt tỉa được nhiều nhất nhưng chạy chậm nhất) đến YẾU NHẤT (cắt tỉa ít nhất nhưng chạy rất nhanh):",
+      "items": [
+        "Path Consistency (Nhất quán đường - 3 biến)",
+        "MAC (Duy trì Nhất quán cung AC-3 sau mỗi bước gán)",
+        "Forward Checking (Chỉ kiểm tra hàng xóm trực tiếp)"
+      ],
+      "feedback": "Path Consistency kiểm tra tổ hợp 3 biến (Rất mạnh, chậm). MAC kiểm tra lan truyền 2 biến toàn đồ thị (Cân bằng tốt). Forward Checking chỉ kiểm tra 1 bước (Nhanh nhưng cắt tỉa yếu).",
+      "uid": "AI_CH05_Q28",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 29,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trong bài toán 8 quân hậu (8-Queens), thuật toán Min-Conflicts hoạt động như thế nào?",
+      "options": [
+        "Gán từng quân hậu một, nếu bị chiếu thì quay lui.",
+        "Đặt 8 quân hậu ngẫu nhiên.",
+        "Di chuyển toàn bộ 8 quân hậu cùng lúc.",
+        "Tính toán trước một mảng tĩnh các vị trí đúng."
+      ],
+      "answer": 1,
+      "feedback": "Đây là đặc trưng của Local Search: Có một trạng thái đầy đủ (dù sai), sau đó chỉnh sửa từng biến (di chuyển 1 quân hậu) về vị trí ít xung đột (min-conflicts) nhất. (Giải thích thêm: Tại mỗi bước, chọn 1 quân hậu đang bị chiếu và di chuyển nó sang ô cùng cột sao cho số lượng quân hậu chiếu nó là ít nhất.)",
+      "uid": "AI_CH05_Q29",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    },
+    {
+      "id": 30,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Đặc điểm nào khiến bài toán lập lịch công việc (Job-Shop Scheduling) trở thành một CSP khó?",
+      "options": [
+        "Nó không có biến và giá trị (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Miền giá trị thường là liên tục hoặc rời rạc có biên độ rất rộng.",
+        "Không ai biết hàm mục tiêu của nó (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Mọi máy móc đều có thể làm mọi việc cùng lúc."
+      ],
+      "answer": 1,
+      "feedback": "Trong lập lịch, biến là thời gian bắt đầu công việc. Domain của thời gian là một dải rất rộng (ví dụ từ ngày 1 đến ngày 365), làm cho không gian tìm kiếm cực kỳ khổng lồ. (Giải thích thêm: (thời gian bắt đầu của một công việc))",
+      "uid": "AI_CH05_Q30",
+      "chapter": 5,
+      "chapterName": "Chương 5: Bài toán Thỏa mãn Ràng buộc (CSP)"
+    }
+  ],
+  "6": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Trong AI, thuật ngữ 'Adversarial Search' (Tìm kiếm đối kháng) thường được dùng để giải quyết loại bài toán nào?",
+      "options": [
+        "Tìm đường đi ngắn nhất trên bản đồ.",
+        "Lập lịch làm việc cho máy móc.",
+        "Môi trường trò chơi nhiều người chơi có tính cạnh tranh.",
+        "Môi trường hoàn toàn tĩnh và không có đối thủ."
+      ],
+      "answer": 2,
+      "feedback": "Adversarial Search đặc trưng cho các môi trường có sự cạnh tranh, trong đó hành động của một tác tử làm giảm hiệu suất của tác tử kia (đối kháng). (Giải thích thêm: (Multiagent))",
+      "uid": "AI_CH06_Q01",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Cờ vua và Cờ vây là những trò chơi có tính 'Thông tin hoàn hảo' (Perfect Information) và 'Tất định' (Deterministic).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Cờ vua là Deterministic (không có xúc xắc) và Perfect Information (hai người chơi nhìn thấy toàn bộ bàn cờ của nhau).",
+      "uid": "AI_CH06_Q02",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 3,
+      "type": "fill_blank",
+      "difficulty": "Dễ",
+      "question": "Trong trò chơi đối kháng hai người chơi, trò chơi được gọi là 'Tổng bằng ____________' (Zero-Sum) nếu lợi ích mà người này nhận được đúng bằng tổn thất của người kia.",
+      "options": [
+        "Không (Zero)",
+        "Một (One)",
+        "Chẵn (Even)",
+        "Lẻ (Odd)"
+      ],
+      "answer": 0,
+      "feedback": "Trò chơi Zero-Sum (Tổng bằng 0) nghĩa là tổng giá trị tiện ích của tất cả người chơi ở mọi trạng thái kết thúc luôn luôn bằng 0 (ví dụ: +1 cho người thắng, -1 cho người thua).",
+      "uid": "AI_CH06_Q03",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 4,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Để định nghĩa chính thức một Trò chơi như một bài toán tìm kiếm, ta cần những thành phần nào? (Chọn các đáp án đúng)",
+      "options": [
+        "Trạng thái ban đầu (Initial State).",
+        "Hàm xác định Lượt chơi (Player).",
+        "Hàm kiểm tra trạng thái kết thúc (Terminal Test).",
+        "Hàm tiện ích (Utility Function)."
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feedback": "Một Game cần 6 yếu tố cơ bản: S0 (Initial State), PLAYER(s), ACTIONS(s), RESULT(s, a), TERMINAL-TEST(s), và UTILITY(s, p).",
+      "uid": "AI_CH06_Q04",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các nút trong cây tìm kiếm Minimax với vai trò của chúng:",
+      "pairs": [
+        {
+          "left": "Nút MAX",
+          "right": "Đại diện cho lượt đi của người chơi muốn tối đa hóa điểm số của mình"
+        },
+        {
+          "left": "Nút MIN",
+          "right": "Đại diện cho lượt đi của đối thủ muốn tối thiểu hóa điểm số của người chơi MAX"
+        },
+        {
+          "left": "Nút lá (Terminal Node)",
+          "right": "Trạng thái trò chơi đã kết thúc, trả về giá trị chiến thắng/thất bại hoặc hòa"
+        }
+      ],
+      "feedback": "Minimax giả định cả hai người chơi đều chơi một cách tối ưu. MAX chọn nước đi cao điểm nhất, MIN chọn nước đi thấp điểm nhất (để cản MAX).",
+      "uid": "AI_CH06_Q05",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 6,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán Minimax cơ bản (duyệt toàn bộ cây) sẽ thực hiện thuật toán tìm kiếm nào bên dưới nền tảng của nó?",
+      "options": [
+        "Tìm kiếm theo chiều rộng (BFS).",
+        "Tìm kiếm theo chiều sâu (DFS).",
+        "Tìm kiếm A*.",
+        "Tìm kiếm chùm tia (Beam Search)."
+      ],
+      "answer": 1,
+      "feedback": "Thuật toán Minimax duyệt đệ quy theo kiểu Depth-First Search (DFS) tới tận cùng của các nút lá rồi mới tính giá trị đi ngược lên trên.",
+      "uid": "AI_CH06_Q06",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 7,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp thứ tự truyền giá trị trong cây Minimax từ dưới lên trên (giả sử MAX đi trước, MIN đi sau):",
+      "items": [
+        "Hàm Tiện ích (Utility) tính điểm tại các Nút Lá (Trò chơi kết thúc)",
+        "Nút MIN lấy giá trị nhỏ nhất từ các Nút Lá con của nó",
+        "Nút MAX (Gốc) lấy giá trị lớn nhất từ các Nút MIN con của nó",
+        "Nút MAX chọn hành động (nước đi) tương ứng với giá trị lớn nhất đó"
+      ],
+      "feedback": "Điểm được tính tại lá -> MIN chọn giá trị nhỏ nhất để trả lên -> MAX chọn giá trị lớn nhất -> MAX thực hiện nước đi đó.",
+      "uid": "AI_CH06_Q07",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 8,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Mục đích chính của thuật toán 'Cắt tỉa Alpha-Beta' (Alpha-Beta Pruning) là gì?",
+      "options": [
+        "Làm cho trò chơi trở nên ngẫu nhiên hơn (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Tìm kiếm ra những nước đi tồi tệ nhất để tránh chúng (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Tính toán cùng một kết quả như Minimax nhưng tránh duyệt những nhánh không thể ảnh hưởng đến kết quả cuối cùng.",
+        "Đánh bại nhà vô địch cờ vua thế giới bằng phần cứng khổng lồ (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 2,
+      "feedback": "Alpha-Beta không thay đổi quyết định cuối cùng của Minimax, nó chỉ làm Minimax chạy nhanh hơn bằng cách cắt bỏ (prune) những nhánh thừa.",
+      "uid": "AI_CH06_Q08",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Trong thuật toán Cắt tỉa Alpha-Beta, tham số α (Alpha) đại diện cho giá trị của sự lựa chọn ____________ nhất (cao nhất) mà người chơi MAX đã tìm thấy cho đến nay trên đường đi hiện tại.",
+      "options": [
+        "Tồi tệ",
+        "Tốt",
+        "Khó",
+        "Trung bình"
+      ],
+      "answer": 1,
+      "feedback": "Alpha là giá trị tốt nhất (tối đa) mà MAX có thể đảm bảo. Nếu nhánh hiện tại trả về giá trị tồi tệ hơn Alpha đối với MAX, MAX sẽ không bao giờ đi vào đó.",
+      "uid": "AI_CH06_Q09",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 10,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Trong thuật toán Cắt tỉa Alpha-Beta, nếu giá trị của một nút n (tại lượt của MIN) nhỏ hơn hoặc bằng Alpha, thuật toán sẽ ngừng mở rộng các nút con còn lại của n.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Nếu v <= α, MIN sẽ làm cho giá trị của nút cha MAX bị giảm đi, nhưng MAX đã có một lựa chọn khác (Alpha) tốt hơn. Do đó, MAX sẽ không bao giờ chọn nhánh chứa n, nên ta có thể cắt tỉa nút n.",
+      "uid": "AI_CH06_Q10",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 11,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Hiệu quả của việc cắt tỉa Alpha-Beta phụ thuộc cực kỳ lớn vào yếu tố nào? (Chọn đáp án đúng)",
+      "options": [
+        "Thứ tự xét các nước đi (Move Ordering).",
+        "Sự may mắn của xúc xắc.",
+        "Màu cờ của người chơi MAX.",
+        "Tốc độ bộ nhớ cache của máy tính."
+      ],
+      "answer": [
+        0
+      ],
+      "feedback": "Move Ordering (Sắp xếp nước đi). Nếu luôn xét các nước đi tốt nhất trước, Alpha-Beta sẽ cắt tỉa được tối đa cây tìm kiếm (từ O(b^d) xuống O(b^(d/2))).",
+      "uid": "AI_CH06_Q11",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 12,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Nối các tham số phân tích thời gian chạy của Minimax và Alpha-Beta với công thức của chúng (giả sử b là hệ số phân nhánh, m là độ sâu):",
+      "pairs": [
+        {
+          "left": "Thời gian chạy của Minimax (duyệt toàn bộ)",
+          "right": "O(b^m)"
+        },
+        {
+          "left": "Thời gian chạy của Alpha-Beta (thứ tự tồi tệ nhất)",
+          "right": "O(b^m) - Không cắt tỉa được gì"
+        },
+        {
+          "left": "Thời gian chạy của Alpha-Beta (thứ tự tối ưu nhất)",
+          "right": "O(b^(m/2)) - Cắt tỉa được phân nửa"
+        },
+        {
+          "left": "Không gian bộ nhớ (Space Complexity) của Minimax",
+          "right": "O(bm)"
+        }
+      ],
+      "feedback": "Nếu có Heuristic sắp xếp nước đi hoàn hảo, Alpha-Beta có thể tìm sâu gấp đôi (depth m) so với Minimax (depth m/2) trong cùng một khoảng thời gian.",
+      "uid": "AI_CH06_Q12",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 13,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trong thực tế (như Cờ vua, Cờ vây), cây tìm kiếm quá khổng lồ để có thể đi đến Nút Lá (kết thúc game). Trí tuệ nhân tạo giải quyết điều này bằng cách nào?",
+      "options": [
+        "Từ bỏ Minimax và chuyển sang chơi ngẫu nhiên (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Dừng tìm kiếm ở một độ sâu nhất định và dùng 'Hàm đánh giá Heuristic' để ước tính giá trị của trạng thái hiện tại.",
+        "Bắt buộc người chơi người phải đi nhanh hơn (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Xóa bớt các quân cờ trên bàn (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "Cắt bớt độ sâu (Cutting off search) và thay thế Utility Function (chỉ có ở trạng thái kết thúc) bằng Evaluation Function (tính điểm lợi thế hiện tại, ví dụ: đếm giá trị quân cờ). (Giải thích thêm: (Evaluation Function))",
+      "uid": "AI_CH06_Q13",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 14,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Đâu là một ví dụ đơn giản của 'Hàm đánh giá Heuristic' trong Cờ vua?",
+      "options": [
+        "Đếm số lần người chơi đã di chuyển quân Vua.",
+        "Tổng giá trị vật chất của các quân.",
+        "Đo thời gian đã trôi qua kể từ đầu trận.",
+        "Lịch sử các nước cờ đã đi."
+      ],
+      "answer": 1,
+      "feedback": "Hàm đánh giá tuyến tính (Linear evaluation function) thường có dạng w1*f1 + w2*f2 + ... Trong cờ vua, w là giá trị quân cờ, f là số lượng quân cờ đó trên bàn. (Giải thích thêm: (Hậu=9, Xe=5, Tượng=3, Mã=3, Tốt=1))",
+      "uid": "AI_CH06_Q14",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 15,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "'Hiệu ứng đường chân trời' (Horizon Effect) xảy ra khi chương trình AI đẩy một nước đi tồi tệ ra khỏi giới hạn độ sâu tìm kiếm của nó, ảo tưởng rằng vấn đề đã được giải quyết.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Horizon Effect là khi một tổn thất không thể tránh khỏi bị 'đẩy' xuống sâu hơn giới hạn tìm kiếm, khiến AI hy sinh quân vô ích chỉ để trì hoãn cái chết.",
+      "uid": "AI_CH06_Q15",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 16,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Để giải quyết Hiệu ứng đường chân trời, AI sử dụng kỹ thuật 'Tìm kiếm trạng thái ____________' (Quiescence Search), nghĩa là mở rộng tìm kiếm thêm một vài bước tại những trạng thái 'không ổn định' (như đang xảy ra chuỗi ăn quân).",
+      "options": [
+        "Bất động",
+        "Động (Dynamic)",
+        "Tĩnh lặng (Quiescence)",
+        "Ngẫu nhiên"
+      ],
+      "answer": 2,
+      "feedback": "Quiescence search chỉ áp dụng hàm đánh giá heuristic vào những trạng thái 'yên bình' (không còn nguy cơ ăn quân trực tiếp) để đảm bảo điểm số ước tính là chính xác.",
+      "uid": "AI_CH06_Q16",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 17,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp các cột mốc lịch sử AI trong việc chinh phục các trò chơi đối kháng theo dòng thời gian (từ cũ nhất đến mới nhất):",
+      "items": [
+        "TD-Gammon sử dụng học tăng cường đạt trình độ ngang ngửa con người ở môn Backgammon (1992)",
+        "Deep Blue của IBM đánh bại nhà vô địch cờ vua Garry Kasparov (1997)",
+        "AlphaGo của DeepMind đánh bại Lee Sedol ở môn Cờ Vây (2016)",
+        "AlphaZero tự học cờ vua, cờ tướng và cờ vây từ con số 0 chỉ trong vài giờ (2017)"
+      ],
+      "feedback": "Lịch sử Games AI: Backgammon (1992) -> Chess (1997) -> Go (2016) -> AlphaZero (2017).",
+      "uid": "AI_CH06_Q17",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 18,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Trong môi trường có yếu tố ngẫu nhiên (Stochastic Games) như trò Cờ Cáo (Backgammon) có gieo xúc xắc, cây tìm kiếm cần bổ sung thêm loại nút nào?",
+      "options": [
+        "Nút AND (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Nút Ngẫu nhiên đại diện cho môi trường gieo xúc xắc.",
+        "Nút Đảo ngược (Reverse Node) (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Nút Lịch sử (History Node) (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 1,
+      "feedback": "Cây Minimax ngẫu nhiên có 3 loại nút: MAX, MIN, và CHANCE. Tại CHANCE node, thuật toán không lấy MAX/MIN mà lấy giá trị Kỳ vọng (Expected value). (Giải thích thêm: (Chance Node))",
+      "uid": "AI_CH06_Q18",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 19,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Kỹ thuật 'Cắt tỉa tiến' (Forward Pruning) khác với Cắt tỉa Alpha-Beta ở chỗ nào? (Chọn đáp án đúng)",
+      "options": [
+        "Alpha-Beta đảm bảo không làm thay đổi kết quả, trong khi Cắt tỉa tiến có thể loại bỏ nhầm nhánh chứa nước đi tốt nhất.",
+        "Cắt tỉa tiến dựa trên hàm heuristic hoặc học máy để ngay lập tức loại bỏ các nước đi 'có vẻ' tồi tệ mà không cần chứng minh toán học.",
+        "Cắt tỉa tiến tốn bộ nhớ hơn Alpha-Beta hàng chục lần (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Alpha-Beta là thuật toán học máy, còn Cắt tỉa tiến là thuật toán cổ điển (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "feedback": "Forward pruning (ví dụ: Beam search, ProbCut) loại bỏ nhánh một cách chủ quan, rủi ro cao (có thể sai) nhưng tiết kiệm thời gian khổng lồ. (Giải thích thêm: (chỉ loại bỏ nhánh vô ích))",
+      "uid": "AI_CH06_Q19",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 20,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các hệ thống AI nổi tiếng với kỹ thuật cốt lõi giúp chúng vô địch trò chơi:",
+      "pairs": [
+        {
+          "left": "Deep Blue (Cờ vua)",
+          "right": "Cắt tỉa Alpha-Beta kết hợp với sức mạnh phần cứng chuyên dụng sinh ra hàng triệu nước đi/giây"
+        },
+        {
+          "left": "TD-Gammon (Backgammon)",
+          "right": "Học tăng cường (Reinforcement Learning) kết hợp với Mạng nơ-ron (Neural Network)"
+        },
+        {
+          "left": "AlphaGo (Cờ Vây)",
+          "right": "Tìm kiếm cây Monte Carlo (MCTS) kết hợp với Mạng nơ-ron sâu (Deep Learning)"
+        },
+        {
+          "left": "Pluribus (Poker Texas Hold'em)",
+          "right": "Thuật toán xử lý Thông tin không hoàn hảo (Imperfect Information) và Chiến lược hỗn hợp"
+        }
+      ],
+      "feedback": "Mỗi trò chơi đòi hỏi một bước ngoặt về công nghệ khác nhau: Tìm kiếm mù bạo lực (Chess), Hàm giá trị xấp xỉ (Backgammon), MCTS (Go), và Lý thuyết trò chơi (Poker).",
+      "uid": "AI_CH06_Q20",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 21,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Thuật toán MCTS (Monte Carlo Tree Search) hoạt động dựa trên kỹ thuật đánh giá trạng thái bằng cách chơi ngẫu nhiên hàng loạt ván đấu từ trạng thái đó cho đến lúc kết thúc (gọi là ____________ hoặc playout), rồi lấy trung bình kết quả.",
+      "options": [
+        "Rollout",
+        "Backpropagate",
+        "Selection",
+        "Expand"
+      ],
+      "answer": 0,
+      "feedback": "Rollout (hay Playout). MCTS không dùng hàm Heuristic tĩnh tĩnh mà dùng xác suất thống kê bằng cách tự chơi (self-play) ngẫu nhiên (rollout) hàng nghìn lần để xem nước cờ đó có tỷ lệ thắng bao nhiêu.",
+      "uid": "AI_CH06_Q21",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 22,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp 4 bước lặp cơ bản của thuật toán MCTS (Monte Carlo Tree Search):",
+      "items": [
+        "Selection (Lựa chọn): Đi từ gốc cây xuống một nút lá chưa được mở rộng hoàn toàn",
+        "Expansion (Mở rộng): Thêm một (hoặc nhiều) nút con mới vào cây từ nút lá đó",
+        "Simulation/Rollout (Mô phỏng): Chơi một ván đấu ảo ngẫu nhiên từ nút mới đến lúc kết thúc",
+        "Backpropagation (Lan truyền ngược): Cập nhật kết quả thắng/thua ngược lên các nút tổ tiên trong cây"
+      ],
+      "feedback": "Selection -> Expansion -> Simulation -> Backpropagation.",
+      "uid": "AI_CH06_Q22",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 23,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trò chơi có 'Thông tin không hoàn hảo' (Imperfect Information) có nghĩa là gì?",
+      "options": [
+        "Luật chơi chưa được viết hoàn chỉnh (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Máy tính bị lỗi bộ nhớ khi đang chơi (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Có những thông tin về trạng thái trò chơi bị che khuất đối với người chơi.",
+        "Người chơi không biết chơi (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 2,
+      "feedback": "Imperfect information đòi hỏi AI không thể dùng tìm kiếm trạng thái đơn thuần (State Search) mà phải dùng Không gian Trạng thái Niềm tin (Belief States). (Giải thích thêm: (ví dụ: các lá bài úp trong Poker, Sương mù chiến tranh trong Starcraft))",
+      "uid": "AI_CH06_Q23",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 24,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Trong trò chơi có tính may rủi (Stochastic) và thông tin không hoàn hảo (Imperfect Information), một chiến lược 'Thuần túy' (Pure Strategy - luôn luôn chọn 1 nước đi nhất định cho 1 tình huống) có thể dễ dàng bị đối thủ bắt bài.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Trong Poker, nếu bạn LUÔN LUÔN tố (raise) khi có bài đẹp và LUÔN gập (fold) khi bài xấu, đối thủ sẽ bắt bài và bạn sẽ thua trắng. Giải pháp là 'Chiến lược hỗn hợp' (Mixed Strategy) - ngẫu nhiên hóa hành động.",
+      "uid": "AI_CH06_Q24",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 25,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Trong cây Minimax Ngẫu nhiên (Expected Minimax), giá trị của một nút Chance (Ngẫu nhiên) được tính như thế nào?",
+      "options": [
+        "Lấy giá trị lớn nhất trong các con của nó (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Lấy giá trị nhỏ nhất trong các con của nó (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Lấy tổng xác suất xuất hiện của nhánh con NHÂN VỚI giá trị của nhánh con đó.",
+        "Cho bằng 0 (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 2,
+      "feedback": "Expected Value (Kỳ vọng) = Tổng (Xác suất P * Giá trị V). Thay vì tự chọn MAX hay MIN, môi trường sẽ tung xúc xắc và ta phải tính trung bình trọng số. (Giải thích thêm: (Kỳ vọng toán học))",
+      "uid": "AI_CH06_Q25",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 26,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Thuật toán MCTS (Monte Carlo Tree Search) có ưu điểm gì so với Alpha-Beta Pruning truyền thống? (Chọn đáp án đúng)",
+      "options": [
+        "MCTS không yêu cầu lập trình viên phải viết Hàm Đánh Giá cực kỳ phức tạp từ chuyên gia.",
+        "MCTS có thể dừng bất cứ lúc nào và trả về nước đi tốt nhất hiện có.",
+        "MCTS luôn kiểm tra 100% tất cả các nhánh con (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "MCTS chỉ dùng cho các trò chơi một người (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "feedback": "MCTS có lợi thế cực lớn là 'domain-independent' (không cần chuyên gia cờ vây dạy hàm heuristic), nó tự chơi (Rollout) để biết nút đó tốt hay xấu. Đồng thời nó mở rộng bất đối xứng (ưu tiên đi sâu vào nhánh tốt). (Giải thích thêm: (Heuristic Function)) (Giải thích thêm: (Asymmetric/Anytime property))",
+      "uid": "AI_CH06_Q26",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 27,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Trong MCTS, công thức UCT (Upper Confidence bound applied to Trees) được sử dụng ở bước Selection để cân bằng giữa hai yếu tố: Khai thác (Exploitation) các nút đang có tỷ lệ thắng cao, và ____________ (Exploration) các nút ít được duyệt tới.",
+      "options": [
+        "Tối ưu (Optimization)",
+        "Mở rộng (Expansion)",
+        "Mô phỏng (Simulation)",
+        "Khám phá (Exploration)"
+      ],
+      "answer": 3,
+      "feedback": "Cân bằng Khai thác - Khám phá (Exploitation vs Exploration) là bài toán kinh điển. UCT = Tỷ lệ thắng (Exploitation) + C * sqrt(ln(N)/n) (Exploration).",
+      "uid": "AI_CH06_Q27",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 28,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Kriegspiel (Một biến thể của Cờ Vua) khác cờ vua truyền thống ở điểm nào?",
+      "options": [
+        "Các quân cờ có thể đi tùy ý (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Không có luật chiếu tướng (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Người chơi không nhìn thấy các quân cờ của đối thủ trên bàn.",
+        "Bàn cờ có kích thước 10x10 (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 2,
+      "feedback": "Kriegspiel là trò chơi Quan sát một phần (Partially Observable). Trọng tài sẽ báo cho người chơi biết nếu nước đi của họ phạm luật hoặc ăn quân.",
+      "uid": "AI_CH06_Q28",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối đặc tính môi trường với tên trò chơi phổ biến:",
+      "pairs": [
+        {
+          "left": "Cờ vua (Chess)",
+          "right": "Deterministic, Perfect Information"
+        },
+        {
+          "left": "Cờ cá ngựa / Cáo (Backgammon)",
+          "right": "Stochastic, Perfect Information"
+        },
+        {
+          "left": "Oẳn tù tì (Rock-Paper-Scissors)",
+          "right": "Deterministic, Imperfect Information (Vì ra chiêu cùng lúc, không biết đối thủ chọn gì)"
+        },
+        {
+          "left": "Poker",
+          "right": "Stochastic, Imperfect Information"
+        }
+      ],
+      "feedback": "Việc phân loại game quyết định thuật toán AI nào sẽ được sử dụng (Minimax, Expected-Minimax, hay MCTS).",
+      "uid": "AI_CH06_Q29",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    },
+    {
+      "id": 30,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Bảng băm (Transposition Table) trong các chương trình cờ vua được sử dụng để lưu lại các trạng thái đã từng tính toán, giúp tránh việc tính toán lại cùng một thế cờ nhiều lần.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Cờ vua có rất nhiều chuỗi nước đi khác nhau (hoán vị) nhưng dẫn đến cùng một thế cờ. Transposition table (dựa trên thuật toán mã hóa Zobrist) lưu lại kết quả minimax của thế cờ đó, giúp tăng tốc độ đáng kể.",
+      "uid": "AI_CH06_Q30",
+      "chapter": 6,
+      "chapterName": "Chương 6: Tìm kiếm đối kháng và Trò chơi"
+    }
+  ],
+  "7": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Thành phần cốt lõi trung tâm của một Tác tử Dựa trên Tri thức (Knowledge-Based Agent) là gì?",
+      "options": [
+        "Mạng nơ-ron sâu.",
+        "Cơ sở Tri thức (Knowledge Base - KB).",
+        "Thuật toán A*.",
+        "Hệ thống Camera."
+      ],
+      "answer": 1,
+      "feedback": "Cơ sở tri thức (KB) là trái tim của tác tử logic. Nó là một tập hợp các 'câu' (sentences) biểu diễn những gì tác tử biết về thế giới, được viết bằng một ngôn ngữ biểu diễn tri thức.",
+      "uid": "AI_CH07_Q01",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 2,
+      "type": "fill_blank",
+      "difficulty": "Dễ",
+      "question": "Hai thao tác cơ bản nhất mà một tác tử có thể thực hiện với Cơ sở tri thức (KB) của nó là ____________ (thêm tri thức mới) và ASK (truy vấn tri thức).",
+      "options": [
+        "TELL",
+        "WRITE",
+        "INSERT",
+        "LEARN"
+      ],
+      "answer": 0,
+      "feedback": "TELL (Nói) dùng để nạp thông tin mới vào KB, còn ASK (Hỏi) dùng để rút trích thông tin hoặc quyết định hành động.",
+      "uid": "AI_CH07_Q02",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 3,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Thế giới Wumpus (Wumpus World) được sử dụng làm môi trường thử nghiệm tiêu chuẩn cho tác tử logic. Những yếu tố nào sau đây là Mối nguy hiểm (Hazards) trong thế giới này? (Chọn các đáp án đúng)",
+      "options": [
+        "Quái vật Wumpus (bị ăn thịt nếu bước vào).",
+        "Vàng (Gold).",
+        "Các Hố không đáy (Pits - rơi xuống là chết).",
+        "Cây cung (Bow) và Mũi tên (Arrow)."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "feedback": "Wumpus World có 2 mối nguy hiểm chính: Con Wumpus (có mùi Stench xung quanh) và Các hố Pits (có gió Breeze xung quanh).",
+      "uid": "AI_CH07_Q03",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Thế giới Wumpus là một môi trường Quan sát hoàn toàn (Fully Observable).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Nó là Partially Observable. Tác tử chỉ cảm nhận được (Stench, Breeze, Glitter, Bump, Scream) tại chính ô nó đang đứng, không nhìn thấy toàn bộ hang động.",
+      "uid": "AI_CH07_Q04",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối các cảm biến (Percepts) trong Thế giới Wumpus với ý nghĩa của chúng:",
+      "pairs": [
+        {
+          "left": "Breeze (Gió nhẹ)",
+          "right": "Có một cái Hố (Pit) ở một trong các ô kề bên cạnh"
+        },
+        {
+          "left": "Stench (Mùi hôi)",
+          "right": "Con quái vật Wumpus đang ở một trong các ô kề bên cạnh"
+        },
+        {
+          "left": "Glitter (Lấp lánh)",
+          "right": "Có Vàng (Gold) ngay tại ô đang đứng"
+        },
+        {
+          "left": "Bump (Va chạm)",
+          "right": "Tác tử vừa đi đâm đầu vào tường"
+        }
+      ],
+      "feedback": "Tri thức về các cảm biến này (luật của môi trường) được nạp vào KB. Tác tử sẽ dùng Logic để suy diễn xem ô nào an toàn để đi tiếp.",
+      "uid": "AI_CH07_Q05",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 6,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Trong Logic, khái niệm 'Hệ quả Logic' hay 'Kéo theo' (Entailment), ký hiệu là KB ⊨ α, có nghĩa là gì?",
+      "options": [
+        "Câu α có thể được dịch ra từ KB (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Trong TẤT CẢ các mô hình mà KB là Đúng, thì câu α cũng bắt buộc phải Đúng.",
+        "Câu α đối lập hoàn toàn với KB (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Trong ÍT NHẤT MỘT mô hình mà KB là Đúng, câu α là Đúng."
+      ],
+      "answer": 1,
+      "feedback": "Entailment (⊨) nghĩa là $\\alpha$ là hệ quả tất yếu của KB. Nếu KB đúng thì $\\alpha$ không thể nào sai được. (Giải thích thêm: (thế giới khả dĩ))",
+      "uid": "AI_CH07_Q06",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 7,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa Cú pháp (Syntax) và Ngữ nghĩa (Semantics) trong ngôn ngữ biểu diễn tri thức là gì?",
+      "options": [
+        "Cú pháp xác định cách viết một câu hợp lệ, còn Ngữ nghĩa xác định tính Đúng/Sai của câu đó trong một thế giới cụ thể.",
+        "Cú pháp dùng cho máy tính, Ngữ nghĩa dùng cho con người (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Chúng là hai từ đồng nghĩa (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Cú pháp là các phép toán logic, Ngữ nghĩa là các biến (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": 0,
+      "feedback": "Syntax quy định văn phạm (ví dụ: 'x + y = 4' là đúng cú pháp, 'x 4 y + =' là sai). Semantics định nghĩa ý nghĩa (ví dụ: 'x + y = 4' là Đúng nếu x=2, y=2).",
+      "uid": "AI_CH07_Q07",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 8,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Một thuật toán Suy diễn (Inference algorithm) được gọi là ____________ (Sound / Truth-preserving) nếu nó chỉ suy ra những câu thực sự là Hệ quả logic (Entailed) của KB.",
+      "options": [
+        "Hoàn chỉnh (Complete)",
+        "Đúng đắn (Sound)",
+        "Tối ưu (Optimal)",
+        "Nhanh (Fast)"
+      ],
+      "answer": 1,
+      "feedback": "Tính Đúng đắn (Soundness) đảm bảo thuật toán không bao giờ nói dối (không bịa ra $\\alpha$ nếu KB không thực sự ⊨ $\\alpha$). 'Hoàn chỉnh' (Completeness) là khả năng tìm ra MỌI $\\alpha$ được KB ⊨.",
+      "uid": "AI_CH07_Q08",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 9,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp độ ưu tiên của các toán tử logic trong Logic Mệnh đề (Propositional Logic) từ CAO NHẤT (thực hiện trước) đến THẤP NHẤT (thực hiện sau):",
+      "items": [
+        "Phủ định (NOT / ¬)",
+        "Hội (AND / ∧)",
+        "Tuyển (OR / ∨)",
+        "Kéo theo (IMPLIES / ⇒)",
+        "Tương đương (BICONDITIONAL / ⇔)"
+      ],
+      "feedback": "Thứ tự ưu tiên giống toán học: NOT (như dấu âm) -> AND (như phép nhân) -> OR (như phép cộng) -> IMPLIES -> BICONDITIONAL.",
+      "uid": "AI_CH07_Q09",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 10,
+      "type": "multiple_select",
+      "difficulty": "Dễ",
+      "question": "Cho hai mệnh đề P và Q. Phép Kéo theo (Implication) P ⇒ Q sẽ có giá trị SAI (False) trong trường hợp duy nhất nào dưới đây?",
+      "options": [
+        "P là Đúng, Q là Đúng.",
+        "P là Đúng, Q là Sai.",
+        "P là Sai, Q là Đúng.",
+        "P là Sai, Q là Sai."
+      ],
+      "answer": [
+        1
+      ],
+      "feedback": "P ⇒ Q (Nếu P thì Q) CHỈ SAI khi Lời hứa bị phá vỡ: Điều kiện P xảy ra (Đúng) nhưng kết quả Q lại không xảy ra (Sai).",
+      "uid": "AI_CH07_Q10",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 11,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các thuật ngữ logic với định nghĩa tương ứng của chúng:",
+      "pairs": [
+        {
+          "left": "Tautology (Hằng đúng / Valid)",
+          "right": "Một câu luôn luôn ĐÚNG trong TẤT CẢ các mô hình (ví dụ: P ∨ ¬P)"
+        },
+        {
+          "left": "Contradiction (Mâu thuẫn / Unsatisfiable)",
+          "right": "Một câu luôn luôn SAI trong TẤT CẢ các mô hình (ví dụ: P ∧ ¬P)"
+        },
+        {
+          "left": "Satisfiable (Có thể thỏa mãn)",
+          "right": "Một câu ĐÚNG trong ÍT NHẤT MỘT mô hình"
+        }
+      ],
+      "feedback": "Những khái niệm này là nền tảng cho việc chứng minh định lý. Ta chứng minh KB ⊨ $\\alpha$ bằng cách chứng minh (KB ∧ ¬$\\alpha$) là một Mâu thuẫn (Contradiction).",
+      "uid": "AI_CH07_Q11",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 12,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Hai câu α và β được gọi là 'Tương đương Logic' (Logically Equivalent), ký hiệu α ≡ β, nếu và chỉ nếu chúng có cùng giá trị chân lý trong mọi mô hình.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. (α ≡ β) tương đương với việc nói (α ⊨ β) VÀ (β ⊨ α). Ví dụ: (P ⇒ Q) ≡ (¬P ∨ Q).",
+      "uid": "AI_CH07_Q12",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 13,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Luật De Morgan (De Morgan's Laws) phát biểu điều nào sau đây là đúng?",
+      "options": [
+        "¬(P ∧ Q) ≡ (¬P ∧ ¬Q)",
+        "¬(P ∧ Q) ≡ (¬P ∨ ¬Q)",
+        "¬(P ∨ Q) ≡ (¬P ∨ ¬Q)",
+        "(P ∧ Q) ≡ ¬(P ∨ Q)"
+      ],
+      "answer": 1,
+      "feedback": "Luật De Morgan: Phủ định của một phép Hội (AND) là Tuyển (OR) của các phủ định. Tương tự, ¬(P ∨ Q) ≡ (¬P ∧ ¬Q).",
+      "uid": "AI_CH07_Q13",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 14,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Thuật toán Hợp giải (Resolution) yêu cầu các câu trong Cơ sở tri thức phải được chuyển đổi về dạng nào trước khi thực hiện?",
+      "options": [
+        "Dạng Chuẩn Tuyển (DNF - Disjunctive Normal Form).",
+        "Dạng Chuẩn Hội (CNF - Conjunctive Normal Form).",
+        "Dạng Mệnh đề Horn (Horn Clauses).",
+        "Dạng Cây nhị phân (Binary Tree)."
+      ],
+      "answer": 1,
+      "feedback": "CNF (Conjunctive Normal Form) là 'Hội của các Tuyển' (AND của các OR). Ví dụ: (A ∨ B) ∧ (¬C ∨ D). Mọi câu trong Logic mệnh đề đều có thể đưa về dạng CNF.",
+      "uid": "AI_CH07_Q14",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Kỹ thuật Hợp giải (Resolution) dựa trên một quy tắc suy diễn duy nhất: Nếu ta có (l1 ∨ l2) và (¬l2 ∨ l3), ta có thể suy ra câu mới là ____________. (l2 và ¬l2 triệt tiêu nhau).",
+      "options": [
+        "(l1 ∧ l3)",
+        "(l1 ∨ l3)",
+        "(l1 ⇒ l3)",
+        "Tautology"
+      ],
+      "answer": 1,
+      "feedback": "Quy tắc Hợp giải: (l1 ∨ l2) ∧ (¬l2 ∨ l3) ⊨ (l1 ∨ l3). Các Literal đối nghịch nhau (l2 và ¬l2) sẽ bị loại bỏ.",
+      "uid": "AI_CH07_Q15",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 16,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Để chứng minh KB ⊨ α bằng thuật toán Hợp giải (Resolution Theorem Proving), ta làm theo các bước nào? (Chọn đáp án đúng)",
+      "options": [
+        "Chuyển đổi KB ∧ ¬α sang dạng CNF (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Chuyển đổi KB ⇒ α sang dạng CNF (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Liên tục áp dụng quy tắc hợp giải cho đến khi sinh ra một 'Mệnh đề rỗng'.",
+        "Sinh ra mọi câu có thể cho đến khi thấy câu α."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "feedback": "Resolution dùng phương pháp 'Chứng minh phản chứng'. Giả sử điều ngược lại của $\\alpha$ là đúng (¬$\\alpha$). Thêm nó vào KB. Nếu từ (KB ∧ ¬$\\alpha$) ta suy ra được mâu thuẫn (Empty clause), nghĩa là $\\alpha$ phải Đúng. (Giải thích thêm: (Empty clause - Mâu thuẫn))",
+      "uid": "AI_CH07_Q16",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Thuật toán Hợp giải (Resolution) trên Logic Mệnh đề là Hoàn chỉnh (Complete), nghĩa là nó có thể chứng minh hoặc bác bỏ MỌI câu hế quả logic (Entailment).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Resolution Theorem Proving hoàn toàn đúng đắn (sound) và hoàn chỉnh (complete) cho Propositional Logic.",
+      "uid": "AI_CH07_Q17",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 18,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Một 'Mệnh đề Horn' (Horn clause) có đặc điểm gì đặc biệt giúp cho việc suy diễn trở nên cực kỳ nhanh (thời gian tuyến tính)?",
+      "options": [
+        "Nó không chứa bất kỳ phép tính Tuyển (OR) nào.",
+        "Nó là một tuyển của các literals, trong đó có TỐI ĐA MỘT literal dương.",
+        "Nó chỉ chứa toàn literal dương (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Nó không thể chuyển sang dạng CNF (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": 1,
+      "feedback": "Mệnh đề Horn có tối đa 1 literal dương (VD: ¬A ∨ ¬B ∨ C). Khá thú vị là, câu này hoàn toàn tương đương với (A ∧ B) ⇒ C. Điều này rất tự nhiên với cách con người viết luật (Rules). (Giải thích thêm: (OR) (khẳng định))",
+      "uid": "AI_CH07_Q18",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 19,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp luồng chạy của thuật toán Forward Chaining (Suy diễn tiến) để chứng minh truy vấn Q:",
+      "items": [
+        "Bắt đầu với các Sự kiện đã biết (Known facts - Các mệnh đề Horn chỉ có 1 literal dương)",
+        "Tìm tất cả các Luật (Rules: P1 ∧ P2 ⇒ C) mà mọi tiền đề (P1, P2) của nó đều đã biết",
+        "Thêm kết luận (C) của các luật đó vào tập Sự kiện đã biết",
+        "Lặp lại quá trình cho đến khi suy ra được Q, hoặc không thể suy thêm được gì"
+      ],
+      "feedback": "Forward chaining là data-driven (hướng dữ liệu): Đi từ cái đã biết -> kích hoạt luật -> suy ra cái mới -> kích hoạt luật mới -> đạt đích.",
+      "uid": "AI_CH07_Q19",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 20,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trái ngược với Suy diễn tiến, thuật toán Backward Chaining (Suy diễn lùi) hoạt động như thế nào?",
+      "options": [
+        "Đi từ Dữ kiện ban đầu và đoán ngẫu nhiên mục tiêu (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Hướng mục tiêu: Bắt đầu từ truy vấn Q, tìm các luật có kết luận là Q, rồi đệ quy chứng minh các tiền đề của luật đó.",
+        "Dùng bảng chân trị (Truth Table) để thử mọi trường hợp (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết).",
+        "Xóa dần các luật khỏi KB cho đến khi KB rỗng (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "Backward chaining đi ngược từ mục tiêu (Query Q). Để có Q cần A và B. Để có A cần C. Đi lùi cho đến khi chạm vào các Fact đã biết. Đây là cơ chế của ngôn ngữ lập trình Prolog. (Giải thích thêm: (Goal-driven))",
+      "uid": "AI_CH07_Q20",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 21,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Bài toán kiểm tra tính thỏa mãn của Logic Mệnh đề (Propositional Satisfiability Problem), hay còn gọi tắt là bài toán ____________, là bài toán đầu tiên được chứng minh thuộc lớp NP-Đầy đủ (NP-Complete).",
+      "options": [
+        "CSP",
+        "SAT",
+        "WUMPUS",
+        "HORN"
+      ],
+      "answer": 1,
+      "feedback": "Bài toán SAT. Giải được SAT trong thời gian đa thức có nghĩa là giải được bài toán P=NP lớn nhất của Khoa học máy tính.",
+      "uid": "AI_CH07_Q21",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 22,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Thuật toán DPLL (Davis-Putnam-Logemann-Loveland) để giải bài toán SAT có những cải tiến Heuristic nào để cắt tỉa cây tìm kiếm Backtracking? (Chọn đáp án đúng)",
+      "options": [
+        "Kiểm tra Dừng sớm: Nếu 1 clause sai, cả câu sai luôn.",
+        "Pure Symbol Heuristic (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Unit Clause Heuristic (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Đột biến gen (Mutation) ngẫu nhiên."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "DPLL là nền tảng của mọi SAT solver hiện đại, sử dụng kỹ thuật Backtracking thông minh kết hợp với Pure Symbol và Unit Clause propagation. (Giải thích thêm: (Early Termination)) (Giải thích thêm: Gán giá trị True cho biến luôn luôn xuất hiện dưới dạng khẳng định trong toàn bộ KB.) (Giải thích thêm: Gán ngay giá trị bắt buộc cho mệnh đề chỉ còn đúng 1 biến chưa được gán.)",
+      "uid": "AI_CH07_Q22",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 23,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "WalkSAT là một thuật toán để giải bài toán SAT. Đặc trưng cốt lõi của WalkSAT là gì?",
+      "options": [
+        "Nó là thuật toán Hoàn chỉnh, luôn báo 'Vô nghiệm' nếu không giải được.",
+        "Nó là một thuật toán Tìm kiếm Cục bộ, chọn ngẫu nhiên một biến trong mệnh đề sai để lật giá trị T/F của biến đó.",
+        "Nó sử dụng thuật toán A* (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Nó dịch Logic Mệnh đề sang Tiếng Anh (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 1,
+      "feedback": "WalkSAT giống Min-Conflicts (ở chương CSP), nó gán cứng toàn bộ T/F ban đầu, sau đó lật lật (flip) các biến ở các mệnh đề bị vi phạm để sửa lỗi dần dần. Rất nhanh nhưng Không hoàn chỉnh (Incomplete). (Giải thích thêm: (Complete)) (Giải thích thêm: (Local Search) (flip))",
+      "uid": "AI_CH07_Q23",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 24,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối các công nghệ suy diễn logic với đặc tính của chúng:",
+      "pairs": [
+        {
+          "left": "Model Checking (Bảng chân trị)",
+          "right": "Liệt kê và kiểm tra TẤT CẢ các tổ hợp T/F. Độ phức tạp O(2^n)"
+        },
+        {
+          "left": "Resolution (Hợp giải)",
+          "right": "Suy diễn dựa trên CNF. Hoàn chỉnh nhưng có thể sinh ra số lượng mệnh đề khổng lồ (bùng nổ tổ hợp)"
+        },
+        {
+          "left": "Forward/Backward Chaining",
+          "right": "Chỉ hoạt động trên Mệnh đề Horn. Cực kỳ nhanh (O(n))"
+        },
+        {
+          "left": "DPLL & SAT Solvers",
+          "right": "Phiên bản Backtracking thông minh của Model Checking. Là công cụ giải mã mạnh nhất thực tế hiện nay"
+        }
+      ],
+      "feedback": "Việc lựa chọn thuật toán suy diễn tùy thuộc vào cấu trúc của Cơ sở tri thức (KB là Horn hay là CNF tổng quát).",
+      "uid": "AI_CH07_Q24",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 25,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Logic mệnh đề (Propositional Logic) có sức mạnh biểu diễn vô hạn, có thể dễ dàng mô tả các quy luật chung cho toàn bộ vũ trụ (ví dụ: 'Mọi con chim đều có cánh').",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai. Logic mệnh đề RẤT YẾU trong việc biểu diễn (Expressive power). Để nói 'Mọi ô kề Hố đều có Gió', bạn phải viết hàng trăm câu luật cho từng ô cụ thể (P1,1, P1,2...). Để giải quyết việc này, ta cần Logic Bậc Nhất (First-Order Logic).",
+      "uid": "AI_CH07_Q25",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 26,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Một tác tử logic trong thế giới Wumpus gặp một tình huống: Không có ô nào an toàn 100% để đi. Tác tử nên làm gì?",
+      "options": [
+        "Đứng im tại chỗ mãi mãi (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Kết thúc trò chơi (Quit) (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Dùng xác suất hoặc Heuristic để chọn ô có khả năng nguy hiểm thấp nhất.",
+        "Chạy đâm đầu vào Wumpus (Khẳng định này không hoàn toàn chính xác trong thực tiễn)."
+      ],
+      "answer": 2,
+      "feedback": "Logic thuần túy chỉ phân biệt 100% True / False / Unknown. Nếu tất cả Unknown, tác tử logic bị kẹt. Trong thực tế, AI phải kết hợp Logic với Xác suất để đưa ra 'lựa chọn rủi ro thấp nhất'. (Giải thích thêm: (Probability))",
+      "uid": "AI_CH07_Q26",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 27,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Trong Wumpus World, nếu KB chứa (B1,1 ⇔ (P1,2 ∨ P2,1)) và nhận thức hiện tại là ¬B1,1 (Không có gió ở 1,1). Áp dụng luật De Morgan và Modus Tollens, tác tử có thể suy luận chắc chắn rằng ¬P1,2 ∧ ____________ (Không có hố ở 1,2 VÀ 2,1).",
+      "options": [
+        "¬P1,1",
+        "P2,2",
+        "¬P2,1",
+        "W1,2"
+      ],
+      "answer": 2,
+      "feedback": "¬(P1,2 ∨ P2,1) tương đương với (¬P1,2 ∧ ¬P2,1). Sự vắng mặt của gió suy ra sự vắng mặt của hố ở tất cả các ô xung quanh.",
+      "uid": "AI_CH07_Q27",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 28,
+      "type": "multiple_select",
+      "difficulty": "Dễ",
+      "question": "Đâu là những hạn chế của Logic Mệnh đề khi xây dựng AI? (Chọn các đáp án đúng)",
+      "options": [
+        "Cơ sở tri thức phátình quá lớn do phải viết lặp lại các luật giống nhau cho từng đối tượng / thời điểm khác nhau.",
+        "Không xử lý được các khái niệm liên quan đến 'Tất cả' hoặc 'Tồn tại'.",
+        "Nó không thể được lập trình trên máy tính (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Nó không thể xử lý trạng thái thay đổi theo thời gian một cách tự nhiên."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Chính những hạn chế nặng nề này (Lack of Expressive Power) là lý do ra đời của First-Order Logic (Chương 8). (Giải thích thêm: (KB)) (Giải thích thêm: (For all) (Exists)) (Giải thích thêm: (cần đánh chỉ số thời gian t cho mỗi biến))",
+      "uid": "AI_CH07_Q28",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 29,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Sắp xếp vòng lặp hoạt động cơ bản của Tác tử Dựa trên Tri thức (Knowledge-Based Agent) mỗi khi nhận được Percept (nhận thức):",
+      "items": [
+        "TELL KB về thông tin Percept vừa nhận được (tại thời điểm t)",
+        "ASK KB xem hành động tốt nhất nên làm (Action) tại thời điểm t là gì",
+        "TELL KB rằng Action đó đã được thực thi (để KB cập nhật trạng thái)",
+        "Trả về Action cho môi trường thực thi và Tăng thời gian t lên t+1"
+      ],
+      "feedback": "Nhận -> Nạp vào não (TELL percept) -> Hỏi não (ASK action) -> Cập nhật não (TELL action) -> Hành động.",
+      "uid": "AI_CH07_Q29",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    },
+    {
+      "id": 30,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Điều nào sau đây là mô tả ĐÚNG NHẤT về 'Logic' trong AI?",
+      "options": [
+        "Logic là việc viết mã bằng ngôn ngữ C++ hoặc Python (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Logic là một công cụ toán học nghiêm ngặt để biểu diễn tri thức một cách khách quan và suy luận ra tri thức mới một cách chính xác.",
+        "Logic là khả năng học hỏi từ dữ liệu Big Data (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Logic chỉ dùng cho trò chơi Sudoku (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 1,
+      "feedback": "Logic (Propositional / First-Order) tạo nền tảng cho Symbolic AI (AI Ký hiệu - Good Old-Fashioned AI), cho phép hệ thống giải thích (Explainable) chính xác TẠI SAO nó lại đưa ra quyết định đó.",
+      "uid": "AI_CH07_Q30",
+      "chapter": 7,
+      "chapterName": "Chương 7: Tác tử Logic (Logical Agents)"
+    }
+  ],
+  "8": [
+    {
+      "id": 1,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Sự khác biệt cốt lõi về 'Cam kết bản thể luận' (Ontological Commitment) giữa Logic mệnh đề (Propositional Logic) và Logic bậc nhất (First-Order Logic - FOL) là gì?",
+      "options": [
+        "Logic mệnh đề giả định thế giới bao gồm các số học, FOL giả định thế giới bao gồm chữ cái.",
+        "Logic mệnh đề giả định thế giới chỉ gồm các SỰ KIỆN Đúng/Sai.",
+        "Logic mệnh đề dùng cho AI cổ điển, FOL dùng cho Mạng nơ-ron.",
+        "Không có sự khác biệt nào (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": 1,
+      "feedback": "Đây là lý do FOL mạnh hơn rất nhiều. Thay vì chỉ nói 'TroiMua = True', FOL có thể nói 'Mua(HomNay)' dựa trên đối tượng 'HomNay' và quan hệ 'Mua'. (Giải thích thêm: (Facts) (Objects) (Relations) (Functions) FOL giả định thế giới bao gồm các ĐỐI TƯỢNG, QUAN HỆ và HÀM.)",
+      "uid": "AI_CH08_Q01",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 2,
+      "type": "fill_blank",
+      "difficulty": "Dễ",
+      "question": "Trong Logic Bậc nhất (FOL), các biểu thức chỉ tới (đại diện cho) một ĐỐI TƯỢNG (Object) trong thế giới thực được gọi là ____________ (Term - Hạng thức).",
+      "options": [
+        "Mệnh đề (Clause)",
+        "Vị từ (Predicate)",
+        "Hạng thức (Term)",
+        "Hằng số (Constant)"
+      ],
+      "answer": 2,
+      "feedback": "Hạng thức (Term) có thể là một Hằng số (như 'John'), một Biến (như 'x'), hoặc một Hàm áp dụng lên Term khác (như 'Father(John)'). Kết quả của nó luôn trỏ về một vật/người cụ thể.",
+      "uid": "AI_CH08_Q02",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 3,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Cú pháp của Logic bậc nhất (FOL) bao gồm những loại Ký hiệu (Symbols) cơ bản nào? (Chọn các đáp án đúng)",
+      "options": [
+        "Ký hiệu Hằng.",
+        "Ký hiệu Vị từ.",
+        "Ký hiệu Hàm.",
+        "Ký hiệu Khối lượng (Mass symbols)."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Ký hiệu Hằng trỏ đến 1 đối tượng. Ký hiệu Hàm trỏ đến 1 đối tượng khác thông qua tham số. Ký hiệu Vị từ biểu diễn quan hệ (trả về Đúng/Sai). (Giải thích thêm: (Constant symbols - ví dụ: John, Vua_Arthur)) (Giải thích thêm: (Predicate symbols - ví dụ: Anh_Trai, Yêu)) (Giải thích thêm: (Function symbols - ví dụ: Bố_của, Chân_trái_của))",
+      "uid": "AI_CH08_Q03",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Trong Logic bậc nhất, Ký hiệu Vị từ (Predicate) và Ký hiệu Hàm (Function) là hoàn toàn giống nhau và có thể dùng thay thế cho nhau.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai hoàn toàn. Hàm (Function) trả về một ĐỐI TƯỢNG (VD: Father(John) = Paul). Vị từ (Predicate) trả về giá trị CHÂN LÝ ĐÚNG/SAI (VD: Is_Father(Paul, John) = True).",
+      "uid": "AI_CH08_Q04",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Ghép nối các thành phần cú pháp của FOL với ví dụ tương ứng:",
+      "pairs": [
+        {
+          "left": "Constant Symbol (Hằng)",
+          "right": "Richard"
+        },
+        {
+          "left": "Variable (Biến)",
+          "right": "x, y"
+        },
+        {
+          "left": "Predicate (Vị từ)",
+          "right": "Brother(Richard, John)"
+        },
+        {
+          "left": "Function (Hàm)",
+          "right": "LeftLeg(Richard)"
+        }
+      ],
+      "feedback": "Hiểu rõ sự khác biệt giữa các thành phần cú pháp này là bước đầu tiên để làm chủ First-Order Logic.",
+      "uid": "AI_CH08_Q05",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 6,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Một 'Câu nguyên tử' (Atomic Sentence) trong FOL được định nghĩa là gì?",
+      "options": [
+        "Một câu chứa nhiều toán tử AND và OR (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "Một vị từ có các đối số là các hạng thức, hoặc một phép bằng giữa 2 Terms.",
+        "Một câu có chứa lượng từ Tất cả (∀) (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Bất kỳ biểu thức nào trả về một đối tượng (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế)."
+      ],
+      "answer": 1,
+      "feedback": "Câu nguyên tử là cấu trúc nhỏ nhất mang giá trị Đúng/Sai. VD: Brother(Richard, John) hoặc Father(John) = Paul. (Giải thích thêm: (Predicate) (Terms) (Equality))",
+      "uid": "AI_CH08_Q06",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 7,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp quá trình đánh giá tính Đúng/Sai của một câu nguyên tử 'Brother(Richard, John)' trong một Mô hình (Model):",
+      "items": [
+        "Tìm đối tượng mà Ký hiệu hằng 'Richard' trỏ tới trong mô hình (VD: Người A)",
+        "Tìm đối tượng mà Ký hiệu hằng 'John' trỏ tới trong mô hình (VD: Người B)",
+        "Tra cứu tập hợp các cặp đối tượng thuộc về Quan hệ 'Brother' trong mô hình",
+        "Kiểm tra xem cặp (Người A, Người B) có nằm trong tập hợp quan hệ đó không",
+        "Nếu có trả về True, ngược lại trả về False"
+      ],
+      "feedback": "Đây là cách Ngữ nghĩa (Semantics) của FOL hoạt động. Nó ánh xạ các ký hiệu trên giấy vào các đối tượng và tập hợp trong thế giới thực.",
+      "uid": "AI_CH08_Q07",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 8,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Lượng từ Phổ dụng (Universal Quantifier), ký hiệu là ∀, được dùng để diễn đạt ý nghĩa gì?",
+      "options": [
+        "Chỉ có duy nhất một đối tượng thỏa mãn.",
+        "Tồn tại ít nhất một đối tượng thỏa mãn.",
+        "Tất cả mọi đối tượng trong thế giới đều thỏa mãn.",
+        "Không có đối tượng nào thỏa mãn."
+      ],
+      "answer": 2,
+      "feedback": "∀x P(x) nghĩa là P(x) ĐÚNG với MỌI x. Ví dụ: ∀x (Bird(x) ⇒ HasWings(x)) - Mọi con chim đều có cánh.",
+      "uid": "AI_CH08_Q08",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 9,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Khi sử dụng Lượng từ Phổ dụng (∀), ta TÙY HẦU HẾT LUÔN LUÔN kết hợp nó với phép toán logic ____________ (Kéo theo / Implies: ⇒).",
+      "options": [
+        "AND (∧)",
+        "OR (∨)",
+        "NOT (¬)",
+        "IMPLIES (⇒)"
+      ],
+      "answer": 3,
+      "feedback": "Lỗi kinh điển của sinh viên là viết ∀x (Bird(x) ∧ HasWings(x)). Câu này có nghĩa là 'Mọi thứ trên đời đều là chim VÀ có cánh', điều này sai. Viết đúng là ∀x (Bird(x) ⇒ HasWings(x)).",
+      "uid": "AI_CH08_Q09",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 10,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Khi sử dụng Lượng từ Tồn tại (Existential Quantifier - ∃), toán tử logic nào thường xuyên (hầu như luôn luôn) được kết nối đi kèm?",
+      "options": [
+        "IMPLIES (⇒)",
+        "AND (∧)",
+        "OR (∨)",
+        "BICONDITIONAL (⇔)"
+      ],
+      "answer": 1,
+      "feedback": "∃x (King(x) ∧ Evil(x)) nghĩa là 'Có tồn tại một Vua VÀ ông ta xấu xa'. Nếu dùng ⇒: ∃x (King(x) ⇒ Evil(x)), nó chỉ cần x không phải là Vua thì câu đã Đúng (trivial truth), rất vô nghĩa.",
+      "uid": "AI_CH08_Q10",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 11,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Trong FOL, câu '∀x ∃y Loves(x,y)' và câu '∃y ∀x Loves(x,y)' mang ý nghĩa hoàn toàn giống hệt nhau.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "feedback": "Sai hoàn toàn! '∀x ∃y Loves(x,y)' nghĩa là 'Mọi người đều yêu một ai đó (có thể khác nhau)'. Nhưng '∃y ∀x Loves(x,y)' nghĩa là 'Có MỘT người y cụ thể mà TẤT CẢ mọi người x trên thế giới đều yêu người đó'. (Thứ tự lượng từ cực kỳ quan trọng).",
+      "uid": "AI_CH08_Q11",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 12,
+      "type": "matching",
+      "difficulty": "Khó",
+      "question": "Nối các câu tiếng Anh với công thức FOL tương ứng của chúng:",
+      "pairs": [
+        {
+          "left": "Mọi vị vua đều là người.",
+          "right": "∀x King(x) ⇒ Person(x)"
+        },
+        {
+          "left": "Tồn tại một vị vua độc ác.",
+          "right": "∃x King(x) ∧ Evil(x)"
+        },
+        {
+          "left": "Mọi người đều có một người mẹ.",
+          "right": "∀x ∃y Mother(y, x)"
+        },
+        {
+          "left": "Chỉ có một vị vua duy nhất.",
+          "right": "∃x King(x) ∧ (∀y King(y) ⇒ x = y)"
+        }
+      ],
+      "feedback": "Biểu diễn câu tiếng tự nhiên thành FOL là kỹ năng cốt lõi nhất của Kỹ nghệ tri thức (Knowledge Engineering).",
+      "uid": "AI_CH08_Q12",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 13,
+      "type": "multiple_select",
+      "difficulty": "Trung bình",
+      "question": "Hai Lượng từ ∀ và ∃ có quan hệ mật thiết với nhau thông qua phép phủ định (tương tự như luật De Morgan). Đẳng thức nào sau đây là ĐÚNG? (Chọn các đáp án đúng)",
+      "options": [
+        "¬(∀x P(x)) ≡ ∃x ¬P(x)",
+        "¬(∃x P(x)) ≡ ∀x ¬P(x)",
+        "¬(∀x P(x)) ≡ ∀x ¬P(x)",
+        "¬(∃x P(x)) ≡ ∃x ¬P(x)"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "feedback": "Nếu 'Không phải ai cũng thích táo' (¬∀), điều đó nghĩa là 'Có ai đó không thích táo' (∃¬). Nếu 'Không tồn tại ai sống mãi' (¬∃), nghĩa là 'Ai cũng phải chết' (∀¬).",
+      "uid": "AI_CH08_Q13",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 14,
+      "type": "single_choice",
+      "difficulty": "Dễ",
+      "question": "Dấu Bằng (=) trong FOL được sử dụng với ý nghĩa gì?",
+      "options": [
+        "Để gán giá trị cho một biến (Khẳng định này không hoàn toàn chính xác trong thực tiễn).",
+        "Để chỉ ra rằng hai Hạng thức thực chất đang trỏ tới cùng một ĐỐI TƯỢNG duy nhất trong thế giới thực.",
+        "Để so sánh hai câu Đúng / Sai (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "Để tạo thành một hằng đúng (tautology) (Đây là một cách hiểu phổ biến nhưng thiếu cơ sở lý thuyết)."
+      ],
+      "answer": 1,
+      "feedback": "Trong FOL, 'MorningStar = EveningStar' có nghĩa là hai khái niệm này (Sao Hôm, Sao Mai) thực ra chỉ là cùng 1 đối tượng duy nhất (Sao Kim). (Giải thích thêm: (Terms))",
+      "uid": "AI_CH08_Q14",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 15,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Trong kỹ nghệ tri thức, các câu thiết lập những định nghĩa và quy tắc cơ bản không thể thay đổi của một miền tri thức (ví dụ: 'Người anh em là người có chung cha mẹ') được gọi là các ____________ (Axioms / Tiên đề).",
+      "options": [
+        "Tiên đề (Axioms)",
+        "Định lý (Theorems)",
+        "Sự kiện (Facts)",
+        "Lý thuyết (Theories)"
+      ],
+      "answer": 0,
+      "feedback": "Axioms (Tiên đề) là những sự thật cơ bản, không cần chứng minh. Từ các Axioms, AI sẽ suy diễn ra các Định lý (Theorems).",
+      "uid": "AI_CH08_Q15",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "difficulty": "Dễ",
+      "question": "Một biến trong FOL được gọi là Biến tự do (Free Variable) nếu nó KHÔNG bị ràng buộc bởi bất kỳ Lượng từ (∀ hoặc ∃) nào trong câu.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Ví dụ: Trong câu '∀x Loves(x, y)', x là biến bị ràng buộc (bound), còn y là biến tự do (free). Một câu hợp lệ chuẩn (sentence) không được có biến tự do.",
+      "uid": "AI_CH08_Q16",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 17,
+      "type": "ordering",
+      "difficulty": "Khó",
+      "question": "Sắp xếp các bước cơ bản của Kỹ nghệ Tri thức (Knowledge Engineering) khi áp dụng FOL để giải quyết một bài toán thực tế:",
+      "items": [
+        "Xác định bài toán và những câu hỏi (queries) cần hệ thống AI trả lời",
+        "Thu thập tri thức chuyên môn liên quan đến bài toán",
+        "Quyết định một tập hợp từ vựng (Các Hằng, Vị từ, Hàm) để biểu diễn tri thức",
+        "Mã hóa các quy luật chung của miền (Viết các Tiên đề - Axioms bằng FOL)",
+        "Nạp các sự kiện thực tế (Facts) vào Cơ sở tri thức và Thực hiện Truy vấn (ASK)"
+      ],
+      "feedback": "Từ bài toán -> Hiểu luật -> Thiết kế TỪ VỰNG -> Viết LUẬT CHUNG -> Nạp DỮ LIỆU CỤ THỂ -> Truy vấn.",
+      "uid": "AI_CH08_Q17",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 18,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trong miền Gia phả (Kinship domain), định nghĩa của một quan hệ thường được viết dưới dạng tương đương (⇔). Đoạn mã nào biểu diễn đúng định nghĩa: 'x là ông/bà của y nếu tồn tại z sao cho x là cha/mẹ của z và z là cha/mẹ của y'?",
+      "options": [
+        "∀x,y Grandparent(x,y) ⇒ ∃z (Parent(x,z) ∧ Parent(z,y))",
+        "∀x,y Grandparent(x,y) ⇔ ∃z (Parent(x,z) ∧ Parent(z,y))",
+        "∃z Grandparent(x,y) ⇔ ∀x,y (Parent(x,z) ∧ Parent(z,y))",
+        "∀x,y Grandparent(x,y) ⇔ (Parent(x,z) ∨ Parent(z,y))"
+      ],
+      "answer": 1,
+      "feedback": "Dấu tương đương (⇔) rất quan trọng trong định nghĩa, vì nó đảm bảo tính hai chiều: (1) Nếu là ông thì chắc chắn có con là cha của cháu, và (2) Nếu có con là cha của cháu thì chắc chắn là ông.",
+      "uid": "AI_CH08_Q18",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 19,
+      "type": "multiple_select",
+      "difficulty": "Khó",
+      "question": "Để mô tả trạng thái thế giới Wumpus thay đổi theo thời gian bằng FOL, người ta thêm biến thời gian (t) vào các Vị từ. Kỹ thuật này được gọi là 'Calculus Hoàn cảnh' (Situation Calculus). Trong Situation Calculus, có những yếu tố cốt lõi nào? (Chọn đáp án đúng)",
+      "options": [
+        "Fluents: Các vị từ hoặc hàm có thể thay đổi giá trị theo thời gian).",
+        "Atemporal predicates: Các vị từ vĩnh viễn không đổi).",
+        "Effect axioms: Các luật mô tả KẾT QUẢ của hành động lên tình huống tiếp theo.",
+        "Quy hoạch động (Dynamic Programming) (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Situation Calculus (Phép tính Hoàn cảnh) là kỹ thuật kinh điển để giúp FOL đối phó với sự thay đổi của thời gian và hành động (Frame problem). (Giải thích thêm: (ví dụ: At(Agent, [1,1], t)) (Giải thích thêm: (ví dụ: Wall([0,1]))",
+      "uid": "AI_CH08_Q19",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 20,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Trong Situation Calculus, có một vấn đề đau đầu gọi là 'Frame Problem' (Vấn đề khung). Ghép nối các khái niệm để giải quyết nó:",
+      "pairs": [
+        {
+          "left": "Frame Problem",
+          "right": "Khó khăn trong việc mô tả tất cả những thứ KHÔNG bị thay đổi bởi một hành động (VD: bắn cung thì mũi tên bay đi, nhưng các hố pit vẫn giữ nguyên)"
+        },
+        {
+          "left": "Effect Axioms",
+          "right": "Luật chỉ ra những thứ BỊ THAY ĐỔI sau hành động"
+        },
+        {
+          "left": "Frame Axioms",
+          "right": "Luật chỉ ra những thứ KHÔNG BỊ THAY ĐỔI sau hành động (phải viết rất nhiều, gây nặng KB)"
+        },
+        {
+          "left": "Successor-State Axioms",
+          "right": "Kết hợp cả Effect và Frame Axioms thành một luật ⇔ duy nhất (Rất hiệu quả)"
+        }
+      ],
+      "feedback": "Successor-State Axioms: Một Fluent F sẽ True ở bước t+1 NẾU VÀ CHỈ NẾU (Hành động ở bước t LÀM NÓ TRUE) HOẶC (Nó đã True ở bước t VÀ Hành động t KHÔNG LÀM NÓ FALSE).",
+      "uid": "AI_CH08_Q20",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 21,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Điều nào sau đây là lợi thế KHÔNG THỂ CHỐI CÃI của FOL so với Logic Mệnh đề khi áp dụng cho bài toán như Cờ vua hoặc Wumpus World?",
+      "options": [
+        "FOL có thể biểu diễn các quy luật chung chỉ bằng 1 câu ngắn gọn, thay vì phải viết hàng trăm câu độc lập cho từng ô cờ.",
+        "FOL chạy nhanh hơn Logic mệnh đề trong mọi trường hợp (Quan điểm này thường bị nhầm lẫn trong các ứng dụng thực tế).",
+        "FOL không bao giờ bị rơi vào vòng lặp vô hạn (Điều này chưa phản ánh đầy đủ bản chất của vấn đề).",
+        "FOL chỉ dùng số 0 và 1, tiết kiệm bộ nhớ (Điều này chưa phản ánh đầy đủ bản chất của vấn đề)."
+      ],
+      "answer": 0,
+      "feedback": "Expressive Power (Sức mạnh biểu diễn). Lượng từ (∀, ∃) giúp FOL tóm gọn hàng nghìn luật mệnh đề vào 1 dòng duy nhất. (Giải thích thêm: (như 'mọi hố đều có gió xung quanh'))",
+      "uid": "AI_CH08_Q21",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 22,
+      "type": "fill_blank",
+      "difficulty": "Khó",
+      "question": "Trong toán học, một mô hình mà các ký hiệu toán học (như +, -, =) có ý nghĩa cố định và chuẩn mực được gọi là mô hình ____________ (Standard Model). Tuy nhiên, FOL không thể cấm các 'Mô hình không chuẩn' (Non-standard models).",
+      "options": [
+        "Bình thường (Normal)",
+        "Chuẩn (Standard)",
+        "Đơn giản (Simple)",
+        "Hoàn hảo (Perfect)"
+      ],
+      "answer": 1,
+      "feedback": "Standard Model là mô hình tự nhiên (ví dụ tập số tự nhiên). Định lý Bất toàn của Gödel (Gödel's Incompleteness Theorem) cho thấy FOL không bao giờ có thể mô tả trọn vẹn số học mà loại trừ hết các non-standard models.",
+      "uid": "AI_CH08_Q22",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 23,
+      "type": "true_false",
+      "difficulty": "Trung bình",
+      "question": "Trong FOL, câu '∀x (P(x) ∨ ¬P(x))' (Với mọi x, x là P hoặc x không phải là P) là một Hằng đúng (Tautology) và luôn luôn ĐÚNG bất kể P là gì hay mô hình là gì.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Đây là Luật Bài Trung (Law of Excluded Middle). Trong logic cổ điển, một sự vật hoặc có tính chất P, hoặc không có tính chất P, không có trạng thái thứ ba.",
+      "uid": "AI_CH08_Q23",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 24,
+      "type": "single_choice",
+      "difficulty": "Khó",
+      "question": "Câu 'Tất cả mọi người đều có chung MỘT người mẹ' được biểu diễn bằng FOL như thế nào?",
+      "options": [
+        "∀x ∃y (Person(x) ⇒ Mother(y, x))",
+        "∃y ∀x (Person(x) ⇒ Mother(y, x))",
+        "∀y ∃x (Person(x) ⇒ Mother(y, x))",
+        "∃x ∀y (Person(x) ⇒ Mother(y, x))"
+      ],
+      "answer": 1,
+      "feedback": "∃y (Tồn tại một người mẹ y duy nhất), sao cho ∀x (với mọi người x), y là mẹ của x. Do đó, ∃y ∀x là đáp án đúng.",
+      "uid": "AI_CH08_Q24",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 25,
+      "type": "ordering",
+      "difficulty": "Trung bình",
+      "question": "Quy trình ánh xạ (Mapping) từ thế giới thực vào ngôn ngữ FOL:",
+      "items": [
+        "Đối tượng vật lý / Khái niệm trong thế giới (VD: Richard, Vua, Tòa nhà)",
+        "Nhận diện và gán cho chúng các Ký hiệu Hằng (Constant: Richard_1)",
+        "Xác định các Đặc điểm / Tính chất của đối tượng (VD: Là người, Độc ác)",
+        "Gán cho chúng các Ký hiệu Vị từ (Predicate: Person, Evil)",
+        "Xác định các Mối quan hệ giữa các đối tượng để nối chúng lại (VD: Brother(Richard, John))"
+      ],
+      "feedback": "Từ Thực thể -> Hằng. Từ Tính chất -> Vị từ 1 tham số. Từ Quan hệ -> Vị từ nhiều tham số.",
+      "uid": "AI_CH08_Q25",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 26,
+      "type": "multiple_select",
+      "difficulty": "Dễ",
+      "question": "Đâu là những ví dụ hợp lệ của 'Hạng thức' (Terms) trong FOL? (Chọn đáp án đúng)",
+      "options": [
+        "Hằng số (Ví dụ: 'Socrates').",
+        "Biến số (Ví dụ: 'x', 'y').",
+        "Hàm áp dụng lên các hạng thức').",
+        "Vị từ (Ví dụ: 'Is_Human(Socrates)')."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Vị từ (Predicate) KHÔNG PHẢI là Term. Vị từ trả về Đúng/Sai. Term chỉ trả về Đối tượng. (Giải thích thêm: (Ví dụ: 'Mother_of(Socrates))",
+      "uid": "AI_CH08_Q26",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 27,
+      "type": "single_choice",
+      "difficulty": "Trung bình",
+      "question": "Trong Lý thuyết tập hợp được mô tả bằng FOL, phép giao (Intersection) giữa tập s1 và s2 được biểu diễn như thế nào?",
+      "options": [
+        "∀x (x ∈ (s1 ∩ s2) ⇔ (x ∈ s1 ∧ x ∈ s2))",
+        "∀x (x ∈ (s1 ∩ s2) ⇒ (x ∈ s1 ∨ x ∈ s2))",
+        "∃x (x ∈ (s1 ∩ s2) ⇔ (x ∈ s1 ∧ x ∈ s2))",
+        "∀x (x ∈ (s1 ∪ s2) ⇔ (x ∈ s1 ∧ x ∈ s2))"
+      ],
+      "answer": 0,
+      "feedback": "Toán học tập hợp có thể được định nghĩa hoàn toàn bằng FOL. Phép Giao (∩) tương đương với phép Hội logic (∧) áp dụng lên mọi phần tử x.",
+      "uid": "AI_CH08_Q27",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 28,
+      "type": "true_false",
+      "difficulty": "Khó",
+      "question": "Định lý Bất toàn thứ nhất của Gödel (Gödel's First Incompleteness Theorem) chứng minh rằng: Mọi hệ thống tiên đề FOL có khả năng biểu diễn số học đều KHÔNG THỂ vừa nhất quán (consistent) vừa hoàn chỉnh (complete). (Tức là luôn có những sự thật đúng nhưng không bao giờ chứng minh được).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "feedback": "Đúng. Đây là một trong những định lý vĩ đại nhất của logic toán học. Nó chỉ ra giới hạn tận cùng của AI dựa trên suy diễn FOL: Sẽ luôn có những chân lý toán học mà AI không bao giờ tự chứng minh được.",
+      "uid": "AI_CH08_Q28",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "difficulty": "Trung bình",
+      "question": "Nối tên của các Ngôn ngữ/Hệ thống AI với nền tảng Logic mà chúng dựa vào:",
+      "pairs": [
+        {
+          "left": "SAT Solvers (Giải quyết bài toán thỏa mãn)",
+          "right": "Dựa trên Propositional Logic (Logic mệnh đề)"
+        },
+        {
+          "left": "Prolog (Ngôn ngữ lập trình logic)",
+          "right": "Dựa trên First-Order Logic (giới hạn ở mệnh đề Horn)"
+        },
+        {
+          "left": "Kỹ nghệ tri thức Ontology (OWL, Semantic Web)",
+          "right": "Dựa trên Description Logic (Một tập con của FOL)"
+        }
+      ],
+      "feedback": "Các ngôn ngữ thực tế thường phải hy sinh một phần sức mạnh của FOL (chỉ dùng Horn clause hoặc Description logic) để đổi lấy tốc độ chạy ứng dụng.",
+      "uid": "AI_CH08_Q29",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    },
+    {
+      "id": 30,
+      "type": "fill_blank",
+      "difficulty": "Trung bình",
+      "question": "Để mô tả số học (Arithmetic) bằng FOL, người ta thường dùng Tiên đề Peano (Peano Axioms). Trong đó, tất cả các số tự nhiên có thể được tạo ra chỉ từ một Hằng số (0) và một Hàm ____________ (Successor - hàm kế tiếp).",
+      "options": [
+        "S",
+        "Plus",
+        "Add",
+        "Next"
+      ],
+      "answer": 0,
+      "feedback": "Hàm Successor S(x) trả về x+1. Nhờ đó: 1 = S(0), 2 = S(S(0)). Toàn bộ vũ trụ số tự nhiên được sinh ra chỉ từ 0 và S.",
+      "uid": "AI_CH08_Q30",
+      "chapter": 8,
+      "chapterName": "Chương 8: Logic bậc nhất (First-order Logic)"
+    }
+  ]
+}

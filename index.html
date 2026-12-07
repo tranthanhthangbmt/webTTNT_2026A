@@ -501,8 +501,12 @@
             });
           }
 
-          // 2. Check URL hash to find current chapter
+          // 2. Check URL hash to find current chapter & hide AI button on exam tab
           let hash = window.location.hash;
+          const aiChatBtn = document.querySelector('.notebooklm-btn');
+          if (aiChatBtn) {
+            aiChatBtn.style.display = hash.includes('kiem_tra_giua_ky') ? 'none' : 'flex';
+          }
           if (hash.includes('chapter_')) {
             // Extract chapter number, e.g. "chapter_05" -> 5
             let match = hash.match(/chapter_(\d+)/);

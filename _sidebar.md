@@ -1,4 +1,5 @@
 * [Trang chủ](/)
+* [📝 Kiểm tra giữa kỳ](chapters/kiem_tra_giua_ky.md)
 * [Đề cương học phần](TaiLieu/Đề%20cương%20_CNTT.2024.56.%20Trí%20tuệ%20nhân%20tạo.pdf)
 
 * Nội dung học tập
