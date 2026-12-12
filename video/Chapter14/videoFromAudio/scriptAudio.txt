@@ -1,0 +1,163 @@
+Ầm. Mọi người hãy tưởng tượng một kịch bản thế này nhé. Có một người bị nhốt dưới một tầng hầm. Một tầng hầm hoàn toàn không có cửa sổ luôn.
+Ồ nghẽ có vẻ hơi ngột ngạt đấy.
+Rất ngột ngạt làng khác. Và cách duy nhất cách duy nhất để người đó biết ngoài trời đang mưa hay đang nắng là mỗi buổi sáng nhìn xem vị giám đốc đi ngang qua hành lang có cầm theo một chiếc ô hay không.
+À một kiểu tín hiệu gián tiếp.
+Đúng rồi. Nếu vị giám đốc cầm ô thì khả năng cao là trời mưa. Còn nếu không cầm ờ có lẽ trời quang mây tạnh. Nghe cứ như một trò chơi đo mỏ lố bịch và đầy rủi ro đúng không anh?
+Chuẩn luôn, rất rủi ro.
+Nhưng mà thật bất ngờ đó lại chính xác là cách mà các hệ thống máy tính tối tân nhất hiện nay đang phải làm để cố gắng hiểu được thế giới thực của chúng ta. Đó,
+chính xác là như vậy. Bởi vì thế giới thực của chúng ta nó là định nghĩa hoàn hảo của một môi trường mờ mịt. Trong phòng thí nghiệm thì mọi thứ đều nhị phân nhé. Đúng hoặc sai, trắng hoặc đen,
+mọi thứ được kiểm soát hoàn toàn.
+Đúng thế. Nhưng khi bước ra ngoài đời thực không có cái gì là đứng yên cả. Dữ liệu thì nhiễu loạn, cảm biến thì ờ đôi khi sai lệch hoặc hỏng hóc và tương lai thì luôn là một ẩn số. Đối với một cỗ máy, việc quan sát thế giới không khác gì việc mình nhìn qua một cái lăng kính mờ mịt và và nó không ngừng rung lắc vậy.
+Rất khó khăn đúng không? Và câu hỏi đặt ra là làm thế nào một hệ thống trí tuệ nhân tạo vốn dĩ chỉ quen xử lý những con số khô khan lại có thể theo dõi, hiểu và ra quyết định trong một cái mớ hỗn độn liên tục thay đổi đó?
+Một bài toán vô cùng lớn.
+Vâng, chào mừng mọi người đến với buổi phân tích sâu hôm nay, nơi chúng ta sẽ cùng bóc tách một trong những b bài toán hóc búa nhất của ngành khoa học máy tính. Nên tảo cho cuộc trò chuyện này là cuốn sách được mệnh danh là Kinh Thánh của ngành cuốn Artificial Intelligence A Modern Approach, cụ thể là phiên bản thứ tư toàn cầu của hai tác giả Stuart Russell và Peter Norvic.
+Một cuốn sách cực kỳ kinh điển.
+Dạ đúng. Chúng ta sẽ đặt trọng tâm vào chương 14. Một chương có cái tên nghe rất là hàn lâm, suy dận xác suất theo thời gian.
+Nhiệm vụ của chúng ta hôm nay á là giải mã cách máy móc liên tục duy trì và cập nhật cái mà chúng gọi là trạng thái niềm tin về thế giới. Chị cứ thử tưởng tượng thế này nhé. Ban đầu khi AI mới hình thành, tư duy của nó giống hệt như một thư viện tĩnh lặng.
+Thư viện tĩnh lặng? Ý anh là sao?
+Ầm, tức là nơi mọi cuốn sách đều nằm im trên kệ, mọi sự thật đều cố định không thay đổi.
+A, hiểu rồi.
+Nhưng mà khi đưa nó vào thế giới thực, phông nền thư viện đó biến mất hoàn toàn. Thay vào đó, nó giống như một màn hình Radar khổng lồ với các điểm sáng liên tục nhấp nháy xuất hiện rồi biến mất. Trách nhiệm của AI là phải học cách sinh tồn trong không biến động đó.
+Được rồi, hãy cùng mở lời giải mã điều này nhé. Để hiểu cách AI nhìn nhận thế giới, chúng ta phải nói về cách nó cảm nhận thời gian trước đã. Con người chúng ta thì thấy thời gian là một dòng chảy mượt mà.
+Vâng, trôi chảy liên tục.
+Nhưng mà máy tính thì không tiêu hóa được sự liên tục đó. Việc AI nhìn thời gian theo như tôi đọc trong sách, nó giống hệt như cách chúng ta xem một cuốn sổ lật, một cái flipbook á.
+Một phép ẩn dụ rất chuẩn xác. Cuốn sổ lật đó chia thế giới thành từng lát cắt thời gian rời rạc, kiểu như lát cắt số 0, số 1 rồi số hai. Đúng thế. Và vì nó chỉ nhìn thấy những bức ảnh tĩnh thỉnh thoảng mới xuất hiện. Ai phải dùng toán học để tự hỏi bản thân là chuyện quái gì đã xảy ra giữa bức ảnh số một và bức ảnh số hai vậy?
+Để AI có thể trả lời câu hỏi đó, ờ nó phải dựa vào hai khối xây dựng nền tảng. Thứ nhất là mô hình chuyển trạng thái. Hiểu đơn giản, đây là những quy luật vật lý dự đoán cách thế giới thay đổi.
+Anh cho một ví dụ thực tế được không?
+Được chứ. Ví dụ nhé, nếu xe của chị đang chạy với tốc độ 50 km/ên dà ở dây thứ nhất thì mô hình này sẽ dự đoán là ở dây thứ hai. Chị đang ở đâu đó xa hơn một chút về phía trước.
+Nghe rất hợp lý.
+Khái niệm thứ hai là mô hình cảm biến.
+Ờ đó chính là cái camera hoặc là cái radar đúng không anh?
+Đúng vậy. Nhưng hãy nhớ là một cái camera có thể bị nhòe hoặc một cái radar bị nhiễu. Mô hình này đo lường những gì hệ thống thực sự nhìn thấy tại khoảnh khắc đó.
+À một bên là dự đoán dựa trên quy luật, một bên là quan sát thực tế dù nó không hoàn hảo.
+Chính xác. Và sự kết hợp giữa dự đoán của mô hình thứ nhất và dữ liệu thực tế của mô hình thứ hai. Nó tạo ra một quá trình vô cùng tinh tế gọi là lọc. Lọc chính là nghệ thuật mà AI sử dụng toàn bộ bằng chứng trong quá khí để làm sắc nét cái nhìn của nó về hiện tại. Cách theo dõi bằng từng lát cắt thời gian rời dạc như vậy á, nghe thì rất ổn với những sự kiện đơn giản nhưng thực tế thì con người và thế giới giao tiếp bằng những chuỗi sự kiện nối tiếp nhau cơ. Lời nói của chúng ta là một ví dụ điển hình này.
+Vâng, lời nói liên tục.
+Nó không phải là một bức ảnh tĩnh mà là một chuỗi âm thanh kéo dài. Vậy AI xử lý luồng dữ liệu đó như thế nào đây?
+Đó là lúc chúng ta phải mở cánh cửa bước vào lĩnh vực cùng mô hình Marcof ẩn. hay người ta thường gọi tắt là hmm.
+Hmm. Vâng.
+Hãy quay lại cái ví dụ về người ghị nhốt dưới tầng hầm lúc đầu mà chị vừa nhắc tới. Đó chính là bài toán thế giới cái ô kinh điển trong sách đấy.
+Ờ tức là cái trạng thái ẩn á. Cái thứ mà hệ thống thực sự muốn biết nhưng không thể nhìn thấy trực tiếp chính là thời tiết bên ngoài. Mưa hay nắng
+hoàn toàn chính xác. Và bằng chứng duy nhất nó có được từ cảm biến của nó là việc vị giám đốc có mang ô hay không.
+Hmm thực sự là bậc thầy trong việc quan sát chuỗi dữ liệu rời rạc này. hoạt động như thế nào trong trường hợp này?
+Nó biết rằng thời tiết hôm nay phụ thuộc vào thời tiết hôm qua. Đó là phần mô hình chuyển trạng thái và nó cũng biết rằng ờ thi thoảng trời không mưa nhưng giám đốc vẫn mang ô đi phòng hở. Đó là mô hình cảm biến. Nó sẽ tự động cân bằng hai yếu tố đó để tính ra xác suất trời đang mưa ở ngay thời điểm hiện tại.
+Khái niệm đó thực sự rất dễ hình dung. Nhưng khoen đã anh tôi thấy có một vấn đề khá lớn ở đây.
+Chị nói đi. Bày toán cái ô cực kỳ đơn giản vì nó chỉ có vài biến số thôi. Mưa hoặc không mưa, mang ô hoặc không mang ô. Nhưng anh vừa nhắc đến lời nói của con người, ngôn ngữ nó phức tạp hơn chuyện cầm ô hàng tỷ lần.
+Ờ đúng là như vậy.
+Có hàng chục ngàn từ ngữ nè, ngữ pháp thì đan sen phức tạp, rồi còn đồng âm khác nghĩa nữa. Làm sao một cái mô hình thống kê xác suất như Hmm có thể hiểu được ngôn ngữ mà không bị quá tải? Nghe cứ như chúng ta đang dùng một cái búa gỗ để đi sửa đồng hồ Thụy Sĩ vậy á.
+Và điều hấp dẫn ở đây là Hmm hoàn toàn không hề cố gắng hiểu ngôn ngữ theo cái cách mà con người chúng ta hiểu ý nghĩa hay gữ nghĩa đâu. Chị
+khoảng nó không hiểu nghĩa. Không hề, nó không cần biết một từ có cảm xúc hay ý nghĩa sâu xa gì cả. Ngược dòng thời gian về những năm 1980 nhé, rất lâu trước khi các hệ thống Deep Learning hay chat GPT ra đời như bây giờ thì Hmm đã thống trị tuyệt đối lĩnh vực nhận dạng giọng nói rồi.
+Wow. Bằng cách nào vậy?
+Hãy lấy ví dụ về bài toán gán nhắn từ loại. Tức là AI phải nghe một câu và đoán xem từ nào là danh từ, từ nào là động từ. Hmm. Coi các từ loại như danh từ, động từ chính là các trạng thái ẩn giống hệt. như thời tiết trong ví dụ cái ô
+à
+và các từ ngữ phát ra từ miệng chính là bằng chứng cảm biến, tức là cái ô.
+Chưa chút, ý anh là nó đoán từ loại mà hoàn toàn không cần hiểu nghĩa của nguyên cái câu đó ư?
+Đúng vậy. Thay vì dùng một cuốn từ điển để tra nghĩa, nó dùng một công cụ thống kê gọi là thuật toán Vitb. Bằng cái thuật toán này, hệ thống chỉ việc nhân các xác suất với nhau thôi. Vậy mà độ chính xác có thể lên tới 97%.
+Nhân xác suất. Ừm. Anh có thể giải thích rõ hơn cơ chế này hoạt động như thế nào không? Làm Sao phép nhân lại tự nhiên loại bỏ được những phán đoán sai lầm?
+Nôm na là thế này nhé. Từ việc phân tích hàng triệu văn bản mẫu trước đó, HMM biết xác suất để một động từ theo sau một đại từ, ví dụ như từ chạy đi sau từ tôi là rất cao. Giả sử xác suất đó là 80% hay không chấm chàm?
+Khá cao.
+Nhưng xác suất để hai đại từ đi liền nhau kiểu tôi nó là cực kỳ thấp. Có thể chỉ là 1% hay 0.01 thôi.
+Đúng rồi. Chả ai nói thế cả.
+Thế thì khi thuật toán VB chạy qua một một câu nó sẽ liên tục nhân các xác suất của từng bước lại với nhau. Vì xác suất luôn là một con số nhỏ hơn 1 nên khi chị nhân một loạt các con số với một con số cực kỳ bé như 0.01, toàn bộ kết quả của nhánh suy luận đó sẽ nhanh chóng tụt dốc
+và tiến thẳng về số 0 tròn chỉnh.
+Chính xác.
+A, tôi hiểu rồi. Tức là cái nhánh dự đoán sai sẽ bị bức tử bởi phép toán học. Nó tự động héo úa đi vì điểm xác suất quá thấp. Còn hệ thống thì chỉ giữ lại con đường có xác suất tổng cao nhất thôi. Động gạch bỏ những chú chỗi vô lý mà không cần phải vò đầu bứt tai suy nghĩ xem tại sao nó vô lý,
+hoàn toàn đồng ý.
+Thế nhưng khi đọc sâu hơn vào cuốn sách, các tác giả lại chỉ ra một gót chân achilles trí mạng của Hidden Market Model. Mô hình này nghe thì rất chơn chu khi mọi thứ có thể tóm gọn lại bằng một hay hai biến rời rạc. Nhưng thực tế đâu có ngoan ngoãn như vậy đâu.
+Chắc chắn rồi, thế giới phức tạp hơn nhiều.
+Trong sách có đưa ra một ví dụ về con robot hút bụi hoạt động trên một mạng lưới gồm 42 ô vuông nhỏ. Nếu ai muốn theo dõi xem mỗi ô vuông có rác hay không á thì câu chuyện sẽ vượt ngoài tầm kiểm soát ngay đ tức
+ờ đó là giới hạn kinh điển của cái gọi là biểu diễn nguyên tử.
+Ừ.
+Ép thế dưới phải được đánh giãn bằng các trạng thái đơn lẻ. Nếu chị có 42 ô vuông, mỗi ô có hai trạng thái là có rác hoặc không có rác.
+42 x 2 là 84 trạng thái chăng?
+Không hề. Số lượng trạng thái có thể xảy ra của toàn bộ căn phòng không phải là 42 x 2 mà là hai lũy thừa 42.
+Trời đất đó là
+khoảng hơn 4000 tỷ trạng thái.
+Đúng vậy.
+Và để tính toán xác suất truyền tiếp giữa 4000 tỷ trạng thái đó. Chúng ta cần một ma trận chứa hàng tỷ tỷ điểm dữ liệu.
+Nô na là bộ nhớ của bất kỳ siêu máy tính nào cũng sẽ bốc cháy và phát nổ trước khi nó kịp tính xong phòng khách nhà bạn có sạch hay không.
+Đúng. Hiện tượng này trong ngành gọi là bùng nổ tổ hợp.
+Bùng nổ tổ hợp nghe là thấy sự quá tải rồi.
+Vâng. Bùng nổ tổ hợp sẽ nghiền nát mọi tài nguyên phần cứng dù mạnh đến đâu.
+Nhưng khoan đã, đây là lúc vấn đề trở nên thực sự thú vị này. Cách theo dõi từng ô rời rạc bằng HMM có vẻ phá sản về không gian lớn rồi. Và hơn nữa, nếu tôi đang ngồi trong một chiếc xe tự lái, tôi không hề muốn con AI nghĩ rằng xe của tôi đang dịch chuyển tức thời ô vuông này sang ô vuông khác.
+Rất nguy hiểm nếu nó nghĩ vậy.
+Thế giới thực là một không gian liên tục, mọi thứ lướt đi một cách mượt mà. Vậy làm sao máy tính có thể theo dõi quỹ đạo của một vật thể trơn chu trong một không gian vô tận được?
+Đó là lúc chúng ta phải cất cái HMI mà ngăn kéo và chuyển sang một vỗ khí khác dành riêng cho không gian liên tục. Đó là bộ lọc CON Calmon Filters, một phan minh vĩ đại của nhà toán học Rudolph Cmon. vào thập niên 60.
+Các tác giả đã dùng một hình ảnh vô cùng sinh động cho bài toán này. Hãy tưởng tượng anh đang cố gắng theo dõi một con chim nhỏ bay lượn qua những tán lá rừng rậm rạp vào lúc trạng vạn tối.
+Rất khó nhìn thấy đúng không?
+Đúng rồi. Anh chỉ thỉnh thoảng mới thấy một cái chớp cánh mờ ảo qua các khe lá thôi. Hoặc là giống như một sĩ quan Radar thời thế chiến thứ hai, căng mắt nhìn một cái chấm sáng mờ mờ trên màn hình Raadar cứ 10 giây mới quét qua một lần.
+Cả biến thì đứt đoạn và cực kỳ nhiễu.
+Vâng. Nhưng con chim hay chiếc máy bay thì vẫn đang bay rất mượt mà. Làm sao AI vẽ ra một quỹ đạo từ cái mớ dữ liệu tổi tệ đó?
+Bộ lọc cào màn tỏa sáng chính là nờ việc sử dụng phân phối chuẩn hay còn gọi là nhiễu gao xiền. Hình dáng của nó trên đủ thị giống hệt một quả chuông.
+Hình quả chuông á?
+Vâng. Thay vì tự tin chỉ định một tọa độ chính xác. Kiểu tôi chắc chắn con chim đang ở tọa độ X thuật toàn cào màn biểu diễn vị trí con chim bằng một đám mây xác suất hình quả chuông. Đỉnh của quả chuông là nơi nó đoán con chim có khả năng ở đó nhất. Còn phần đáy quả chuông phình ra hai bên đại diện cho sự không chắc chắn.
+Mới làm sao kết quả chuông đó biết phải di chuyển đi đâu. Ý tôi là làm sao nó biết nên tin vào cái chấm sáng của radar hay tin vào đà bay mà nó đã dự đoán từ trước.
+Đây chính là trái tim của bộ lọc CAN. Một thứ gọi là ma trận độ lợi CAN hay CAN G. Caman Gin nó hoạt động ra sao anh?
+Nó hoạt động giống y như một vị thẩm phán tự động điều chỉnh vậy. Nếu cảm biến radar hôm nay cực kỳ xịn, ít nhiễu, vị thẩm phán sẽ kéo quả chuông về thẳng phía dữ liệu quan sát. Nhưng nếu cảm biến bị nhiễu nặng như kiểu muôi bão làm nhiễu sóng chẳng hạn, vị thẩm phán sẽ phất lờ cái chấm sáng mờ mịt đó và quyết định tiếp tục tin tưởng vào hướng di chuyển mượt mả đã được dự đoán từ những giây trước.
+Khá năng tự cân nhắc xem nên tin bản thân hay tin thế giới bên ngoài nghe thực sự rất giống với nhận thức của con người luôn á.
+Rất thông minh đúng không?
+Tuy nhiên đọc đến đoạn này tôi thấy ngay một lỗ hổng rất lớn.
+Ồ lỗ hồng gì vậy chị?
+Bộ lọc khao màn hình như bị giam cầm trong một thứ gọi là tư duy tuyến tính. Quay lại ví dụ con chim đang bay trong rừng nhé. Giả sử con chim đang lao thẳng và ngay phía trước là một thân cây khổng lồ.
+Rồi sao nữa?
+Ông Ngoài đời con chim sẽ lập tức rẽ trái hoặc rẽ phải để né cái cây. Nhưng vì thuật toán khanh bị ép phải duy trì một quả chuông duy nhất theo nguyên tắc trung bình cộng. Nó sẽ lấy trung bình của cú rẽ trái và cú rẽ phải.
+À tôi hiểu ý chị rồi.
+Kết quả là thuật toán sẽ dự đoán con chim bay xuyên thẳng qua thân cây bởi vì trung bình của trái và phải chính là đi thẳng. Đó là một dạ định vô cùng ngây thơ và chết người trong thực tế.
+Một sự phản biện rất sắc bén. Chị đã vạch trần được điểm yếu cốt lõi của sự tuyến tính rồi đó. Hầu hết mọi thứ thú vị trên đời từ việc robot di chuyển chuyển đến tên lửa né tránh mục tiêu đều phi tuyến tính. Quỹ đạo của chúng thường cong vút và thay đổi đột ngột.
+Vậy các kỹ sư giải quyết nó bằng cách nào?
+Để chữa cái lỗi này, họ dùng đến extended calman filter, tức là bộ lọc canman mở rộng hay gọi tắt là IKF. Cách nó hoạt động khá khôn ngoan. Numna là dù đường đi của con chim có cong đến đâu, nếu thuật toán zoom vào cực kỳ sát sát đến mức phần nghìn giây tại chính vị trí hiện tại á,
+zoom thật sát vào đồ thịnh.
+Đúng rồi, thì một đoạn cong xíu xu đó trông sẽ có vẻ giống như một đường thẳng. Thuật toán lợi dụng cái Cái ảo giác đường thẳng này hay toán học gọi là lấy tiếp tuyến cục bộ để tính toán xác suất.
+Nghe thì có vẻ giải quyết được những khúc cua mượt mà. Nhưng mà khoan zoom vào cỡ nào đi nữa thì cũng không giải quyết được việc con chim đột ngột trẻ nhánh quyết định rẽ trái hay rẽ phải.
+Chắc chắn rồi.
+Lúc đó quả trung xác suất rõ ràng bị vỡ làm đôi thành hai kịch bản hoàn toàn trái ngược nhau. Việc lấy tiếp tuyến ở giữa vẫn sẽ khiến nó lao thẳng vào cái cây thôi.
+Chị nói rất đúng. IF hoàn toàn gục ngã ở cái kịch bản rẽ nhánh đó. Để xử lý một con chim rẽ ngoặt hay một phi công chiến đấu lạng lách né tên lửa, chúng ta phải hiện đến một cấp độ cao hơn, switching common suit hay bộ lọc common chuyển mạch.
+Chuyển mạch nghĩa là sao anh?
+Hãy hình dung dẽ này. Bên trong bộ não của AI bây giờ không chỉ có một quả chuông mà có ba bộ lọc common chạy song song cùng lúc giống như những vũ trụ song song vậy.
+Wow! Ba cái cùng lúc
+bản bay thẳng, một bộ chuyên rẽ trái và một bộ chuyên rẽ phải. Khi chấm radar mới xuất hiện, hệ thẩm sẽ đánh giá xem dữ liệu thực tế đang có xu hướng khớp với kịch bản nào nhất, rồi lập tức dồn toàn bộ sự tin tưởng sang bộ lọc của kịch bản đó.
+Thật kinh ngạc khi thấy các nhà toán học liên tục vá lỗi bằng cách mô phỏng các thực tại song song chỉ để đuổi kịp sự phức tạp của tự nhiên.
+Đó là cả một nghệ thuật.
+Nhưng mà nhìn lại trọng đường chúng ta vừa đi qua lại có một bức tưởng khác hiện ra. Hmm thì rất tốt cho các trạng thái rời rạc như bật hay tắt nhưng không chịu nổi không gian lớn. Bộ lọc can mạn thì mượt mà cho không gian liên tục nhưng lại vật lộn với những tình huống rẽ nhánh. Vấn đề là thế giới thực không hề phân chia sạch dò như vậy.
+Ý chỉ là sự pha trộn.
+Dạ đúng. Một con robot vừa phải lướt đi trong không gian liên tục, vừa phải xử lý vô số lệnh logic tắt bật rời rạc, chúng ta không thể dùng hai hệ thống riêng rẽ chắp vá mãi được.
+Nếu chúng ta liền kích điều này với bức tranh toàn cảnh thì đây chính là lúc vũ khí tối thượng xuất hiện. Nó có tên là mạng base động Dynamic Bas networks gọi tắt là DBNs.
+DBN.
+Điều thú vị nhất ở đây là DBN không hề phủ nhận những cái cũ. HM hay bộ lọc common thực chất chỉ là những trường hợp đặc biệt, những phiên bản bị kìm hãm của DBN mà thôi. DBNs mang đến một khuôn khổ linh hoạt không giới hạn, cho phép kết hợp cả biến rời dạc và biến liên tục trong cùng một mạng lưỡi tính toán luôn.
+Ừ, để cho khán giả dễ hình dung sức mạnh của DBN so với sự cứng nhắc của thuật toán kha cũ, hãy lấy ví dụ về việc tìm chìa khóa buổi sáng được nhắc trong sách đi.
+Một ví dụ rất thực tế,
+có thể trên bàn làm việc hoặc có thể rơi quải bãi xe. Nếu anh ép cái thuật toán common vẽ một quả chuông phủ lên cả ba địa điểm xa xôi này thì theo toán học nó sẽ lấy trung bình cộng và nó sẽ dự đoán vị trí có khả năng nhất của trùm chìa khóa là đang lơ lửng giữa không. chung ở ngoài sân vườn
+hoàn toàn vô dụng,
+rất ngớ ngẩn. Nhưng DBN thì tinh tế hơn rất nhiều. Nó không ép mọi thứ vào một quả chuông duy nhất. Nó cho phép duy trì nhiều đỉnh xác suất hoàn toàn độc lập với nhau ở các không gian rời dạng.
+Phép ẩn dụ trùm trừ khóa đó miêu tả đúng bản chất vấn đề. Đấy. DBN tòa sáng rực rỡ khi phải thiết kế các hệ thống đa biến. Ví dụ như khi lập trình cho một con robot tự hành chạy bằng pin đi, DBN tạo ra một sự đan sen hoàn khảo.
+Sự đan sen như thế nào anh?
+Tỏa độ di chuyển và vận tốc của chiếc xe là những đường cong liên tục nhưng trạng thái pin của nó đầy hay cạn hay cái đèn xi nhan đang bật hay tắt lại là những trạng thái rời rạc. DBN ném tất cả những thứ đó vào cùng một nồi lầu nhân quả để xử lý đồng thời.
+Nhưng đệ đã, nếu nó ném hết vào một cái nồi lẩu như vậy, chẳng phải nó sẽ lại bị bùng nổ tổ hợp làm đứng máy giống hệt như cái HMM với 42 ô vuông giác lúc nãy sao?
+Điểm mấu chốt là DBN giải quyết việc đó bằng một cơ chế cực kỳ thông minh gọi là biểu diễn đại diện thừa số.
+Factor representation. Ừ, đại diện thưa số. Nghe hơi phức đạ.
+Hiểu nôm na là thay vì lập một bảng ma trận khổng lồ, tính toán mọi sự liên kết ngẫu nhiên trên đời, DBN bẻ nhỏ thế giới ra thành các nhóm nguyên nhân kết quả độc lập với nhau.
+Anh lấy ví dụ cụ thể cho con robot được không? Ví dụ nhé, vị trí bánh xe của robot chỉ bị ảnh hưởng bởi vận tốc. Nó hoàn toàn không bị ảnh hưởng bởi việc đèn xi nhan đang sáng màu vàng hay màu đỏ. Bằng cách cắt đứt những phép tính xác suất thừa thãi này, DBN giảm tải khối lượng công việc xuống một mức độ đáng kinh ngạc, cho phép những máy tính bình thường. cũng có thể chạy mượt mà theo thời gian thực.
+À, rất thông minh. Giống như thay vì phải thuộc lòng toàn bộ một cuốn tiểu thuyết, anh chỉ cần nhớ luật nhân quả giữa các nhân vật chính với nhau thôi. Vậy
+chuẩn luôn. Một sự tối ưu hóa tuyệt vời.
+Dù vậy, các tác giả vẫn dành phần cuối của chương để cảnh báo về một cơn n** mộng thực sự. Đó là khi thế giới không chỉ có một chiếc xe hay một trùm chìa khóa mà có hàng trăm thứ đan sen vào nhau.
+Đó chính là bài toán kết hợp dữ liệu Data Association. Khi số lượng đối tượng tăng lên, cái khó không chỉ là đoán xem vật thể đang ở đâu mà còn là đoán xem vật thể đó là ai.
+Cuốn sách có lấy một ví dụ rất quy mô về mạng lưới của tổ chức hiệp ước cấm thử hạt nhân toàn diện CTBO.
+Vâng, một mạng lưới cảm biến địa chấn khổng lồ.
+Hệ thống này nhận về hàng ngàn tín hiệu rung chấn mỗi ngày. Một dung chấn có thể là động đất nhưng ầm cũng có thể là một vụ thử vũ khí ngầm. Khi hai dung chấn ập đến các trạm đo đạc gần như cùng lúc, hệ thống phải vỡ đầu để quyết định xem tín hiệu sóng A thuộc về trận động đất số một hay là vụ nổ số hai.
+Hoặc giống như trạm radar sân bay nhìn thấy 20 máy bay lướt qua nhau trong một cơn bão đi. Đột nhiên trên màn hình xuất hiện 20 cái chấm nhấp nháy lộn xộn. AI lúc này phải tính hàng triệu cách ghép cặp để gán đúng chấm sáng đó cho chuyến bay số bao nhiêu. Nếu gán nhầm, toàn bộ hồ sơ theo dõi của chuyến bay đó sẽ sụp đổ hoàn toàn.
+Hậu quả rất khó lường. Bài toán kết hợp dữ liệu đòi hỏi khả năng tư duy xác suất đỉnh cao để tỉa bớt những giả thiết vô lý trước khi chúng sinh sôi nảy nở và nuốt chọn bộ nhớ của hệ thống cảnh báo sớm.
+Chính xác là như vậy.
+Vậy thì tất cả những điều này có ý nghĩa gì? Chúng ta đã bắt bắt đầu từ một anh nhân viên dưới hầm ngầm dùng cái ô để đoán xem chờ có mưa không thông qua hmm.
+Một điểm bắt đầu rất khiêm tốn.
+Dạ. Sau đó chúng ta vật lộn để vẽ quỹ đạo cho một con chim trong rừng rậm thông qua cái trò chơi cân não giữa dự đoán và cảm biến của bộ lọc comment. Và cuối cùng chúng ta xây dựng nên những mạng BS động siêu việt để quản lý sự sống còn của một con robot giữa một thế giới đan sen hàng trăm biến số. Rõ ràng khả năng hiểu được thời gian của cỗ máy là một kỳ tích đáng kinh ngạc của nghệ thuật thống kê.
+Điều quan trọng nhất động lại sau tất cả những thứ này là Những kiến thức toán học này không hề nằm phủ bụi trên bảng đen đâu trị. Nó là máu thịt của mọi công nghệ hiện đại từ hệ thống lái tự động trên những chiếc xe đang luồn lách ngoài phố cho đến các thuật toán kinh tế vĩ mô dự đoán sự biến động của thị trường chứng khoán
+đều dùng đến nó cả.
+Vâng. Năng lực lọc tức là nghệ thuật chát lỏng một chút sự thật cốt lõi từ trong cái mớ hỗn độn của quá khứ và dùng nó để đối mặt với sự mờ mịt của hiện tại. Đó chính là đặc điểm làm nên trí tuệ thực sự của máy móc. Nó cho phép các hệ thống hoạt động vô cùng lý trí trong một thế giới đầy dãy sự nhiễu loạn.
+Nghe Anh phân tích. Tôi chợt nghĩ có lẽ trí tuệ không nằm ở việc sở hữu một sự chính xác tuyệt đối. Trí tuệ nằm ở việc biết cách điều hướng và kiểu như đặt cược xác suất một cách khôn ngoan nhất khi phải đứng giữa sự mơ hồ.
+Rất hay. Và điều này đặt ra một câu hỏi quan trọng, một thách thức cực kỳ lớn cho tương lai.
+Thách thức gì vậy anh?
+Nếu toàn bộ năng lực nhận thức của trí tuệ nhân tạo dù là hết mm, Canan hay là DBN đều bị khóa chật vào nguyên lý. Phải dùng dữ liệu của quá khứ để định hình hiện tại thì chuyện gì sẽ xảy ra khi thế giới Đồn gột xuất hiện một thiên nga đen,
+một biến cố chưa từng có tiền lệ.
+Đúng rồi, một biến cố chưa từng xuất hiện trong bất kỳ tập dữ liệu đào tạo nào. Liệu những bộ lọc tối tân này có đủ tính linh hoạt, nhận thức để thích nghi với quy luật vật lý mới không? Hay là chúng sẽ trở nên mù lòa, bảo thủ ép buộc cái sự thật mới mẻ đó vào cái khuôn mẫu quả chuông cũ rích của ngày hôm qua?
+Một câu hỏi rất đáng suy ngẫm.
+Có lẽ danh giới thật sự giữa một cỗ máy chỉ nhai lại thống kè và một trí thông minh nhân tạo có ý thức. Nó nằm ở khả năng dám đập bỏ chính mô hình dự đoán của mình khi thực tại thay đổi.
+Chà! Một góc nhìn thực sự sắc Mén để kết lại chuyên mục hôm nay. Nếu chiếc máy quét chỉ đi tìm những vết nứt mà nó đã từng thấy trong quá khứ thì chắc chắn nó sẽ hoàn toàn phớt lờ những căn bệnh của tương lai. Hy vọng cuộc trò chuyện ngày hôm nay đã mang đến cho mọi người một cái nhìn thấu đáo và đầy húng khởi về cách máy móc đang không ngừng vật lộn để hiểu thế giới qua từng mây. Cảm ơn mọi người đã đồng hành trong chuyến lặn sâu vào tâm trí sắc suất của máy tính hôm nay. Hẹn gặp lại mọi người nhé.

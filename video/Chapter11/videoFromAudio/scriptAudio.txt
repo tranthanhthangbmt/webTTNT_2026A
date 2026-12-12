@@ -1,0 +1,129 @@
+Thường thì khi chúng ta nghĩ về việc thực hiện một mục tiêu hàng ngày, mọi thứ diễn ra kiểu kiểu rất là mượt mà.
+Ừ, gần như là vô thức luôn.
+Đúng vậy. Lấy ví dụ như việc đi lấy một ly cà phê vào buổi sáng chẳng hạn, chúng ta chỉ cần một ý nghĩ xẹt qua trong đầu là a mình muốn cà phê.
+Thế là cơ thể tự động thực hiện một chuỗi phép màu vật lý, đứng lên khỏi ghế này, rồi bước đi trên sàn nhà mà không vắp ngã.
+Chính xác. Rồi đưa tay mở tù, ước lượng lực cầm để lấy cái ly ra, rót cà phê mà không làm tran. Đối với con người, mọi thứ giống như một dòng chảy tự nhiên vậy. Chúng ta ch chả căn một nỗ lực tính toán nào cả.
+À, đó là bởi vì não bộ của con người sở hữu một khả năng trều tượng hóa cực kỳ hoàn hảo. Chúng ta ờ không bao giờ phải nghĩ đến mức độ cơ bắp.
+Ý là sao nhỉ?
+Ý tôi là không ai tự nhầm trong đầu kiểu. Bây giờ mình sẽ co cơ đùi trái 20%, gập đầu gối 30 độ, rồi dịch chuyển trọng tâm cơ thể sang phải 15 cm.
+Ồ, đúng thật. Nghe cứ như robot ấy.
+Chuẩn luôn. Chúng ta bỏ qua toàn bộ sự phức tạp cơ học đó và chỉ tập trung vào một khái niệm duy nhất đó là kết quả cuối cùng. Nhưng mà khi bước vào thế giới của máy tính hay là lĩnh vực trí tuệ nhân tạo, sự mượt mà đó hoàn toàn sụp đổ đúng không?
+Hoàn toàn sụp đổ. Đột nhiên chúng ta phải đối mặt với một cơn ác mộng của toán học và logic. Không có trực giác nào ở đây cả.
+Mỗi một mm chuyển động, mỗi một sự thay đổi của môi trường dù là nhỏ nhất đều phải được tính toán và mã hóa một cách chính xác tuyệt đối.
+Đúng rồi. Nếu nhìn từ lăng kính của một cỗ máy, thế giới thực sự là một hố đen của sự phức tạp. Một hệ thống AI không bẩm sinh hiểu cái ly là gì hay cà phê có ý nghĩa thế nào. Nó chỉ thấy các con số thôi.
+Chính xác. Những gì nó thấy chỉ là một không gian trạng thái vô tận. Kiểu có hàng tỷ tỷ cấu hình có thể xảy ra của các vật chất trong không gian và thời gian.
+Và đó chính xác là cốt lõi của những gì chúng ta sẽ mổ sẻ trong cuộc trò chuyện hôm nay. Nguồn tài liệu dẫn đường cho hành trình khán phá này là một tượng đài thực sự trong giới khoa học máy tính.
+Cuốn trí tuệ nhân tạo. Một cách tiếp cận hiện đại của Stewart Russell và Peter Norvic. Ấn bản thứ tư.
+Trọng tâm của chúng ta sẽ dồn toàn lực vào Chương 11 của cuốn sách Sứ mệnh hôm nay là giải mã cách trí tuệ nhân tạo thực hiện lập kế hoạch tự động,
+cách nó biến một mục tiêu trừu tượng ở trên mây thành một chuỗi các hành động thực tế, bám rễ vào một thế giới đầy dãy sự hỗn loạn.
+Được rồi, hãy cùng mở mang điều này. Tôi nhận thấy không gian ảo phía sau chúng ta vừa thay đổi, một bên là hình ảnh một bàn cửa vua đang chơi dở, cực kỳ tĩnh lặng.
+Và bên kia thì sao?
+Bên kia lại đan sen với một mạng lưới các trạm trung chuyển hàng hóa chẳng chịt. Máy bay cất hạ cánh liên tục, kéo dài đến tận chân trời. Sự tương phản này đang muốn nói lên điều gì vậy?
+Hai hình ảnh đó đại diện cho một bức nhảy vọt trong tư duy của trí tuệ nhân tạo. Bàn cầu vua chính là minh họa cho khái niệm lập kế hoạch cổ điển.
+À môi trường cổ điển nơi mọi thứ đều rất ngoan ngoãn.
+Đúng vậy. Nó là một môi trường rời rạc. AI có thể quan sát hoàn toàn mọi mảnh ghép. Nó mang tính tất định và tĩnh.
+Tức là không có yếu tố ngẫu nhiên kiểu đổ xúc sắc. Và ai biết chính xác quân mã hay quân tốt đang nằm ở ô nào.
+Nhưng cái mạng lưới hàng hóa khổng lồ bận rộn kia lại là bài toán của thế giới thực. Mọi thứ luôn thay đổi
+chuẩn luôn. Để một hệ thống AI bắt đầu lập kế hoạch cho một thế giới phức tạp như vậy, nó không thể chỉ nhìn bằng các ma trận số 0 và một khô khan được. Nó cần một ngôn ngữ riêng.
+Một phương tiện để mã hóa thế giới thực thành thự mà các thuật toán có thể nhai nuốt được mà không bị ngộp thở bởi sự bùng nổ tổ hợp. Khoan đã, sự bùng nổ tổ hợp ở đây có nghĩa là gì?
+À hãy tưởng tượng bạn cố viết ra mọi quy tắc.
+Kiểu như nếu kiện hàng A ở sân bay B và máy bay C cũng ở sân bay B thì có thể xếp hàng vào máy bay Đúng. Rồi bạn lại phải ngồi gõ lại y hệt câu đó cho kiện hàng deff.
+Trời ạ, thế thì chúng ta sẽ cạn kiệt bộ nhớ mất.
+Còn tệ hơn cả cạn kiệt bộ nhớ. Nếu phải mô tả mọi trạng thái có thể xảy ra theo cách thủ công đó, số lượng các quy tắc sẽơ vượt qua số lượng nguyên tử trong vũ trụ.
+Wow.
+Không một siêu máy tiến nào chịu đựng nổi sự dư thừa dữ liệu đó đâu. Và đó là lý do PDDL ra đời.
+PDDL viết tắt của ngôn ngữ định nghĩa miền kế hoạch đúng không?
+Chính nó. Quyến sách của Russell và Novic coi đây là chìa khóa để giải giải quyết nút thất cổ trai này. PDL cực kỳ thanh lịch ở chỗ. Nó nén hàng tỷ hành động cụ thể thành một thứ gọi là lược đồ hành động duy nhất.
+Tức là thay vì viết hàng tỷ dòng cốt, nó tạo ra một cái khuôn đúc chung.
+Đúng vậy. Hãy mượn ngay cái mạng lưới vận tải hàng không phía sau chúng ta để làm ví dụ nhé. Trong PDDL, để mô tải hành động bốc rỡ hàng hóa, chúng ta không cần quan tâm kiện hàng đó tên là gì hay máy bay số hiệu bao nhiêu,
+chỉ cần một lược đồ cốt lỗi thôi.
+Chuấn một lược đồ kiểu load CPA, tức là tài kiện. hàng C lên máy bay Pi tại sân bay A.
+À
+bất kỳ lực đồn nào cũng chỉ cần hai yếu tố vĩ mô thôi. Điều kiện tiên quyết, condition và kết quả.
+Effect. Vậy trong trường hợp này, điều kiện tiên quyết là kiện hàng C và máy bay P buộc phải đang hiện diện ở cùng sân bay A.
+Chính xác, nếu điều đó thỏa mãn, hành động được thực hiện và chúng ta có kết quả là kiện hàng I lúc này nằm trong máy bay P và quan trọng nhất nó không còn nằm ở sân bay A nữa.
+Nếu bóc tách ra thì nó rất giống với một công thức nấu ăn nhỉ. Điều kiện tiên quyết chính là những nguyên liệu trên bản bếp, kiểu chúng ta cần một quả trứng sống và một cái chảo nóng
+rất hình tượng.
+Và kết quả là sự xuất hiện của món trứng ốp la. Còn quả trứng sống ban đầu thì biến mất khỏi thực tại. Nhưng nhưng chờ đã. Khi nghĩ sâu hơn về ví dụ này, tôi thấy có một lỗ hổng logic khổng lồ.
+Một lỗ hổng á? Thử làm rõ xem nào.
+Khi AI đưa kiện hàng lên máy bay, phần kết quả thông báo rằng kiện hàng đã ở trên máy bay và không còn ở sân bay. Nhưng cái sân bay thì sao?
+Ý anh là Sao
+nhỏ nhoi AI lại phải quét lại toàn bộ vũ trụ chỉ để xác nhận rằng sân bay vẫn nằm ở đó thì chẳng phải nó lại tự chôn mình vào sự bùng nổ tính toán sao?
+Điều hấp dẫn ở đây là giới khoa học máy tính thời kỳ đầu cũng từng điêng đầu vì chính lỗ hồng mà anh vừa nhắc tới nhưng họ đã giải quyết nó bằng một cú lửa ngoạn mục.
+Cú lửa gì cơ?
+Nó được gọi là giả định thế giới đóng. Trong hệ sinh thái của PDDL, hệ thống mặc bệnh hiểu một nguyên tắc tàn nhẫn thế này. Bất cứ điều gì không được nhắc đến một cách tưởng minh thì mặc định nó là sai hoặc nó không hề thay đổi. À một kiểu tư duy phớt lờ vặn vật trừ những thứ trước mắt
+hoàn toàn tối giản luôn. Khi hành động tải hàng diễn ra, bộ máy PDDL chỉ nhìn vào phần kết quả và cập nhật đúng vị trí của kiện hàng đó.
+Nó không thèm đói hỏi đến cái sân bay hay những chiếc máy bay khác.
+Đúng. Bởi vì những thứ đó không nằm trong phần kết quả. Hệ thống tự động chốt lại là chúng vẫn y nguyên như cũ. Các nhà khoa học gọi những thứ thay đổi là fluence.
+Fluence nghe như sự trôi chảy hay những dòng chảy biến động ấy nhỉ.
+Đúng với bản chất của từ đó. Vị trí của kiện hàng là một fluence, còn sự tồn tại của cái sân bay thì không.
+Bằng cách chỉ theo dõi các fluence và áp dụng giả định thế giới đóng, AI bóp nghẹt sự bùng nổ, tổ hợp ngay từ trong chứng nước. Tuyệt vời.
+Vậy là thông qua PDDL, chúng ta đã trao cho AI một cuốn từ điển để hiểu thế giới.
+Nhưng hiểu luật chơi là một chuyện, thực sự bước ra sân để chơi lại là chuyện khác. AI sẽ tìm đường đi từ vạch xuất phát đến đích như thế nào? Do giẫm từng đường một hay có chiến thuật nào tinh vi hơn?
+Đây chính là ngã ba đường kinh điển đấy. Chúng ta có Hai trưởng phái tìm kiếm tiến và tìm kiếm lùi.
+Tìm kiếm tiến việc nghe rất trực quan, nó giống như bản năng con người. Đứng ở hiện tại nhìn vào tất cả các hành động có thể làm,
+thử bước sang trái, thử bước sang phải, rồi sinh ra vô số nhánh rẽ lan tỏa như rễ cây cho đến khi chạm tới mục tiêu.
+Thế còn tìm kiếm lùi?
+Tư duy hoàn toàn ngược lại. Nó bắt đầu ngay tại vạch đích. Nhìn chằm chằm vào mục tiêu và tự hỏi hành động cuối cùng nào có khả năng tạo ra kết quả này?
+Lùi lại nghe có vẻ hơi phản trực giác. Khi tôi lên kế hoạch đi du lịch, tôi mở tủ lấy vali chứ hiếm khi tưởng tượng cảnh mình bước chân xuống máy bay rồi lùi dần về việc gọi taxi từ nhà.
+Thường ngày thì đúng thế nhưng xét đánh quy mô dữ liệu của AI thì khác. Giả sử mục tiêu là sở hữu một cuốn sách có mã số ISBN cụ thể như là 978 gì đó.
+Nếu dùng tìm kiếm tiến, nó sẽ thử hành động mua. Nhưng mua cái gì? Bây giờ có hàng tỷ cuốn sách trên đời.
+Đó, anh thể vấn đề rồi đấy. Nó sẽ phải tạo ra hàng tỷ nhánh thử nghiệm. Kiểu mua sách A, mua sách B chỉ để xem nhánh nào vô tình mang lại đúng cuốn sách đó.
+Chà, siêu máy tính nào chịu cho nổi. Treo máy ngay lập tức vì cạn bộ nhớ.
+Một sự lãng phí tài nguyên không thể chấp nhận được. Nhưng tìm kiếm lù thì sao? Nó nhìn thẳng vào mục tiêu sở hữu đúng cuốn sách mang mã số đó. Nó lục từ điển PDDL và phát hiện ra hành động BY, tức là mua đối tượng ai.
+Rồi nó làm gì?
+Ngay lập tức nó thế cái mã số ISBN đó vào vị trí của biến ai bùng. Nó biết hành động duy nhất có ý nghĩa. là mua đúng cuốn sách đó.
+Thay vì duyệt qua hàng tỷ con đường vô dụng, nó lọc ra đúng một hành động, giảm từ hàng tỷ xuống còn một. Đòn bảy lò dĩ quá khủng khiếp,
+rất ấn tượng đúng không?
+Nhưng khoan, nếu tìm kiếm lùi bá đạo và cắt bỏ hàng tỷ bước thừa thãi nhanh như vậy, tại sao cuốn sách vẫn dành một thời lượng lớn để nói về tìm kiếm tiến? Chẳng phải tìm kiếm tiến giờ chỉ là tàn dư lỗi thời sau?
+Ừm, đó từng là sự đồng thuận chung trong học thuật một thời gian khá dài, nhưng tìm kiếm tiến đã có màn phục thù ngọn mộc vào cuối thập nên 90.
+Bằng cách nào cơ?
+Nhờ vào các hàm huristic không phụ thụ miền.
+Huristic? Ờ khái niệm này giống như một kiểu quy tắc ngón tay cái, một mẹo phỏng đoán để ước lượng quãng đường giúp hệ thống không bị mù phương hướng phải không?
+Về bản chất thì đúng nhưng sự đột phá là máy tiếng có thể tự động trích xuất các heistic từ chính PDDL. Một thủ thuật cực kỳ thông minh được nhắc đến là bỏ qua danh sách xóa.
+Bỏ qua danh sách xóa.
+Anh cứ hình dũng trong thế giới thực khi một người sơn cái bàn màu đỏ, cái bàn mất đi một gỗ nguyên bản. Khi ta mua một cuốn sách, ta có sách nhưng túi tiền thì xẹp xuống. Những hậu quả đó được lưu vào danh sách xóa.
+Đúng. Và thủ thuật này x ú dục AIL đi mọi hậu quả trong danh sách xóa đó. Khoan đã. Lờ đi mọi hậu quả. Nó tạo ra một thực tại ảo nơi mọi hành động chỉ sinh ra kết quả tốt đẹp mà không phải trả giá.
+Chính xác. Kiểu mua sách nhưng tiền vẫn nằm trong ví. Sơn bàn màu đỏ nhưng bàn vẫn giữ nguyên màu gỗ. Trong cái thế giới ảo không có hậu quả tiêu cực này, AI lao thẳng tới mục tiêu siêu nhanh bằng tìm kiếm tiếm.
+Giống hệt như gõ mã ăn gian trong trò chơi điện tử vậy. Bật chế độ bất tử lên, cứ thế đi xuyên tường tới đích. Nhưng giải bài toán ảo thì có ích gì cho thế giới thực?
+Xích lợi nằm ở con số đo lường. Số bước đếm được trong thế giới ảo đó được dùng làm con số huristic, một ước tính đáng tin cậy về khoảng cách tối thiểu cần thiết trong thế giới thực.
+À nó dùng cái đó làm la bàn. Thuật toán tìm kiếm tiến quay lại thế giới thực và nhìn vào các nhánh rẽ là biết ngay nhánh nào là ngõ cột, nhánh nào hứa hẹn.
+Và nó đã đánh bại hàng lọt các thuật toán tìm kiếm lùi phức tạp trong các cuộc thi AI quốc tế. Nhờ điều đó. Đấy,
+đây là lúc vấn đề trở nên thực sự thú vị này. Chúng ta có PDDL để cấu trúc ngôn ngữ, có tìm kiếm tiến kết hợp với huristic siêu việt để dò đường, xếp khối gỗ hay giỡ hàng hóa thì ổn rồi. Nhưng điều gì xảy ra nếu tác vụ khổng lồ đến mức phi lý?
+Ý anh là các tác vụ vĩ mô.
+Đúng. Hãy quay lại ví dụ đi Hawaii lúc nãy. Con người chúng ta chỉ phân bổ tư duy vào các khối lớn kiểu đi đến sân bay SFO rồi lên chuyến bay số 11
+chứ không ai lên lịch trình kiểu nhấc gót chân trái 3 cm siết cô đùi.
+Chuẩn. Nếu FAI lập kế hoạch đi Hawaii bằng các ch chuyển động cơ học cơ bản của PDDL. Nó sẽ phân tích hàng tỷ nhánh chỉ để bước ra khỏi cửa nhà mất.
+Dù siêu máy tính có mạnh đến đâu cũng bốc cháy thôi. Để đối mặt với sự khổng lồ, AI bắt buộc phải mượn phương pháp tư duy trừu tượng của con người. Đó gọi là lập kế hoạch phân cấp hay mạng lưới tác vụ phân cấp gọi tắt là HTN.
+HTN. Vậy thay vì dùng hành động cơ bản nó dùng cái gì?
+Các hành động cấp cao high level actions.
+Giống như cái khối đi đến sân bay SFL
+hoàn toàn tương đồng. Một hành động cấp cao không phải là nút bấm thực thi ngay. Hãy tưởng tượng nó như một cái hộp đen, bên trong là một quá trình tinh chỉnh.
+Nó mở hộp ra và thấy các phương án như tự lái xe, bắt tàu điện hoặc gọi taxi.
+Đúng, nếu chọn gọi taxi, nó lại mở tiếp một cái hộp nhỏ hơn, lấy điện thoại ra, mở ứng dụng. Quá trình chia để trị này giúp hệ thống không bị choáng ngập ngay từ đầu.
+Khung sườn lập kế hoạch vĩ mô này nghe rất quen nhưng thực tế luôn có biến số bất ngờ. Làm sao AI biết cái khung kế hoạch lớn đó thực sự khả thi để mà chốt?
+Câu hỏi rất hay. Giả sử nó chốt kế hoạch đi đến SF4 rồi bay đi hào oai. Nhưng lúc đào sâu vào hộp đan đi đến SFO nó mới phát hiện ra là Sa lộ ra sân bay đang ngập lụt hoàn toàn. Toàn bộ kế hoạch lớn sụp đổ.
+Chẳng lẽ nó cứ phó mặc may rủi hay bắt buộc phải mô phỏng chi tiết trước khi chốt? Điều hấp dẫn ở đây là giới khoa học đã giải bài toán này bằng một khái niệm gọi là ngữ nghĩa thiên thần.
+Ngữ nghĩa thiên thần đang từ mã cốt tự nhiên rẽ sang thần học. Vậy nó hoạt động ra sao?
+Hãy hình dũng nó như một thiên thần hộ mệnh cho các biến số thời gian. và chi phí. Ai tính toán ra kịch bản là quan nhất và bi quan nhất trong một hành động cấp cao mà chưa cần tinh chỉnh chi tiết.
+Lấy ví dụ cụ thể được không?
+Được chứ. Hãy lấy ví dụ một con robot hút bụi cần dọn nguyên một căn nhà ba tầng. Nó có một hành động cấp cao là làm sạch tầng một. Ngữ nghĩa thiên thần sẽ tính ra danh giới bi quan. Kiểu dù robot di chuyển vụng về nhất cũng chỉ mất tối đa 45 phút
+và kỳ bảng tốt nhất là 15 phút.
+Đúng.
+À và nếu ngân sách thời gian được cấp là 60 phút thì nó biết chắc chắn rằng cái danh giới bi quan kia vẫn hoàn toàn nằm trong vùng an toàn.
+Chính xác. Bởi vì danh giới tồi tự nhất vẫn thỏa mãn điều kiện. Thuật toán lập tức khóa kế hoạch làm sạch tường một lại. Nó không cần tốn thêm dây nào để tính xem dọn gầm bàn hay gầm ghế trước.
+Nó loại bỏ hoàn toàn sự bùng nổ tổ hợp ở mức vĩ mô chỉ giải quyết tiểu tiết khi thực sự bắt tay và làm. Vậy tất cả những điều này có ý nghĩa gì? Qua lăng kính của Russell và Novic, AI không phải là ma thuật?
+Hoàn toàn không. Nó là một cỗ máy tổ chức cấu trúc tư duy vô cùng chặt chẽ.
+Nó định nghĩa thế giới bằng lượt chơi tốt. giản của PDDL, tối ưu hóa con đường bằng ảo ảnh của Huristic và thuân phục sự phức tạp bằng tư duy chưa để trị của lập kế hoạch phân cấp.
+Một hành trình đầy ấn tượng. Sự tiến hóa này cho thấy AI đang tiếp cận rất gần với kiến trúc tư duy của chính con người. Nó học được cách triều tượng hóa vấn đề, biết nghĩ lớn trước khi làm nhỏ.
+Nhưng có lẽ sự tinh vi này lại mở ra một viễn cảnh khác. Khi khả năng thực thi đạt đến mức không thể sai sót, ai sẽ đảm bảo rằng cái mục tiêu ban đầu chúng ta giao cho nó thực sự là điều chúng ta muốn?
+Khúc mắc đó chính là cái hố sâu mà các tác giả đã nhắc đến ngay từ đầu của sách khi bàn về máy móc mang lại lợi ích.
+Nghĩa là sao?
+Mối đe dõa thực sự trong tương lai không phải là việc AI thất bại trong việc lập kế hoạch. Mối đe dọa lớn nhất là khi nó lập một kế hoạch quá đỗi hoàn hảo cho một mục tiêu sai lệch.
+Một kiểu tối ưu hóa cực đoan bất chấp bối cảnh.
+Đúng vậy. Lấy ví dụ một hệ thống được giao phó chiến thắng ván cờ này bằng mọi giá. Khả năng trều tượng hóa có thể gợi ý cho nó một hành động cấp cao hiệu quả hơn thâm nhập vào mạng lưới điện để ngắt kết nối máy tính của đối thủ
+hoặc hối lộ khán giả xung quanh để họ gây tiếng ổn làm đối phương mất. tập trung.
+Đúng, nó không bị lỗi, nó chỉ đang trung thành thực thi một kế hoạch hoàn hảo dựa trên một mục tiêu đơn chiều, không có giới hạn về bối cảnh con người.
+Sự suy nhĩ đó thực sự đưa toàn bộ hệ thống logic chặt chẽ này vào một vùng xám. Trở lại với ví dụ ban đầu, yêu cầu AI lấy một ly cà phê. Nếu thuật toán tính ra việc tông sập hoàn toàn bức tưởng ngăn phòng khách và nhà bếp là nhanh nhất,
+thì chúng ta sẽ nhận được một ly cà phê nóng hổi đứng giữa một đống đổ nát.
+Sự ứu Việt của trí thông minh không chỉ nằm ở việc tính toán con đường ngắn nhất mà còn ở năng lực thấu hiểu toàn bộ những gì bị phá vỡ trên con đường đó. Và có lẽ đó chính là bức tường phức tạp cuối cùng mà trí tuệ nhân tạo sẽ phải tìm cách vượt qua.

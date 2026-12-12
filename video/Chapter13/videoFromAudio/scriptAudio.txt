@@ -1,0 +1,231 @@
+Máy tính à về bản chất cốt lõi nhất thì ầm chúng là những cỗ máy vô chi.
+Đúng rồi. Chúng chỉ hiểu đúng hai con số là 0 và 1 thôi.
+Trắng hoặc đen. Kiểu không hề có một vùng xám nào cả. Một dòng cốt thì hoặc là chạy mượt mà hoặc là
+hoặc là báo lỗi đỏ rực cả màn hình.
+Chuẩn luôn. Sự giành mạch đó mang lại cảm giác cực kỳ an tâm cho chúng ta. Nhưng mà có một vấn đề rất lớn ở đây. Thực ra thì thế giới thực của chúng ta không hề vận hành theo kiểu nhị phân như vậy.
+Chắc chắn rồi. Thực t lại nó luôn là một mớ hỗn độn.
+Đúng, một mớ hỗn độn của những khả năng kiểu như có thể, rồi thì thông tin nhiễu loạn và vô vàn biến số nằm ngoài tầm kiểm soát. Vậy thì câu hỏi đặt ra là làm thế nào để dạy một cỗ máy vốn chỉ quen tư duy bằng sự tuyệt đối hiểu được sự mơ hồ của thực tại.
+Đó thực sự là ranh giới lớn nhất, danh giới phân chia giữa những chiếc máy tính truyền thống và một trí tuệ nhân tạo thực thụ.
+Ý anh là để AI có thể bước ra khỏi phòng thí nghiệm đúng không?
+Chính xác. Để giải quyết các vấn đề thực tế, nó phải học cách bơi trong cái vùng nước đục của sự không chắc chắn đó. Thay vì cứ đi tìm một đáp bãng đúng học dai, nó phải học cách tư duy theo xác suất.
+Và đó cũng chính là sứ mạnh của chuyến lạn sâu khám phá ngày hôm nay của chúng ta. Chúng ta sẽ cùng nhau mổ sẻ một tài liệu nền tạng có thể nói là kinh điển trong ngành. Cuốn artificial intelligence a modern approach.
+Đúng vậy. Ấn bản lần thứ tư của Stewart Russell và Peter Norvic. Cụ thể hơn thì hôm nay chúng ta sẽ tập trung vào chương 13 mang tên là suy luận sắp suất.
+Một chương sách rất nặng ký về mặt toán học.
+Rất nặng. Nhưng mục tiêu của chúng ta là biến những khái niệm toán học khổng lồ đó thành những góc nhìn sắc bén và dễ hiểu nhất. Không cần đến những thuật ngữ nhức đầu, chúng ta vẫn sẽ nắm được cốt lõi tư duy của A hiện đại. Được rồi, chúng ta hãy cùng bóc tách vấn đề này.
+Rất sẵn sàng. Chị cứ coi cuộc trò chuyện này như một cây cầu đi. Một đầu là toán học thuần túy và đầu kia là cách mà cả con người lẫn máy móc nhận thức về các cấu trúc ẩn sâu của thế giới.
+Vậy thì bắt đầu từ việc thừa nhận rằng thế giới này đầy dãy sự bất định đi. Ai hiển nhiên cần một công cụ kiểu một tấm bản đồ để vẽ lên sự không chắc chắn đó.
+Thay vì chỉ ném dữ liệu vào một chỗ lộn xộn.
+Đúng. Và cuốn sách giới thiệu một khái niệm cực kỳ cốt lõi đó là mạng base hay basan networks.
+Chị hình dung nó thế nào?
+Ừm, nếu phải dùng một hình ảnh ẩn dụ, tôi hay hình dung mạng base giống như một hệ thống domino khổng lồ á hoặc một cây phả hệ gia đình vô cùng phức tạp.
+Một cây phả hệ một sự so sánh rất thú vị.
+Kiểu như nơi mà nếu ta thấy một quân domino vừa đổ xuống, ta có thể dò ngược lại xem quân nào đã va vào nó hoặc là dự đoán xem chỗi Domino nào sẽ đổ? Tiếp theo?
+Hình ảnh quân Domino đó rất chính xác. Dưới góc độ kỹ thuật thì mạng base là một đồ thị có hướng không có chu trình. Người ta hay gọi tắt là đồ thị Dark.
+Đồ thị Dark nghe hơi chuểu tượng nhỉ.
+Hãy tưởng tượng chị đang vẽ các vòng tròn trên bảng. Mỗi vòng tròn hay mỗi cái nút đại diện cho một biến ngẫu nhiên.
+Biến ngẫu nhiên ở đây có thể là gì?
+Ờ nó có thể là thời tiết này, tình trạng giao thông này hay đơn giản là việc một bóng đèn có sáng hay không?
+Và giữa các vòng tròn này là những mũi tên chỉ hướng
+thể hiện mối quan hệ cha con. Đúng không? của tấm bản đồ này nằm ở khả năng nén dữ liệu. Thay vì bắt máy tính phải nhớ hàng triệu kịch bản khác nhau, nó thu gọn lại bằng các bảng xác suất có điều kiện.
+Đúng vậy, các bảng CPT nó giúp hệ thống nhẹ đi rất nhiều.
+Để cho mọi người dễ hình dung, cuốn sách có đưa ra một ví dụ cực kỳ nổi tiếng. Hãy từ tưởng tận một bối cảnh thế này. Nhà anh lắp một hệ thống chuông báo động,
+một cái chuông chống trộm.
+Đúng. Nhưng có hai nguyên nhân hoàn toàn độc lập có thể khiến cái chuông này keo lên. Một là có kẻ trộm đột nhập thận, hai là ầm một trận động đất nhẹ xảy ra.
+Trong đồ thị của chúng thì cả hai sự kiện trộm và động đất này đều là nút cha.
+Chính xác. Nếu chuông kêu hai người hàng xóm của anh là John và Mary có thể sẽ gọi điện báo cảnh sát cho anh biết.
+Vậy là chúng ta có thêm hai nút nữa.
+Đúng rồi. Nhưng đặc điểm là John thì tính tình cẩn thận, hễ nghe chuông là gọi. Dù khổ nỗi đôi khi ta lại nhầm tiếng tivi với tiếng chuông.
+Còn Mary thì sao?
+Mary thì hay nghe nhạc âm lượng lớn nên thỉnh thoảng chuông kêu thật mà cô ấy lệ lỡ mất.
+Vậy là trong đồ thị này, mũi tên từ trộm và động đất sẽ chỉ thẳng vào nút chu không báo động. Rồi từ nút chuông lại có hai mũi tên bắn ra hai nút con là John gọi và Mary gọi.
+Một cấu trúc vô cùng thanh lích.
+Nó thanh lịch ở chỗ thay vì lập một bảng khổng lồ liệt kê mọi khả năng kết hợp của năm biến số này, AI chỉ cần lưu trữ các xác suất có điều kiện tại từng lu thôi.
+Nghĩa là nó không cần học thuộc lòng mọi thứ.
+Đúng thế. Chẳng hạn nó chỉ cần biết xác suất chuông kêu nếu vừa có trộm vừa có động đất là bao nhiêu. Hay là xác suất Mary gọi nếu chuông đang kêu là bao nhiêu.
+Điểm thực sự thú vị nằm ở đây này. Tôi luôn thắc mắc. Tại sao chiều của các mũi tên lại quan trọng đến vậy?
+Ý chị là việc đảo ngược mũi tên này á.
+Đúng. Ý tôi là nếu đồ thị chỉ đơn giản là thể hiện việc các biến số có liên quan đến nhau thì việc tôi vẽ mũi tên từ trộm sau chuông hay vẽ ngược lại từ chuông về trộm thì có gì khác biệt đâu?
+Vẫn là kết nối với nhau mà đúng không?
+Chính xác. Không phải chúng vẫn đang kết nối với nhau sao? Tại sao phải đi theo một chiều nhất định?
+Đó là một câu hỏi rất hay và sự khác biệt ở đây thực sự là khổng lồ đấy. Nó quyết định hoàn toàn việc một hệ thống AI chạy mượt mà hay sẽ sụp đổ ngay lập tức vì quá tải dữ liệu.
+Wow. Nghiêm trọng đến vậy sao?
+Rất nghiêm trọng. Điều thú vị ở đây là khi chúng ta vẽ đồ thị theo hướng nhân quả, tức là từ nguyên nhân đến kết quả như kiểu trộm gây ra chuông ấy thì chúng ta đang tận dụng tối đa sự độc lập tự nhiên của thế giới thực.
+Sự độc lập tự nhiên anh có thể giải thích rõ hơn dựa trên năm biến số của chúng ta không?
+Được chứ. Với năm biến số trong ví dụ vừa rồi, nếu chị xếp theo đúng chiều nhân quả, AI chỉ cần lưu trữ đúng 10 tham số xác suất để hiểu toàn bộ hệ thống.
+Chỉ 10 con số thôi. 10 con số là quá nhỏ bé,
+rất nhỏ gọn. Nó tính toán cực kỳ nhanh.
+Nhưng nếu ta vẽ ngược lại thì sao? Từ kết quả chẩn đoán ngược về nguyên nhân ấy.
+Tức là mũi tên đi từ việc Mary gọi trỏ ngược về nút động đất.
+Đúng rồi. Về mặt lý thuyết đồ thị toán học thì điều này hoàn toàn được phép mà.
+Được phép. Nhưng khi đó cấu trúc độc lập bị phá vỡ tan tành. Tại sao? Vì lúc này để đánh giá xác suất có động đất, AI không thể chỉ dựa vào một nguyên nhân duy nhất nữa.
+Nó bị rối loạn.
+Chuẩn. Nó bắt đầu bị ép phải xem xét mọi tổ hợp rối rắm. Kiểu như liệu có động đất không nếu Mary gọi nhưng John không gọi và lúc đó hệ thống đang báo có trộm,
+nghe như một mớ bồng bông.
+Nó giống như một phản ứng dây chuyển bùng nổ tổ hợp vậy. Cuốn sách tính toán rất rõ, với cách sắp xếp nhược đời đó, mạng lưới đột nhiên cần tới 31 tham số xác suất.
+Hoan đã, từ 10 nhảy vọt lên 31.
+Đúng vậy,
+tức là gấp hơn ba lần lượng dữ liệu cần thiết, chỉ vì tăn lỡ đảo ngược vài cái mũi tên.
+Chính xác. Và chị nhớ cho đó mới chỉ là một mạng lưới có năm biến số thôi. Đấy.
+Thế nếu là một hệ thống lớn hơn thì sao?
+Thử tưởng tượng một mạng lưới chẩn đoán y khoa có 5000 biến số xem. Nếu vẽ sai chiều, số lượng tham số cần thiết có thể vượt qua cả số lượng nguyên tử trong toàn bộ vũ trụ này.
+Đáng sợ thật. Vậy chốt lại vấn đề này, mô hình hóa AI theo đúng quy luật nhân quả của tự nhiên luôn đòi hỏi ít dữ liệu nhất, nó gọn gàng và sát thực tế nhất.
+Đúng thế,
+rất hợp lý. Vậy là chúng ta đã có một bản đồ mạng B hoàn hảo được nén nhỏ lại nhờ các mũi tên nhân quả.
+Một tấm bản đồ rất đẹp. Nó giống như một phản ứng dây chuyển bùng nổ tổ hợp vậy. Cuốn sách tính tuấn rất rõ. Với cách sắp xếp ngược đời đó, mạng lưới đốt nhiên cần tới 31 thàm số xác suất.
+Khoan đã, từ 10 nhảy vọt lên 31.
+Đúng vậy.
+Tức là gấp hơn ba lần lượng dữ liệu cần thiết. Chỉ vì ta lỡ đảo ngược vài cái mũi tên.
+Chính xác. Và chị nhớ cho đó mới chỉ là một mạng lưới có năm biến số thôi. Đấy.
+Thế nếu là một hệ thống lớn hơn thì sao?
+Thử tưởng tượng một mạng lưới chẩn đoán y khoa có 5000 biến số xem. Nếu vẽ sai chiều, số lượng tham số cần thiết có thể vượt qua cả số lượng nguyên tử trong toàn bộ vũ trụ này.
+Đáng sợ thật. Vậy chốt lại vấn đề này, mô hình hóa AI theo đúng quy luật nhân quả của tự nhiên luôn đòi hỏi ít dữ liệu nhất, nó gọn gàng và sát thực tế nhất.
+Đúng thế.
+Rất hợp lý. Vậy là chúng ta đã có một bản đồ mạng B hoàn hảo được nến nhỏ lại nhược các mũi tên nhân quả.
+Một tấm bản đồ rất đẹp
+nhưng bản đồ thì vẫn chỉ là bản đồ thôi. Làm sao AI dùng nó để đưa ra câu trả lời khi thực tế ập đến?
+Khi dữ liệu mới xuất hiện?
+Kiểu như tôi đang đi làm, tôi nhận được điện thoại của John nhưng Mary thì lại không thấy gọi. Vậy xác suất nhà tôi đang có trộm là bao nhiêu? Cái quá trình AI lấy thông tin đầu vào đó và lội ngược dòng đồ thị để trả cho ta một con số.
+Đó được gọi là suy luận hay thuật ngữ là inference.
+Theo tôi thấy thì cuốn xích chia nó thành hai trường phái rõ dệ. suy luận chính xác và suy luận xấp xỉ. Vậy khái niệm suy luận chính xác hoạt động như nào?
+Suy luận chính xác hay exact inference thường sử dụng một kỹ thuật cốt lõi gọi là loại bỏ biến variable elimination.
+Loại bỏ biến nghe thì có vẻ hơi đau to búa lất nhá.
+Nghe thuật ngữ thì thế thôi nhưng tư duy của nó rất gần gũi với cách con người chúng ta tính toán hàng ngày. Thay vì tính đi tính lại những phần trùng lặp, AI sẽ nhóm các biến lại với nhau, tính một lần rồi dùng luôn kết quả đó cho các bước sau.
+A hiểu rồi. Nghe hơi giống việc đặt nhân tử chung trong môn Toán hồi đi học ngày xưa đúng không?
+Hoàn toàn chính xác. Để tôi lấy một ví dụ trong đời sống cho dễ hiểu nhé.
+Vâng anh nói đi.
+Giả sử chị vào siêu thị mua đồ, chị mua năm quả táo giá 10.000 một quả và năm quả cam cũng giá 10.000
+rồi.
+Thay vì tính lắt nhắt kiểu lấy 10.000 cộng 10.000 cộng 10.000 cứ thế đủ 10 lần
+thì tôi sẽ nhóm lại lấy 10.000 nhân với tổng số của năm quả táo và năm quả cam.
+Chuẩn luôn. Thuột toán loại bỏ biến cũng làm y hệt như vậy với các bảng xác suất.
+Tiết kiệm được một đống bức tính toán
+đúng khi đang tính xác suất có trộm dựa trên việc dòn gọi. Nếu cái biến động đất lúc đó không ảnh hưởng trực tiếp đến phép toán trung gian, AI sẽ gom nhóm và tính gộp nó lại để tiết kiệm thời gian tính toán.
+Rất thông minh, nghĩa là nó loại bỏ hoàn toàn sự thừa thãi.
+Nhưng mà
+nhưng có vẻ như phép màu này có giới hạn của nó đúng không? Cuốn sách có nói đến một bức tường khổng lồ mà suy luận chính xác không thể vượt qua khi mạ base trở nên quá phức tạp.
+Bức tưởng mang tên NPH.
+Tôi biết cái từ NPH này hay là người ta bối rối nên để tôi thử. Dùng một hình ảnh thế này xem sao nhá.
+Chị thử xem.
+Việc giải một bài toán NP hot cũng giống như việc bạn cố gắng sắp xếp chỗ ngồi trong 100 vị khách dự tiệc cưới vậy.
+Ồ, một cơn ác mộng thật sự đấy.
+Cực kỳ đâu đầu. Khách A nhất quyết không chịu ngồi cạnh khách B. Khách C thì chỉ ăn ngon nếu ngồi gần khách D nhưng lại phải tránh thật xa khách E.
+Vậy là mỗi lần chị đổi chỗ một chiếc ghế
+là toàn bộ bàn tiệc lại bị sáo trộn tung lên và bạn phải kiểm tra lại mọi điều kiện từ đầu. Sự kết hợp là một con số khổng lồ vô tận. Tương tự như vậy, nếu bắt AI phải tính toán chính xác tuyệt đối mọi kịch bản trong một mạng lưới hàng ngàn nút
+thì độ phức tạp thời gian sẽ tăng theo cấp số nhân.
+Đến mức mặc dù có dùng siêu máy tính đi nữa, thời gian chờ đợi có khi còn lâu hơn cả tuổi thọ của hệ mặt trời này.
+Đó là một sự thật phụ phàng của giới khoa học máy tính. Tốc độ phần cứng có nhanh đến đâu cũng không thể chiến thắng được sự bùng nổ của cấp số nhân đâu.
+Bế tắc thật. Vậy họ giải quyết thế nào?
+Đó là lúc các kỹ sư AI phải lui lại. Họ phải chấp nhận rằng theo đuổi sự hoàn thảo đôi khi chỉ là một ảo tưởng phi thực tế
+và họ dễ sang một con đường khác.
+Chính xác. Suy luận xấp xỉ. Approximate inference.
+Suy luận sỉ. Ở đây vũ khí tối thượng là các thuật toán lấy mẫu ngẫu nhiên đúng không? Cụ thể nhất là dòng thuật toán Monti Carlo.
+Đúng vậy.
+Lại thêm một khái niệm cực kỳ thú vị nữa. Nó hoạt động ra sao? Thay vì tính toán mọi khả năng, có phải AI bắt đầu đi lang thang trong đồ thì không?
+Đúng là một chuyến đi lang thang, nhưng chị nhớ là một chuyến đi có chỉ dẫn đàng hoàng nhé.
+Chỉ dẫn như thế nào?
+Hãy hình dung thế này. AI sẽ không cố cộng trừ nhân chia mọi xác suất trong mạng lưới nữa. Thay vào đó, nó tạo ra một mô phỏng của thực tại.
+Mô phỏng thực tại.
+Đúng, nó bắt đầu ở một trạng thái ngẫu nhiên. Sau đó nó ghé thăm từng nút trên đồ thị. Tại mỗi nút nó sẽ tung một đồng xu. Nhưng cái đồng xu này bị lệch dựa trên xác suất của các nút hàng xóm xung quanh nó.
+Khoan đã, tung đồng xu lệch. Ý anh là sao?
+Tức là nếu xác suất nút chuông đang kêu là 90% thì thuật toán sẽ tung một đồng xu mà có tới 90% khả năng sẽ ra kết quả là chuông kêu.
+À hiệu nó không phải là 50 50.
+Chuẩn. Nó cập nhật trạng thái đó rồi. bước sang nút tiếp theo lại tung một đồng xu khác dựa trên thông tin mới. Cứ đi hết một vòng mạng lưới như vậy, nó ghi nhận lại toàn bộ bức tranh đó là một mẫu.
+Và nó lập lại việc này bao nhiêu lần?
+Hàng vạn, hàng triệu lần.
+Cuối cùng thì sao?
+Cuối cùng nếu nó muốn biết xác suất có trộm, nó chỉ việc đếm xem trong 1 triệu mẫu vừa thu thập được có bao nhiêu mẫu xuất hiện kẻ trộm. Cái tỉ lệ phần trăm đó chính là đáp án xấp xỉ.
+Tới chỗ này thì tôi phải đóng vai người hoài nghi một chút nhé.
+Mời chị.
+Nếu việc tính toán chính xác đã được chứng minh là không thể vì quá phức tạp Thì cái cách AI tung đồng xu và đi lăng thang này.
+Vâng.
+Liệu có phải chỉ là một cách nói hoa mỹ của việc đoán mò không?
+Đoán mò?
+Ý tôi là nó giống như việc ta nhắm mất nến phi kiêu trong bóng tối và cứ hy vọng là nó trúng đích hoại. Làm sao ta dám tin tưởng giao tính mạng cho một hệ thống chẩn đoán y tế nếu nó chỉ đang ở nếm đồng xu?
+Tôi hiểu sự hoài nghi của chị là cực kỳ chính đáng. Nhưng đây chính là lúc toán học thể hiện vẻ đẹp của nó.
+Vẻ đẹp như thế nào?
+Các thuật toán Monte Carlo sở hữu một thuộc tính toán học rất kiên cố gọi là tính nhất quán.
+Tính nhất nó có nghĩa là gì trong thực tế?
+Ý nghĩa của nó là dù từng bước nhảy của AI là ngẫu nhiên nhưng nếu chị tiếp tục lấy mẫu, số lượng mẫu tiến dần đến vô cực
+thì sao?
+Thì kết quả xấp xỉ đó sẽ hội tụ một cách tuyệt đối, chính xác đến từng chữ số thập phần về với giá trị thực tế.
+Wow! Kiểu giống như việc ta không cần phải vớt toàn bộ nước trong nồi súp khổng lồ lên để nếm xem nó có vừa muối hay không ấy nhở.
+Đúng vậy.
+Ta chỉ cần khuấy thật đều và thử một thìa nhỏ là đủ biết cả nồi súp vị ra sao rồi.
+Phếp ẩn dụ đó cực kỳ chuẩn xác. Trong thực tế AI không cần một số lượng mẫu vô hạn đâu.
+Nó cần bao nhiêu?
+Nó chỉ cần một lượng đủ lớn, có thể là vài triệu mẫu. Và chạy mất vài giây trên máy tính là sai số đã nhỏ đến mức hoàn toàn vô hại rồi.
+Quả là một sự đánh đổi rực rỡ. Từ bỏ cái ảo tưởng về một sự hoàn hảo toán học không thể vươn tới để đổi lấy một độ chính xác tiệm cận hoàn hảo với chi phí thời gian rẻ hơn gấp ngàn lần.
+Quá hơi đúng không?
+Thật sự rất quấn hốt. Nhưng ai có vẻ vẫn chưa thể nghỉ ngơi được đâu. Dù thuật toán Monte Carlo lô có lấy mẫu giỏi đến đâu. đếm số liệu nhanh thế nào nó vẫn thường trực đối mặt với một cảm bẫy chết người.
+Chị đang nhắc đến danh giới đâ đúng không?
+Vâng. Một giới hạn chia cắt giữa những cỗ máy thống kê đơn thuần và một trí tuệ thực thụ. Đó là danh giới giữa tương quan và nhân quả.
+Correlation và causality.
+Đúng thế. Thuật toán lấy mẫu rất giỏi nhìn ra sự tương quan. Nó có thể quan sát và nói sự kiện A luôn đi kèm với sự kiện B. Kiểu như tiếng gà chống gáy mỗi buổi sáng luôn đi kèm với việc mặt trời mọc.
+Nhưng tương quan thì không bao giờ là nhân quả cả.
+Chuẩn luôn. Con gà không hề là mặt trời mọc. Cắt cổ con gà thì bình minh vẫn lên bình thường.
+Khái niệm này đưa chúng ta đến phần sâu sắc nhất của chương 13. Đấy. Mạng bas ở cái dạng nguyên thủy của nó thực ra chỉ biểu diễn sự phụ thuộc về mặt xác suất thôi.
+Anh giải thích rõ hơn được không?
+Chị hãy nhớ lại ví dụ về mũi tên lúc nãy. Về mặt toán học xác suất thuần túy, chị hoàn toàn có thể dùng định lý bas để đảo ngược các mũi tên lại và bảng phân phối kết quả cuối cùng hoàn toàn không thay đổi.
+Nghĩa là toán học không quan tâm đến chiều mũi tên. Đúng vậy, toán học thống kê không hề bận tâm đến tính bất đối xính nhân quả, nhưng vật lý học thì có và thực tại của chúng ta thì có.
+Cuốn sách có đưa ra một ví dụ rất trực quan để lột tả sự bất đối xứng này. Chuyện về khói và lửa.
+Khói và lửa. Chị phân tích thử xem.
+Về mặt tương quan thống kê quan sát được nhé. Cứ thấy khói là sẽ thấy lửa, mà thấy lửa là sẽ có khói. Hai biến số này luôn luôn khiêu vũ cùng nhau trên các bảng biểu.
+Luôn đi một cặp.
+Nhưng mỗi tên nhân quả chỉ có thể đi một chiều từ lửa sang khói thôi. Tại sao? Bởi vì hành động c thiện của chúng ta sẽ bóc trần sự thật.
+Can thiệp như thế nào?
+Nếu ta dùng bình cứu hỏa dập tắt ngọn lửa, khói sẽ từ từ tan biến hết. Kết quả thay đổi dựa trên nguyên nhân.
+Đúng.
+Nhưng ngược lại, nếu ta mang một cái quạt gió công suất thật lớn tới và thổi bay toàn bộ lớp khói mù mịt đi thì sao? Ngọn lửa bên dưới vẫn sẽ cháy rực rỡ, làm biến mất khói, không hề dập tắt được lửa.
+Từ khóa vĩ đại nhất chị vừa nhắc đến chính là can thiệp.
+Interventions.
+C thiệp. Tiến sĩ Jud Pearl, người đặt điền móng cho cuộc cách mạng nhân quả trong AI đã chỉ ra Một điều rất sâu sắc, nhìn ngắm thế giới là chưa đủ,
+phải hành động.
+Ông đã mở rộng mạng base thành mạng nhân quả Cal Networks bằng một công cụ toán học cực kỳ quyền lực gọi là toán tử do.
+Do calculus. Hệ thống này cho phép AI biểu diễn không chỉ những gì nó thấy mà cả những gì xảy ra khi nó trực tiếp hành động để thay đổi thế giới.
+Vậy rốt cuộc cái toán tử đu này hoạt động ra sao? Hãy lấy ví dụ về hệ thống phun nước tự động và bãi cỏ trong sách đi. Được thôi. Chi thử hình dung trong một ngày nhiều mây, hệ thống phun nước thường bị tắt và trời có thể mưa làm ớt cỏ.
+Lúc này này. Ai chỉ là một người quan sát thôi đúng không? Nếu nó nhìn ra ngoài cửa sổ và thấy vòi phun nước đang hoạt động, nó có thể suy luận lùi lại. Nó suy luận thế nào?
+Nó nghĩ là a, vòi phun đang bật, vậy có lẽ bầu trời đang quang đãng không có mây. Sự suy luận chẩn đoán này hoàn toàn hợp lý dựa trên xác suất lịch sử.
+Đúng vậy, đó là quan sát thủ động. Nhưng chuyện gì sẽ xảy ra nếu chính trị là người chủ động bước ra vườn, dùng tay bấm nút bật cái vòi phun nước lên?
+Đó là một sự can thiệp.
+Chính xác. Trong môn Ngữ của Toán Tử Doành động của chị được viết là do Sprinker equal true
+và khi hành động này xảy ra hệ thống sẽ làm gì?
+Một điều kỳ diệu về mặt toán học sẽ diễn ra trong não bộ của AI. Nó tự động cầm kéo và cắt đứt múi tên nối từ biến thời tiết đến biến vòi phun.
+Khoan, nó chủ động cắt đứt kết nối á, tại sao lại phải cắt?
+Bởi vì ngay tại thời điểm chị dùng tay bấn nút bật, trạng thái của cái vòi phun không còn tuân theo quy luật tự nhiên nữa rồi. Nó không còn quan tâm trời có mây hay không, nó chỉ phụ tổ vào cái bấm tay của chị.
+À, hiểu rồi.
+Và vì nó bị ép phải hoạt động. Toán tử roi cấm AI sử dụng sự kiện vòi phun đang bật để suy luận ngược lại về thời tiết.
+Lúc này AI sẽ hiểu là vòi phun bật vì có người ép nó bật. Điều này chẳng cung cấp cho to bất kỳ manh mối nào về việc trời có mây hay không cả.
+Tuyệt vời. Bằng cách cắt đất mũi tên đó, phương trình hệ thống đã hoàn toàn thay đổi. Nó cập nhật được tại dựa trên hành động can thiệp.
+Vậy rốt cuộc tất cả những điều này có ý nghĩa gì đối với tương lai của trí tuệ nhân tạo? Nếu chúng ta lùi lại để nhìn bức tranh toàn cảnh.
+Bức tranh toàn cảnh là gì?
+Là nếu không có tư duy nhân quả, không có toán đừ do để cắt đứt các mũi tên. AI mãi mãi bị mắc kẻ trong vai trò một khán giả thụ động. Nó chỉ ngồi trên khán đài ghi chép lại các con số thống kê và kết luận máy móc. Khi A xảy ra tôi thường thấy B.
+Một cỗ máy ghi chép thống kê không hơn không kém.
+Đúng. Nhưng khi AI nắm được khái niệm nhân quả, nó chính thức bước xuống sân khấu. Nó hiểu được hậu quả của hành động. Nó có thể hình dung được điều gì sẽ xảy ra trước khi nó thực sự hành động trong một thế giới đầy biến động.
+Chị tóm lược rất chính xác. Lý thuyết nhân quả của Juda Pro là nền tảng cốt lõi để AI có thể tự học cách trả lời các Câu hỏi phản hiện thực.
+Phản hiện thực tức là những câu hỏi kiểu nếu thì
+đúng thế. Đó là những câu hỏi vượt ngoài dữ liệu đã có. Kiểu như chuyện gì sẽ xảy ra nếu mình không rẽ trái mà lại rẽ phải? Hay là nếu bệnh nhân này không được tiêm phác đồ a liệu họ có gặp nguy hiểm không?
+Khả năng mô phỏng các kịch bản phản hiện thực này chính là điểm mấu chốt để AI có thể lập kế hoạch chiến lược và tự sửa lỗi.
+Và quan trọng nhất là đảm bảo sự an toàn. Chị nghĩ xem một hệ thống máy móc buộc phải hiểu dành giọt nguyên nhân và kết quả thì mới có thể được cấp quyền tự chủ chứ,
+tránh việc nó vô tình gây ra những chỗi thảm họa ngoài ý muốn.
+Chắc chắn rồi.
+Quả thực là một chuyến hành trình bùng nổ tư duy. Chúng ta đã đi một chặng đường khá dài đấy. Bắt đầu từ việc nhận diện sự không chắc chắn, hỗn mang của thực tại.
+Rồi học cách nén nó lại vào một tấm bản đồ sắc bén manh tên mạng Bos.
+Và khi việc tính toán trên bản đồ đó vấp phải bức tường vô tận của sự phức tạp cấp số nhân, chúng ta tìm ra con đường tắt thông minh bằng cách để thuật toán môn chê calo đi lang thang và lấy mẫu ngẫu nhiên.
+Cuối cùng chúng ta trao cho máy móc quyền lực để hiểu và can thiệp ở thế giới thông qua luật nhân quả.
+Những nền tảng từ cún Artificial Intelligence A Modern Approach chứng minh một điều AI không phải là một thứ phép thuật bí ẩn nào đó. Nó là một tập hợp các công cụ toán học và thống kê được cấu trúc một cách vô cùng đẹp đẽ để đối phó với thế giới thực.
+Trước khi khép lại, tôi muốn đưa ra một ý tưởng vô cùng thách thức mà cuốn sách có đề cập đến.
+Một ý tưởng thách thức. Mời. Anh
+Trong suốt lịch sử khoa học, các nhà thống kê luôn bám chặt vào một gió điều sắt đá. Đó là dữ liệu quan sát sắt thuần túy, chỉ chứng minh được sự tương quan.
+Đúng vậy, muốn chứng minh luật nhân quả, bạn bắt buộc phải có các thử nghiệm đối chứng, kiểu như những thí nghiệm lâm sàng, những phòng thí nghiệm vô trùng. Bạn không thể chỉ ngồi nhìn giữa liệu mà tìm ra nguyên nhân được.
+Thế nhưng công trình về nhân quả lại mở ra một tia sáng mang tính cách mạng trong một số điều kiện toán học phức tạp nhất định kết hợp với các đồ thị.
+Chuyện gì xảy ra?
+Cú chấn động đối với nền tảng thống kể cổ điện.
+Khám phá ra quy luật nhân quả vĩ đạn chỉ bằng cách quan sát thụ động dữ liệu khổng lồ sau, mọi người hãy thử tưởng tượng. Yêu đây
+sẽ rất điên rồ đấy.
+Chuyện gì sẽ xảy ra vào một ngày không xa khi một hệ thống AI siêu việt chỉ cần âm thầm thu thập hàng tỷ điểm dữ liệu hỗn loạn trên internet từ hành vi điêu dùng, biến độ khí hậu cho đến các thị trường tài chính.
+Tất cả chỉ là dữ liệu thôi.
+Và rồi bằng cách nhìn xuyên qua những nhiễu loạn khổng lồ đó, giống như việc nhìn thấy những bánh răng tàng hình đang vận hành chiếc đồng hồ của vũ trụ, hệ thống đó tự động vẽ ra được những định luật nhân quả chi phối vạn vật mà chính con người chúng ta chưa từng chạm tới.
+Bà nó làm điều đó mà không cần chúng ta phải hướng dẫn một thí nghiệm nào.
+Xuồng thấu thị đó. sẽ đưa nhân loại chúng ta tiến xa tới mức nào hay nó sẽ thay đổi vị thế của chúng ta ra sao trước máy móc. Đó là một câu hỏi mở, sâu sắc và đầy sức nặng để lại sau cuộc thảo luận chuyên sâu ngày hôm nay.
+Một viễn cảnh đáng để suy ngẫm.
+Rất cảm ơn mọi người đã đồng hành trong chuyến lặm sâu khám phá những chân trời mới của Thế giới trí tuệ nhân tạo này. Xin chào và hẹn gặp lại.
