@@ -1,0 +1,94 @@
+Thường thì khi người ta nhắc đến trí tuệ nhân tạo, hình ảnh hiện lên luôn là một sự hoàn hảo, kiểu như một ván cờ vua vậy. Các vuông đen trắng được vạch ra rành mạch, luật chơi cố định, mọi thứ đều có thể nhìn thấy được trên mặt bàn.
+Đúng rồi, đó là một môi trường tuyến tính, nơi mà mọi dữ liệu đều phơi bảy và máy tính chỉ việc tính toán hàng triệu nước đi một cách mượt mà để giành chiến thắng.
+Ừ, nhưng mà hãy tưởng tượng chúng ta đang chơi cửa vua nhưng trong tình trạng bị bịt mắt. Không những thế, bàn cờ lại còn đang đặt trên một con tàu trồng chành giữa cần báo. Và thỉnh thoảng có một thế lực vô hình nào đó lẻn vào và di chuyển các quân cờ một cách ngẫu nhiên nữa.
+Chuẩn luôn. Lúc này thì việc lập kế hoạch từ đầu đến cuối là hoàn toàn bất khả thi. Mọi thứ trở thành một mớ hỗn độn thực sự.
+Và đó chính xác là cách thế giới thực vận hành. Một môi trường đầy dãy sự mù mờ, không chắc chắn, không thể quan sát toàn bộ và liên tục thay đổi.
+Đó cũng là bối cảnh cho chủ đề của chúng ta hôm nay. Chào mừng mọi người đến với cuộc đào sâu tìm hiểu vào một trong những tài liệu kinh điển nhất của ngành công nghệ, đó là cuốn sách Artificial Intelligence. A modern Approach ấn bản thứ tư của Stuart Russell và Peter Norvic.
+Một cuốn sách gối đầu giường của bất kỳ ai học ai
+chính xác. Cụ thể thì hôm nay chúng ta sẽ tập trung vào chương 4 Tìm kiếm trong môi trường phức tạp. Nhiệm vụ của chúng ta là giải mã cách may móc điều hướng khi bị mua thông tin, khi sản nhà trơn trượt hoặc khi môi trường liên tục thay đổi.
+Điều hấp dẫn ở đây là khi chuyển từ môi trường hoàn hảo sang môi trường hỗn loạn, AI phải thay đổi hoàn toàn về mặt tư duy.
+Đổi tư duy như thế nào nhỉ?
+Ờ thì trong các hệ thống đơn giản, bài toán thường là tìm ra một con đường dẫn đến đích. Ví dụ như tìm đường ngắn nhất trên bản đồ. Nhưng trong vô số bài toán thực tế, con đường đi đến đích không hề quan trọng.
+Tức là quá trình không quan trọng bằng kết quả.
+Đúng vậy. Hãy nghĩ đến việc thiết kế một mạch điện tử với hàng triệu linh kiện hay lập lịch trình ca làm việc cho hàng vạn nhân sự trong một nhà máy. Chẳng ai quan tâm đến việc AI đã lắp linh kiện nào trước hay xếp lịch cho nhân viên nào đầu tiên cả.
+Miễn là mạch điện hoạt động tốt và không ai bị xếp chủng ca là được.
+Chuẩn luôn. Đây là bước ngoặc từ tư duy lên kế hoạch từng bước sang tư duy tối ưu hóa cục bộ. hay thuật ngữ chuyên môn gọi là local search.
+Vậy để bắt đầu tối ưu hóa cục bộ thì AI cần làm gì đầu tiên? Tôi thấy cuốn sách có mô tạo một chiến lực cơ bản nhất gọi là thuật toán leo đổi. Cái tên này gợi lên một hình ảnh rất thú vị.
+À vâng. Hill cling sách ví nó giống như một người cố gắng leo lên đỉnh Everest nhưng lại bị mù phương hướng cho một màn sương mù dày đặc
+và mắc thêm chứng mất trí nhớ nữa chứ.
+Phải một sự kết hợp rất đúng bản chất. Ai không có bộ nhớ về những nơi nó đã đi qua và tầm nhìn của nó chỉ giới hạn được các vị trí ngay sát cạnh mình. Cơ chế hoạt động rất bản năng. Nó nhìn các lựa chọn xung quanh. Nếu thấy bước tiếp theo cao hơn,
+tức là mang lại kết quả tốt hơn trạng thái hiện tại phải không?
+Đúng thế. Thì nó sẽ bước tới. Cứ thế lặp lại cho đến khi không còn bước nào cao hơn nữa. Giống như bài toàn tám quân hậu mà Sách đề cập.
+Ồ, nhiệm vụ là đặt tám quân hậu trên bàn cờ sao cho chúng ăn nhau. Thuột toán này sẽ ném ngẫu nhiên tám quân hậu lên bàn cờ để chúng tấn công nhau loạn xạ. Rồi nó thử di chuyển một quân. Nếu vị trí mới làm giảm số lượng quân hậu đang tấn công nhau, nó coi đó là một bước đi lên đồi.
+Nghe thì có vẻ rất hợp lý và đi thẳng vào vấn đề đúng không? Nó liên tục cải thiện tình hình nhưng vấn đề nằm ở chính cái góc nhìn hạn hẹp của nó.
+Được rồi, hãy cùng mổ sẻ vấn đề này. Cách làm này làm Tư nhớ đến việc đi tìm quán ăn ngon nhất thành phố, nhưng bạn lại quá lười biếng và chỉ hỏi những người hàng xóm ngay cạnh nhà mình. Bạn hỏi người bên trái, họ chỉ cho một quán,
+xong rồi đến đó lại hỏi tiếp những người quanh quán đó.
+Chính xác, bạn sẽ dễ dàng tìm được quán ngon nhất trong cái khu phố đó, nhưng rủi ro là bạn sẽ bỏ lỡ hoàn toàn một nhà hàng năm sao ở quận khác. Đơn giản vì không có con đường nào mà các quán ăn cứ ngon dần lấy một cách liên tục cả.
+Phép so sánh rất sát với thực tế toán học đấy. Thuật toán leo đồi mắc phải ba cạm bẫy lớn. Thứ nhất chính là ví dụ quán ăn của anh gọi là cực đại cục bộ.
+Một cái đỉnh ảo phải không?
+Đúng. Ai ai leo lên đó nhìn xung quanh thấy mọi hướng đều đi xuống. Thế là nó dựng lại. Nó đinh ninh rằng mình đã ở trên đỉnh thế giới nhưng thực chất chỉ đang ở đỉnh của một ngọn đồ nhỏ xíu.
+Vậy là nó bị kẹt chỉ vì không chịu chấp nhận việc tình hình phải trở nên tệ đi một chút trước khi có thể tốt hơn.
+Chuẩn luôn. Cạm bẫy thứ hai là các cao nguyên. Hãy hình dung một khu vực bằng phẳng khổng lồ. Ai nhìn quanh và thấy mọi hướng đều có giá trị bằng nhau.
+Không lên cũng không xuống. Thế là nó đi lạc vô định à?
+Vâng. Nó mất phương hướng hoàn toàn. Và sách có đưa ra con số thực tế ở bài toán tám quân hậu. Nếu dùng thoạt toán leo đồi thuần túy, tỉ lệ bị kẹt lên tới 86%.
+Khoan đã, 86% á tỉ lệ thất bại như vậy là quá cao cho một hệ thống AI.
+Rất cao. Nhưng các nhà khoa học có một thủ thuật nhỏ đó là cho phép AI đi ngang trên các cao nguyên. Nếu không thấy đường lên, nó được phép đi x các vị trí có độ cao tương đương tối đa 100 bước.
+Vậy kết quả có khá hơn không?
+Khá hơn rất nhiều. Tỉ lệ giải quyết thành công tăng vọt từ 14% lên tận 94%.
+Wow, một con số ăn tiếc. Nhưng mà này giải pháp đi ngang cơ bản vẫn là tư duy tham làm. Nó thà đi ngang mãi chứ nhất quyết không chịu đi lùi. Để thoát khỏi một đỉnh núi ảo, cách duy nhất là phải chấp nhận đi xuống dốc băng qua thung lũng.
+Đó là lúc AI cần đến sự hỗn loạn có chủ đích. Cuốn sách giới thiệu một thuật toán cực kỳ thú vị mang tên Luyện kim mô phỏng tức là simulated unneiling.
+Điểm thực sự thú vị nằm ở đây. Nhưng đợi đã, đưa những bước đi ngẫu nhiên, mù quáng vào một hệ thống máy tính á, chẳng phải việc bắt nó đi xuống dốc là lãng phí tài nguyên sao?
+Không hề lãng phíu. Hãy nhìn vào cái tên luyện kim. Khi rèn một khối kim loại, nếu anh nung nóng rồi làm nguội nó quá nhanh, các nguyên tử sẽ bị khóa chặt ở những vị trí lộn xộn,
+tạo ra cấu trúc giòn và dễ gãy phải không?
+Đúng vậy. Trạng thái giòn đó chính là cực đại cục bộ trong AI. Để tránh điều đó, thợ rèn phải nung nóng và làm ngội. kim loại một cách từ từ.
+A, tôi hiểu rồi. Quá trình hại nhiệt chậm rãi cung cấp cho các nguyên tử năng lượng để thỉnh thoảng nhảy ra khỏi vị trí hiện tại, kể cả khi vị trí mới có vẻ kém ổn định hơn.
+Chính xác. Trong AI, lúc đầu nhiệt độ được đặt ở mức cao, thuật toán thỉnh thoảng sẽ tự đổ xúc sắc. Nó vui vẻ chấp nhận một bước đi xuống dốc để văng ra khỏi cái đỉnh ảo đang mắc kẹt.
+Và khi nhiệt độ giảm dần thì sao?
+Sự ngẫu nhiên ít đi, nó bắt đầu hành xử giống thuật toán leo đổi thuần túy, chỉ tập trung đi lên đỉnh thực. sự thôi.
+Việc thỉnh thoảng đi lùi một cách có tính toán lại giúp chúng ta tiến xa hơn rất hay. Nhưng thay vì một con đường, sách còn nhắc đến tìm kiếm trùng cục bộ, sử dụng nhiều con đường cùng lúc.
+Local beam search, nó dùng một số lượng cây luồng tìm kiếm song song, nhưng nó không phải là chạy ngẫu nhiên nhiều lần độc lập đâu nhé.
+Tức là chúng có liên kết với nhau à?
+Chắc chắn rồi. Các luồng tìm kiếm chia hẻ thông tin cho nhau. Nó giống như việc một luồng reo lên lại đây, cỏ ở đây xanh hơn này.
+Kiểu như có một luồng tìm thấy khu vực tiềm năng. và hệ thống sẽ dồn tài nguyên nhân bản các luồng khác tới khu vực đó.
+Hoàn toàn chính xác. Và sự giao tiếp này dẫn chúng ta đến một bước tiến hóa cao hơn từ vật lý sang sinh học. Đó là thuật toàn di truyền.
+Genetic algorithms tức là mô phỏng lại sự tiến hóa. Chúng ta có một quần thể các giải pháp có hàm thích nghi để chấm điểm và rồi chúng lay ghép với nhau.
+Thêm một chút đột biến ngẫu nhiên nữa để duy trì sự đào dạng sinh học. Sách dùng chuỗi tám chữ số để đại diện cho tám quân hậu. Sự lái ghép giúp giữ lại các khối gen tốt.
+Đợi chút chỗ này tôi thấy hơi lấn cấn. Giả sử tôi có hai giải pháp đều rất tốt, nhưng chúng giải quyết bài toán theo hai hướng hoàn toàn trái ngược nhau.
+Ý anh là nếu lai ghép chúng lại thì sao?
+Đúng thế. Việc lai ghép trúng bằng cách cắt đôi rồi dán lại chẳng phải sẽ tạo ra một quái vật vô dụng sao? Nó giống như việc tôi trộn một nửa công thức bánh phô mai với một nửa công thức bún bò vậy.
+Một ví dụ rất tượng hình. Tôi đồng tính với điểm này. Sách cũng chỉ rõ ràng rằng thuật toán di truyền chỉ hoạt động tốt nhất khi các khối gen tức là các schema, tương ứng với các phần có ý nghĩa độc lập.
+Giống như các bộ phận của một chiếc.
+Chính xác như bộ phận phản xạo và bộ phận thu sóng. Chúng ta có thể lấy bộ phản xạ tốt của thiết kế này ghép với bộ thu sóng tốt của thiết kế kia mà không làm họng cấu trúc tổng thể.
+Hợp lý.
+Nếu chúng ta liên kết điều này với bức trang toàn cảnh, sách có nhắc đến hiệu ứng bwin. Sự tiến hóa có vẻ mù quáng nhưng khả năng học hỏi của cá thể trong vòng đời thực chất làm phẳng bề mặt tiến hóa.
+Tức là việc học hỏi cục bộ giúp các đặc điểm hữu ích dễ dàng được truyền lại cho thế hệ sau hơn.
+Đúng vậy. Nó đẩy nhanh tốc độ tìm ra giải pháp tối tu một cách đáng kinh ngạc.
+Nhờ có khối gen và tối yêu hóa song song, quá trình được tăng tốc.
+Nhưng nãy giờ từ bàn cờ vua nến chuỗi ren, mọi thứ đều nằm trong một lưới ô vuông danh mạch.
+Không gian rời rạc.
+Ừ. Nhưng thế giới thực thì lại là không gian liên tục.
+Đúng rồi. Ai làm gì khi không gian là những điểm tọa độ liên tục? Ví dụ như bài toán đặt ba sân bay ở Romania mà sách nhắc đến.
+Khi đó AI không thể đếm từng bước rời dạc được nữa. Nó dùng giải tích và gradient, tức là độ dốc toán học.
+Thay vì chia bản đồ thành các ô vuông. Nó tính toán hướng dốc xuống nhanh nhất.
+Chuẩn luôn. AI trượt mượt mà theo độ dốc đó cho đến khi chạm đáy của thung lũng tối ưu.
+Thật vi diệu.
+Nhưng còn sự bất định thì sao? Ví dụ kinh điển trong sách là chiếc máy hút bụi. Sẽ ra sao nếu sàn nhà trơn trượt, robot ra lệnh tiến nhưng bánh xe lại trượt và nó đứng yên? Hoặc tệ hơn là môi trường không cả biến, nó hoàn toàn bị mù.
+Làm sao nó biết mình ở đâu mà lập kế hoạch?
+Để giải quyết việc bịt mắt này, chuyên gia AI dùng một khái niệm cực kỳ cốt lõi đó là trạng thái niềm tin hay belief states.
+Trạng thái niềm tin. Tức là tập hợp các trạng thái vật lý mà AI nghĩ mình có thể đang ở trong đó.
+Chính xác. Kể cả khi AI không nhìn thấy gì, mọi hành động của nó đều nhằm mục đích thu hẹp dần trạng thái niềm tin. Ví dụ, nó cứ di chuyển sang phải cho đến khi đũng tường.
+Ồ, vậy là dù ban đầu nó ở đâu, sau hành động đó nó chắc chắn biết mình đang ở sát bức tường bên phải.
+Đúng vậy. Từ đó, nó dùng cây NDR để lập kế hoạch dự phòng. Kiểu như các mạnh đầy if 10 else. Nếu thấy bụi thì hút, nếu rẽ trái bị kẹt thì lui lại.
+Và trong môi trường hoàn toàn vô danh, nó phải dùng tìm kiếm trực tuyến. vừa đi khám phá, vừa vẽ bản đồ và phải tìm cách thoát khỏi ngõ cụt bằng cách lùi lại thể xác vật lý của mình.
+Vừa hành động để sinh tồn, vừa quản lý không gian tìm kiếm.
+Điều này đặt ra một câu hỏi quan trọng. Việc quản lý trạng thái niềm tin chính là cốt lõi của mọi hệ thống thông minh hiện nay phải không? Từ xe tự lái đến robot hút bụ.
+Chắc chắn rồi. Nó giúp máy móc tồn tại được trong sự hỗn loạn của thế giới thực.
+Vậy tất cả những điều này có ý nghĩa gì đối với thính giả của chúng ta? Chúng ta đã đi từ việc leo núi mù quáng đến nung chảy kim loại, lai tạo gen sinh học. và lập kế hoạch dự phòng.
+Bài học lớn nhất là ai không bị quá tải bởi thông tin. Nó biết cách thu gọn không gian tìm kiếm, biết lúc nào cần thăm dò diện rộng bằng cách đột biến và lúc nào cần tập trung khai thác cuộc bộ.
+Một bài học tuyệt vời cho việc ra quyết định của con người giữa kỷ nguyên bùng nộ thông tin này. Chúng ta không cần một kế hoạch hoàn hảo từ đầu, chỉ cần liên tục cải thiện trạng thái hiện tại.
+Ừ. Và tôi muốn để lại một suy nghĩ cuối cùng cho mọi người. Nếu những thuật toán ư việt nhất của AI cần sự ngẫu nhiên, sự đột biến và thậm chí chấp nhận những bước đi lùi tồi tệ để tìm ra giải pháp tối ưu nhất
+thì sao nhỉ?
+Thì phải chăng những sai lầm, những sự kiện ngẫu nhiên nằm ngoài tầm kiểm soát trong cuộc sống của chúng ta không phải là bước lùi
+Wow.
+Mà đó chính là cơ chế tối ưu hóa hoàn hảo nhất của tự nhiên, giúp chúng ta không bị kẹt mãi ở một đỉnh núi ảo. Mọi người hãy tự suy ngẫm về thuật toán của chính cuộc đời mình nhé.
+Một thông điểm kết thúc không thể tuyệt vời hơn. Cảm ơn mọi người đã đồng hành cùng cuộc thảo luận chuyên sâu hôm nay và hẹn gặp lại trong những chủ đề tiếp theo.

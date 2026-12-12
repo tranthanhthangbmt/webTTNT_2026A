@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Chương 08: Logic Bậc nhất &amp; Tri thức AI — Audio & Slide Player</title>
+  <style>
+    :root {
+      --bar-bg: rgba(15, 23, 42, 0.88);
+      --bar-fg: #ffffff;
+      --accent: #3b82f6;
+      --ok: #16a34a;
+      --panel-bg: rgba(15, 23, 42, 0.96);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; background: #000; overflow: hidden; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #fff;
+      user-select: none;
+    }
+
+    .player-container {
+      width: 100vw;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background: #000;
+    }
+
+    .player-container.pseudo-fullscreen {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      width: 100%;
+      height: 100%;
+      background: #000;
+    }
+
+    .player-container.force-landscape {
+      position: fixed;
+      top: 0;
+      left: 100vw;
+      width: 100vh;
+      height: 100vw;
+      z-index: 99999;
+      background: #000;
+      transform-origin: top left;
+      transform: rotate(90deg);
+      overflow: hidden;
+    }
+
+    /* Top Topic HUD */
+    .top-hud {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 10px 14px;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.78), transparent);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      z-index: 15;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .player-container.inactive .top-hud {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .scene-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #f8fafc;
+      max-width: 75vw;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .scene-badge {
+      background: var(--accent);
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .hud-actions {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .hud-btn {
+      background: rgba(15, 23, 42, 0.78);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 18px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: background 0.2s;
+    }
+    .hud-btn:hover, .hud-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Slide Viewport */
+    .slide-viewer {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .slide-viewer.scroll-mode {
+      overflow-y: auto;
+      display: block;
+    }
+    .slide-viewer img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: opacity 0.22s ease;
+    }
+    .slide-viewer.scroll-mode img {
+      height: auto;
+      object-fit: initial;
+    }
+
+    /* Big Center Play Button (when paused initially) */
+    .center-play-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: rgba(0, 0, 0, 0.36);
+      z-index: 12;
+      cursor: pointer;
+      transition: opacity 0.25s;
+    }
+    .center-play-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .center-play-circle {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: rgba(22, 163, 74, 0.94);
+      color: #fff;
+      border: 3px solid rgba(255, 255, 255, 0.85);
+      font-size: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+      padding-left: 4px;
+    }
+    .center-play-label {
+      background: rgba(15, 23, 42, 0.85);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+
+    /* Subtitles / Captions */
+    .caption-box {
+      position: absolute;
+      left: 50%;
+      bottom: 92px;
+      transform: translateX(-50%);
+      max-width: min(880px, 92vw);
+      background: rgba(15, 23, 42, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(6px);
+      color: #f8fafc;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 15px;
+      line-height: 1.45;
+      text-align: center;
+      z-index: 14;
+      pointer-events: none;
+      transition: bottom 0.3s ease, opacity 0.2s ease;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+    }
+    .player-container.inactive .caption-box {
+      bottom: 22px;
+    }
+    .caption-box.hidden {
+      opacity: 0;
+      display: none;
+    }
+
+    /* Bottom Control Bar */
+    .bottom-bar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 12px 14px calc(10px + env(safe-area-inset-bottom));
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.55) 65%, transparent);
+      transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+      color: var(--bar-fg);
+      z-index: 16;
+    }
+    .player-container.inactive .bottom-bar {
+      transform: translateY(100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .timeline-container {
+      width: 100%;
+      margin-bottom: 8px;
+      position: relative;
+    }
+    .seek-tooltip {
+      position: absolute;
+      bottom: 34px;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      pointer-events: none;
+      display: none;
+      z-index: 20;
+    }
+    .progress-bar-wrapper {
+      position: relative;
+      background: rgba(255, 255, 255, 0.28);
+      border-radius: 6px;
+      height: 8px;
+      cursor: pointer;
+      transition: height 0.15s;
+    }
+    .progress-bar-wrapper:hover { height: 11px; }
+    .progress-bar {
+      background: var(--accent);
+      width: 0%;
+      height: 100%;
+      border-radius: 6px;
+      position: relative;
+      pointer-events: none;
+    }
+    .progress-thumb {
+      position: absolute;
+      right: -6px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+    }
+    .chapter-tick {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: rgba(255, 255, 255, 0.65);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .time-display {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      margin-top: 5px;
+      color: #e2e8f0;
+      text-shadow: 0 1px 2px #000;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+    }
+    .controls button {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s, transform 0.1s;
+    }
+    .controls button:hover:not(:disabled) { background: rgba(255, 255, 255, 0.24); }
+    .controls button:disabled { opacity: 0.35; cursor: not-allowed; }
+    .controls button.pill-btn {
+      width: auto;
+      border-radius: 18px;
+      padding: 0 11px;
+      font-size: 12px;
+      font-weight: 700;
+      height: 34px;
+    }
+    .controls button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    #play-pause-btn {
+      background: var(--ok);
+      border-color: transparent;
+      width: 46px;
+      height: 46px;
+      font-size: 20px;
+    }
+    #play-pause-btn:hover { background: #15803d; }
+
+    .slide-counter {
+      min-width: 110px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    /* Drawer: Mục lục Slide & Transcript */
+    .drawer {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(390px, 92vw);
+      background: var(--panel-bg);
+      border-left: 1px solid rgba(255, 255, 255, 0.15);
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.28s ease;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-header {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .drawer-tabs {
+      display: flex;
+      gap: 6px;
+    }
+    .drawer-tab {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #cbd5e1;
+      padding: 5px 11px;
+      border-radius: 16px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .drawer-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .drawer-close {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+      user-select: text;
+    }
+    .list-item {
+      padding: 9px 11px;
+      border-radius: 8px;
+      margin-bottom: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .list-item:hover { background: rgba(255, 255, 255, 0.11); }
+    .list-item.active {
+      background: rgba(59, 130, 246, 0.22);
+      border-color: var(--accent);
+    }
+    .item-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #93c5fd;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .item-text {
+      font-size: 13px;
+      color: #e2e8f0;
+      line-height: 1.4;
+    }
+
+    /* Optional Sync Editor (?edit=1) */
+    .editor-bar {
+      display: none;
+      background: #1e293b;
+      border-top: 1px solid #334155;
+      padding: 8px 12px;
+      font-size: 12px;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      z-index: 25;
+    }
+    .editor-bar.visible { display: flex; }
+    .editor-bar input, .editor-bar button {
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+    }
+    .editor-bar input {
+      background: #0f172a;
+      color: #fff;
+      width: 66px;
+    }
+    .editor-bar button {
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      font-weight: 700;
+    }
+
+    @media (max-width: 768px) {
+      .caption-box {
+        font-size: 13px;
+        bottom: 84px;
+        padding: 6px 11px;
+      }
+      .controls { gap: 4px; }
+      .controls button { width: 34px; height: 34px; font-size: 14px; }
+      #play-pause-btn { width: 40px; height: 40px; font-size: 18px; }
+      .slide-counter { min-width: 82px; font-size: 11.5px; }
+      .scene-pill { font-size: 11.5px; max-width: 58vw; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="player-container" class="player-container">
+    <!-- Top HUD -->
+    <div class="top-hud">
+      <div class="scene-pill" title="Chủ đề đang phát">
+        <span id="hud-slide-badge" class="scene-badge">Slide 15</span>
+        <span id="hud-scene-title">Chương 08: Logic Bậc nhất &amp; Tri thức AI</span>
+      </div>
+      <div class="hud-actions">
+        <button id="drawer-toggle-btn" class="hud-btn" title="Mở Mục lục & Kịch bản">📑 Mục lục / Script</button>
+      </div>
+    </div>
+
+    <!-- Slide Display -->
+    <div id="slide-viewer" class="slide-viewer" tabindex="0">
+      <img id="slide-image" src="images/slide-15.png" alt="Slide bài giảng Chương 08" />
+      <div id="center-play-overlay" class="center-play-overlay">
+        <div class="center-play-circle">▶</div>
+        <div class="center-play-label">Bấm để phát Audio &amp; Đồng bộ Slide (23:20)</div>
+      </div>
+    </div>
+
+    <!-- Synchronized Subtitle -->
+    <div id="caption-box" class="caption-box"></div>
+
+    <!-- Bottom Controls -->
+    <div class="bottom-bar">
+      <div class="timeline-container">
+        <div id="seek-tooltip" class="seek-tooltip">00:00</div>
+        <div id="progress-bar-wrapper" class="progress-bar-wrapper">
+          <div id="progress-bar" class="progress-bar">
+            <div class="progress-thumb"></div>
+          </div>
+        </div>
+        <div class="time-display">
+          <span id="current-time">00:00</span>
+          <span id="total-duration">23:20</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="prev-btn" title="Phân đoạn Slide trước (←)">⏪</button>
+        <button id="play-pause-btn" title="Phát / Tạm dừng (Space)">▶️</button>
+        <div id="slide-counter" class="slide-counter">Cảnh 1 / 1</div>
+        <button id="next-btn" title="Phân đoạn Slide tiếp (→)">⏩</button>
+        <button id="speed-btn" class="pill-btn" title="Tốc độ phát">1.0x</button>
+        <button id="cc-btn" class="pill-btn active" title="Bật/Tắt phụ đề">CC</button>
+        <button id="scale-btn" title="Chế độ vừa khung / cuộn">⛶</button>
+        <button id="fullscreen-btn" title="Toàn màn hình">🖼️</button>
+      </div>
+    </div>
+
+    <!-- Optional Sync Editor (?edit=1) -->
+    <div id="editor-bar" class="editor-bar">
+      <span>🛠️ Sync Editor:</span>
+      <label>Slide #: <input id="ed-slide-num" type="number" min="1" max="50" value="15" /></label>
+      <label>Tiêu đề: <input id="ed-title" type="text" style="width: 170px;" placeholder="Tên phân đoạn..." /></label>
+      <button id="ed-mark-btn" type="button">+ Gắn Slide tại giây hiện tại</button>
+      <button id="ed-export-btn" type="button" style="background: #16a34a;">⬇️ Tải timeline_data.js</button>
+    </div>
+
+    <!-- Sidebar Drawer -->
+    <aside id="drawer" class="drawer" aria-label="Mục lục Slide và Kịch bản">
+      <div class="drawer-header">
+        <div class="drawer-tabs">
+          <button class="drawer-tab active" data-tab="scenes">📑 Mục lục Slide</button>
+          <button class="drawer-tab" data-tab="captions" id="drawer-cap-tab">💬 Kịch bản (183)</button>
+        </div>
+        <button id="drawer-close-btn" class="drawer-close" title="Đóng">✕</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+
+    <audio id="lecture-audio" preload="metadata"></audio>
+  </div>
+
+  <script src="timeline_data.js"></script>
+  <script>
+    (function () {
+      const data = window.TIMELINE_DATA || {
+        audio: "Ai_Ch_08_Logic_bậc_nhất_và_tri_thức_AI.mp3",
+        totalSlides: 50,
+        scenes: [{ start: 0, end: 1401, slide: 15, title: "Chương 08: Logic Bậc nhất & Tri thức AI" }],
+        captions: []
+      };
+
+      const playerContainer = document.getElementById('player-container');
+      const slideViewer = document.getElementById('slide-viewer');
+      const slideImage = document.getElementById('slide-image');
+      const centerPlayOverlay = document.getElementById('center-play-overlay');
+      const audio = document.getElementById('lecture-audio');
+      const captionBox = document.getElementById('caption-box');
+      const hudSlideBadge = document.getElementById('hud-slide-badge');
+      const hudSceneTitle = document.getElementById('hud-scene-title');
+
+      const progressWrap = document.getElementById('progress-bar-wrapper');
+      const progressBar = document.getElementById('progress-bar');
+      const seekTooltip = document.getElementById('seek-tooltip');
+      const currentTimeEl = document.getElementById('current-time');
+      const totalDurationEl = document.getElementById('total-duration');
+
+      const playPauseBtn = document.getElementById('play-pause-btn');
+      const prevBtn = document.getElementById('prev-btn');
+      const nextBtn = document.getElementById('next-btn');
+      const slideCounter = document.getElementById('slide-counter');
+      const speedBtn = document.getElementById('speed-btn');
+      const ccBtn = document.getElementById('cc-btn');
+      const scaleBtn = document.getElementById('scale-btn');
+      const fullscreenBtn = document.getElementById('fullscreen-btn');
+
+      const drawer = document.getElementById('drawer');
+      const drawerToggleBtn = document.getElementById('drawer-toggle-btn');
+      const drawerCloseBtn = document.getElementById('drawer-close-btn');
+      const drawerBody = document.getElementById('drawer-body');
+      const drawerTabs = document.querySelectorAll('.drawer-tab');
+      const drawerCapTab = document.getElementById('drawer-cap-tab');
+
+      if (drawerCapTab && Array.isArray(data.captions)) {
+        drawerCapTab.textContent = `💬 Kịch bản (${data.captions.length})`;
+      }
+
+      const editorBar = document.getElementById('editor-bar');
+      const isEditMode = new URLSearchParams(window.location.search).get('edit') === '1';
+      if (isEditMode) editorBar.classList.add('visible');
+
+      const imgCache = new Set();
+      let activeSceneIdx = -1;
+      let activeCaptionIdx = -1;
+      let activeSlideDisplayed = -1;
+      let captionsEnabled = true;
+      let activeDrawerTab = 'scenes';
+      const speeds = [1.0, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+
+      audio.src = encodeURI(data.audio);
+
+      function formatTime(sec) {
+        if (!isFinite(sec) || sec < 0) return '00:00';
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      }
+
+      function preloadSlide(slideNum) {
+        if (!slideNum || imgCache.has(slideNum)) return;
+        imgCache.add(slideNum);
+        const img = new Image();
+        img.src = `images/slide-${slideNum}.png`;
+      }
+
+      function findIndexByTime(arr, t) {
+        if (!arr || !arr.length) return -1;
+        let lo = 0, hi = arr.length - 1, ans = 0;
+        while (lo <= hi) {
+          const mid = (lo + hi) >> 1;
+          if (arr[mid].start <= t) {
+            ans = mid;
+            lo = mid + 1;
+          } else {
+            hi = mid - 1;
+          }
+        }
+        return ans;
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function setSlideImage(slideNum) {
+        if (slideNum === activeSlideDisplayed) return;
+        activeSlideDisplayed = slideNum;
+        slideImage.style.opacity = '0.35';
+        const nextSrc = `images/slide-${slideNum}.png`;
+        const tmp = new Image();
+        tmp.onload = () => {
+          if (activeSlideDisplayed !== slideNum) return;
+          slideImage.src = nextSrc;
+          slideImage.style.opacity = '1';
+        };
+        tmp.onerror = () => {
+          if (activeSlideDisplayed !== slideNum) return;
+          slideImage.src = nextSrc;
+          slideImage.style.opacity = '1';
+        };
+        tmp.src = nextSrc;
+      }
+
+      function syncByTime(t) {
+        const scenes = data.scenes || [];
+        const captions = data.captions || [];
+
+        const sIdx = findIndexByTime(scenes, t);
+        if (sIdx !== -1 && sIdx !== activeSceneIdx) {
+          activeSceneIdx = sIdx;
+          const sc = scenes[sIdx];
+          setSlideImage(sc.slide);
+          hudSlideBadge.textContent = `Slide ${sc.slide}`;
+          hudSceneTitle.textContent = sc.title || `Slide ${sc.slide}`;
+          slideCounter.textContent = `Cảnh ${sIdx + 1} / ${scenes.length}`;
+          prevBtn.disabled = sIdx <= 0;
+          nextBtn.disabled = sIdx >= scenes.length - 1;
+
+          for (let k = 1; k <= 3; k++) {
+            if (scenes[sIdx + k]) preloadSlide(scenes[sIdx + k].slide);
+          }
+          highlightDrawerItem('scene', sIdx);
+        }
+
+        const cIdx = findIndexByTime(captions, t);
+        if (cIdx !== -1 && cIdx !== activeCaptionIdx) {
+          activeCaptionIdx = cIdx;
+          const cap = captions[cIdx];
+          captionBox.textContent = cap ? cap.text : '';
+          highlightDrawerItem('caption', cIdx);
+        }
+        captionBox.classList.toggle('hidden', !captionsEnabled || !captionBox.textContent);
+      }
+
+      function renderChapterTicks() {
+        progressWrap.querySelectorAll('.chapter-tick').forEach(el => el.remove());
+        const dur = audio.duration || data.duration || 0;
+        if (dur <= 0) return;
+        (data.scenes || []).forEach((sc, idx) => {
+          if (idx === 0) return;
+          const tick = document.createElement('div');
+          tick.className = 'chapter-tick';
+          tick.style.left = `${(sc.start / dur) * 100}%`;
+          progressWrap.appendChild(tick);
+        });
+      }
+
+      function renderDrawer() {
+        drawerBody.innerHTML = '';
+        if (activeDrawerTab === 'scenes') {
+          (data.scenes || []).forEach((sc, idx) => {
+            const div = document.createElement('div');
+            div.className = 'list-item' + (idx === activeSceneIdx ? ' active' : '');
+            div.dataset.kind = 'scene';
+            div.dataset.idx = idx;
+            div.innerHTML = `
+              <div class="item-meta">
+                <span>Slide ${sc.slide}</span>
+                <span>${formatTime(sc.start)}</span>
+              </div>
+              <div class="item-text">${escapeHtml(sc.title || '')}</div>
+            `;
+            div.onclick = () => seekTo(sc.start + 0.05, true);
+            drawerBody.appendChild(div);
+          });
+        } else {
+          (data.captions || []).forEach((cap, idx) => {
+            const div = document.createElement('div');
+            div.className = 'list-item' + (idx === activeCaptionIdx ? ' active' : '');
+            div.dataset.kind = 'caption';
+            div.dataset.idx = idx;
+            div.innerHTML = `
+              <div class="item-meta">
+                <span>Câu #${idx + 1} • Slide ${cap.slide || '?'}</span>
+                <span>${formatTime(cap.start)}</span>
+              </div>
+              <div class="item-text">${escapeHtml(cap.text)}</div>
+            `;
+            div.onclick = () => seekTo(cap.start + 0.05, true);
+            drawerBody.appendChild(div);
+          });
+        }
+      }
+
+      function highlightDrawerItem(kind, idx) {
+        if ((kind === 'scene' && activeDrawerTab !== 'scenes') ||
+            (kind === 'caption' && activeDrawerTab !== 'captions')) {
+          return;
+        }
+        drawerBody.querySelectorAll('.list-item.active').forEach(el => el.classList.remove('active'));
+        const target = drawerBody.querySelector(`.list-item[data-kind="${kind}"][data-idx="${idx}"]`);
+        if (target) {
+          target.classList.add('active');
+          if (drawer.classList.contains('open')) {
+            target.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          }
+        }
+      }
+
+      function seekTo(sec, autoPlay = false) {
+        const dur = audio.duration || data.duration || 0;
+        if (dur > 0) {
+          audio.currentTime = Math.max(0, Math.min(dur - 0.1, sec));
+          syncByTime(audio.currentTime);
+        }
+        if (autoPlay && audio.paused) {
+          audio.play().catch(() => {});
+        }
+      }
+
+      function togglePlay() {
+        if (audio.paused) audio.play().catch(() => {});
+        else audio.pause();
+      }
+
+      // Events
+      centerPlayOverlay.addEventListener('click', togglePlay);
+      playPauseBtn.addEventListener('click', togglePlay);
+
+      audio.addEventListener('play', () => {
+        playPauseBtn.textContent = '⏸️';
+        centerPlayOverlay.classList.add('hidden');
+        showControlsAndResetTimer();
+      });
+
+      audio.addEventListener('pause', () => {
+        playPauseBtn.textContent = '▶️';
+        clearTimeout(inactivityTimer);
+        playerContainer.classList.remove('inactive');
+      });
+
+      audio.addEventListener('loadedmetadata', () => {
+        totalDurationEl.textContent = formatTime(audio.duration);
+        renderChapterTicks();
+        syncByTime(audio.currentTime || 0);
+      });
+
+      audio.addEventListener('timeupdate', () => {
+        const dur = audio.duration || data.duration || 0;
+        const t = audio.currentTime || 0;
+        if (dur > 0) {
+          progressBar.style.width = `${(t / dur) * 100}%`;
+          currentTimeEl.textContent = formatTime(t);
+        }
+        syncByTime(t);
+      });
+
+      // Timeline scrub + tooltip
+      function getRatioFromEvent(ev) {
+        const rect = progressWrap.getBoundingClientRect();
+        const clientX = ev.touches ? ev.touches[0].clientX : ev.clientX;
+        return Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+      }
+
+      progressWrap.addEventListener('mousemove', (ev) => {
+        const dur = audio.duration || data.duration || 0;
+        if (dur <= 0) return;
+        const ratio = getRatioFromEvent(ev);
+        const t = ratio * dur;
+        const sIdx = findIndexByTime(data.scenes, t);
+        const sc = (data.scenes || [])[sIdx];
+        seekTooltip.style.left = `${ratio * 100}%`;
+        seekTooltip.textContent = sc ? `${formatTime(t)} • Slide ${sc.slide}` : formatTime(t);
+        seekTooltip.style.display = 'block';
+      });
+      progressWrap.addEventListener('mouseleave', () => {
+        seekTooltip.style.display = 'none';
+      });
+      progressWrap.addEventListener('click', (ev) => {
+        const dur = audio.duration || data.duration || 0;
+        if (dur <= 0) return;
+        seekTo(getRatioFromEvent(ev) * dur, false);
+      });
+
+      prevBtn.addEventListener('click', () => {
+        if (activeSceneIdx > 0) seekTo(data.scenes[activeSceneIdx - 1].start + 0.05, false);
+      });
+      nextBtn.addEventListener('click', () => {
+        if (activeSceneIdx < (data.scenes || []).length - 1) seekTo(data.scenes[activeSceneIdx + 1].start + 0.05, false);
+      });
+
+      speedBtn.addEventListener('click', () => {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        const rate = speeds[speedIdx];
+        audio.playbackRate = rate;
+        speedBtn.textContent = `${rate}x`;
+      });
+
+      ccBtn.addEventListener('click', () => {
+        captionsEnabled = !captionsEnabled;
+        ccBtn.classList.toggle('active', captionsEnabled);
+        captionBox.classList.toggle('hidden', !captionsEnabled || !captionBox.textContent);
+      });
+
+      scaleBtn.addEventListener('click', () => {
+        const isScroll = slideViewer.classList.toggle('scroll-mode');
+        scaleBtn.textContent = isScroll ? '↕️' : '⛶';
+      });
+
+      function toggleFullscreen() {
+        const isPseudo = playerContainer.classList.contains('pseudo-fullscreen');
+        const isNative = !!document.fullscreenElement;
+        if (!isNative && !isPseudo) {
+          document.documentElement.requestFullscreen()
+            .then(() => {
+              if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {});
+            })
+            .catch(() => {
+              playerContainer.classList.add('pseudo-fullscreen');
+              fullscreenBtn.textContent = '✕';
+            });
+        } else {
+          if (isNative) document.exitFullscreen().catch(() => {});
+          playerContainer.classList.remove('pseudo-fullscreen');
+          fullscreenBtn.textContent = '🖼️';
+          if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock();
+        }
+      }
+      fullscreenBtn.addEventListener('click', toggleFullscreen);
+      document.addEventListener('fullscreenchange', () => {
+        if (!document.fullscreenElement) {
+          playerContainer.classList.remove('pseudo-fullscreen');
+          fullscreenBtn.textContent = '🖼️';
+        } else {
+          fullscreenBtn.textContent = '✕';
+        }
+      });
+
+      drawerToggleBtn.addEventListener('click', () => {
+        drawer.classList.toggle('open');
+        if (drawer.classList.contains('open')) {
+          renderDrawer();
+          highlightDrawerItem(activeDrawerTab === 'scenes' ? 'scene' : 'caption',
+                              activeDrawerTab === 'scenes' ? activeSceneIdx : activeCaptionIdx);
+        }
+      });
+      drawerCloseBtn.addEventListener('click', () => drawer.classList.remove('open'));
+      drawerTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          drawerTabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          activeDrawerTab = tab.dataset.tab;
+          renderDrawer();
+        });
+      });
+
+      // Keyboard shortcuts
+      document.addEventListener('keydown', (e) => {
+        if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+        if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
+        else if (e.code === 'ArrowLeft') prevBtn.click();
+        else if (e.code === 'ArrowRight') nextBtn.click();
+        else if (e.key.toLowerCase() === 'c') ccBtn.click();
+      });
+
+      // Auto-hide controls after 3s during playback
+      let inactivityTimer;
+      function showControlsAndResetTimer() {
+        playerContainer.classList.remove('inactive');
+        clearTimeout(inactivityTimer);
+        if (!audio.paused && !drawer.classList.contains('open')) {
+          inactivityTimer = setTimeout(() => {
+            if (!audio.paused) playerContainer.classList.add('inactive');
+          }, 3000);
+        }
+      }
+      playerContainer.addEventListener('mousemove', showControlsAndResetTimer);
+      playerContainer.addEventListener('touchstart', showControlsAndResetTimer);
+      playerContainer.addEventListener('click', showControlsAndResetTimer);
+
+      // Sync Editor Mode (?edit=1)
+      if (isEditMode) {
+        document.getElementById('ed-mark-btn').addEventListener('click', () => {
+          const t = Number((audio.currentTime || 0).toFixed(2));
+          const slide = parseInt(document.getElementById('ed-slide-num').value, 10) || 1;
+          const title = document.getElementById('ed-title').value.trim() || `Slide ${slide}`;
+          data.scenes.push({ start: t, end: t + 10, slide, title });
+          data.scenes.sort((a, b) => a.start - b.start);
+          for (let i = 0; i < data.scenes.length; i++) {
+            data.scenes[i].end = (i + 1 < data.scenes.length) ? data.scenes[i + 1].start : (audio.duration || 1400.35);
+          }
+          activeSceneIdx = -1;
+          syncByTime(t);
+          renderChapterTicks();
+          renderDrawer();
+        });
+        document.getElementById('ed-export-btn').addEventListener('click', () => {
+          const blob = new Blob([`window.TIMELINE_DATA = ${JSON.stringify(data, null, 2)};\n`], { type: 'application/javascript' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = 'timeline_data.js';
+          a.click();
+        });
+      }
+
+      // Mobile forced landscape
+      function checkOrientation() {
+        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        if (isMobile && window.innerHeight > window.innerWidth) {
+          playerContainer.classList.add('force-landscape');
+        } else {
+          playerContainer.classList.remove('force-landscape');
+        }
+      }
+      window.addEventListener('resize', checkOrientation);
+      window.addEventListener('orientationchange', checkOrientation);
+
+      // Init
+      checkOrientation();
+      totalDurationEl.textContent = formatTime(data.duration || 1400.35);
+      renderChapterTicks();
+      renderDrawer();
+      syncByTime(0);
+    })();
+  </script>
+</body>
+
+</html>

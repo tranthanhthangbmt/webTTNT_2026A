@@ -1,0 +1,143 @@
+Tưởng tượng một chút nhé, chiếc điện thoại trên tay vừa sập nguồn đen ngỏm.
+Ờ, một trải nghiệm toát mồ hôi hột đấy chứ?
+Chắc chắn rồi. Và chúng ta đang đứng giữa ngã tư của một thành phố hoàn toàn xa lạ ở một quốc gia khác. Xung quanh toàn những biển báo ngôn ngữ không thể đọc hiểu.
+Tôi nghĩ cảm giác lúc đó là một sự hoảng loạn nhẹ bắt đầu dâng lên. Tâm trí con người luôn khao khát một tầm nhìn bao quát, kiểu như một thứ gì đó để bấu víu ý.
+Đúng. Đúng. Khi thiếu thông tin, chúng ta thưởng mất phương hướng. Chúng ta bắt đầu dễ bừa vào các con phố với hy vọng mong manh là bằng một phếp màu nào đó mình sẽ đi ngang qua khách sạn.
+Nói chung là một sự hỗn loạn thuần túy vì khi đó chúng ta hành động dựa trên bản năng nhiều hơn là logic.
+Nhưng điều đó làm tôi suy nghĩ. Đối với một cỗ máy, một hệ thống trí tuệ nhân tạo thì sao?
+À, một góc nhìn khá hay.
+Cảm giác lạc lối của nó trông như thế nào nhỉ? Nó không có cảm xúc để hoảng loạn. Nhưng làm thế nào nó có thể tự định vị giữa vô vàn ngã rẽ mà không có con người ngồi gõ từng dòng lệnh.
+Đó chính là trọng tâm của buổi phân tích chuyên sâu ngày hôm nay của chúng ta.
+Chào mừng mọi người. Hôm nay chúng ta sẽ cùng nhau bóc tách một trong những nền tảng kinh điển nhất của khóa học máy tính. Nguồn tài liệu là cuốn sách Artificial Intelligence, A Modern Approach, phiên bản thứ tư của Stuart Russell và Peter Norvick.
+Cụ thể thì chúng ta sẽ đào sâu vào chương 3. Giải quyết vấn đề bằng phương pháp tìm kiếm. Đây thực sự là một chương sách mang tiếng bản lề đấy.
+Nó đánh dấu bước chuyển mình quan trọng của AI đúng không?
+Chính xác. Từ việc chỉ là những thuật toán phản xạ đơn giản, kiểu thấy A thì làm B. AI bắt đầu biết suy nghĩ, biết lên kịch bản và lập kế hoách cho tương lai
+để tìm ra giải pháp xuất sắc nhất.
+Một hành trình rất đáng mong ch Ok, chúng ta cùng mổ sẻ vấn đề này nhé. Trước khi cỗ máy có thể xách baô lên và đi tìm đường, nó cần phải biết nó đang giải quyết cái gì đã.
+Tài liệu gọi bước đầu tiên này là định hình vấn đề.
+Đúng vậy. Cuốn sách đưa ra một khái niệm là tác tử hay Asian giải quyết vấn đề bằng biểu diễn nguyên tử.
+Biểu diễn nguyên tử? Nghe hơi học thuật nhỉ?
+Thật sự thì lần đầu đọc đến cụm từ đó tôi thấy nó hơi đao táo búa lớn, nghe như chúng ta đang học vật lý lượng tử vậy.
+Giới học thuật đôi khi hay làm phức tạp hóa ngôn tử. Nhưng cốt lõi của nó lại cực kỳ đơn giản.
+Nó có nghĩa là AI quay mỗi trạng thái của thế giới như một khối hộp đen nguyên khối đúng không?
+Chuẩn luôn. Một khối không thể chê cắt. Cỗ máy không thèm quan tâm bên trong khối hộp đó có những thành phần phức tạp nào.
+Nó chỉ cần biết là tôi đang ở trạng thái này và tôi có thể nhảy sang trạng thái kia.
+Đúng thế. Cuốn sách có lấy một ví dụ rất kinh điển để minh họa, đó là bài toán tìm đường ở đất nước Romania.
+À giả sử AI của chúng ta đang ở thành phố Arat và muốn lái xe đến đích là thủ đô Bucarest.
+Nếu chúng ta là người chuẩn bị cho chuyến đi này, Chúng ta sẽ phải lo nghĩ đủ thứ.
+Ờ kiểu như thời tiết hôm nay thế nào, chiếc xe có đủ xăng không?
+Hay thậm chí là dọc đường có quán cà phê nào ngon không?
+Nhưng với AI để giải quyết bài toàn tìm đường ngắn nhất, nó vứt bỏ toàn bộ những thứ đó.
+Hoàn toàn vứt bỏ. Nó gọt dũa thế giới thực, chỉ còn lại những thành phố như những dấu chấm và những con đường là các đường kẻ nối liền chúng.
+Sự gọt dũa đó là bắt buộc đúng không?
+Chính xác. Nếu chúng ta cố nhồi nhét sự phức tạp vô tận của thế giới thực vào một phương trình, hệ thống sẽ quá tải và sập nguồn ngay lập tức.
+Bằng cách chiều đương hóa. Ai tạo ra một không gian trạng thái giống như một sân chơi màu phỏng bên trong bộ nhớ của nó vậy.
+Nhờ có sân chơi này, thuật toán có thể nhắm mắt lại và tua nhanh các kịch bản trong đầu nó.
+Kiểu như nếu đi từ Aras qua CB thì mất bao nhiêu dặm, từ CB rẽ trái thì sao? Nó trải nghiệm các lựa chọn trước khi thực sự hành động.
+Rất hình tượng. Vậy nếu đã nhắm mắt, cỗ máy sẽ bước đi như thế nào trong cái sân chơi đó?
+Cách ngây ngô nhất là nó cứ thử bước tất cả các hướng xung quanh từng bước một. Và đó là lúc chúng ta bước vào vương quốc. của tìm kiếm mù hay Uninformed Search.
+Tìm kiếm mù cái tên nói lên tất cả.
+Đọc phần này, tôi cảm giác thuật toán hoàn toàn không có một manh mối nào về việc nó đan cách đích Bucarest bao xa,
+hoàn toàn phớt lờ vị trí của đích đến. Nó chỉ dựa vào cấu trúc của bản đồ để xem đâu là ngã rẽ tiếp theo thôi.
+Mục tiêu có thể ở ngay sau lưng nó hoặc cách 500 dặm. Nó không hề hay biết cho đến khi mũi nó thực sự chạm vào vạch đích.
+Cuốn sách phân tích rất kỹ hai chiến lược kinh điển của nhóm này. Đó là tìm kiếm theo chiều rộng BF S và tìm kiếm theo chiều sâu DFS.
+Lấy anh chàng BFS tìm kiếm theo chiều rộng ra làm ví dụ đi. Cách nó hoạt động giống như chúng ta ném một hòn đá xuống mặt hổ.
+Các gợn sóng cứ thế lan tỏa đều ra mọi hướng.
+Đang ở Aras, nó sẽ cử người đi thám thính tất cả các thành phố cách đó đúng một trạm dựng. Không thấy Busest, ok, nó lại bắt tất cả các thành phố đó cử người đi thắm thính tiếp.
+Cứ thế mở rộng ra các mức độ xa hơn. Rõ ràng ưu điểm là nó sẽ luôn quét qua mục tiêu ở khoảng cách ngắn nhất trước tiên.
+Nhưng mà cái giá phải trả thì trả tài liệu được ra một con số khiến tôi đứng hình.
+Chỉ với một bàn cờ lưới 10 x 10 ô vuông thôi, số lượng đường đi dài chín bước mà thuật toán phải nhớ lên tới gần 100 triệu.
+Wow, 100 triệu đẩy đã. Điều này giống hệt như việc tôi mở 1000 tab trom trên máy tính của một lúc vậy.
+Ra máy tính bốc khói, màn hình đóng băng luôn.
+Đó có phải là lý do BFS không khả thi trong thực tế không?
+Hoàn toàn đúng. Đó là hiện tượng bùng nổ tổ hợp. BFS có một căn bệnh chết người là nó quá cầu toàn.
+Nó bắt buộc phải ghi nhớ tất cả các trạng thái, tất cả các nhánh mà nó đã đi qua để biết đường mà mở rộng tiếp.
+Khi số bước tăng lên chỉ một chút, lượng giam cần thiết để lưu trữ tăng theo cấp số nhân, vượt xa khả năng của bất kỳ siêu máy tính nào.
+Vậy nên giới khoa học máy tính mới nảy ra ý tưởng về DFS tìm kiếm theo chiều sông.
+Thay vì lan tỏa gợn sóng, DFS giống như một mũi khoan vậy.
+Nó cắm đầu cấm cổ đi sâu mãi vào một nhánh duy nhất, rẽ trái rồi lại rẽ trái cho đến khi đâm sầm vào ngõ cột thì mới lùi lại.
+Đúng lạy, lùi lại một bước để thưởng ngã rẽ khác.
+Nhưng khoan đã, chỗ này làm tôi thấy cấn cấn. Chẳng phải AI được tạo ra để tìm giải pháp tốt nhất sao?
+À theo lý thuyết là vậy,
+một tuật toán như DFS có thể tìm ra một con đường ngoằn nghèo gắm chụp lần đường chim bay. Và tệ hơn là nó có thể kẹt cho một vòng lặp đi vòng quanh một cái hồ mãi mãi.
+Nếu bạn đồ có vòng tròn thì nó kẹt thật.
+Tại sao lại thiết kế ra một cỗ máy dễ lạc lối và mù quáng như vậy?
+Điều thú vị ở đây là chúng ta phải đối mặt với một thực tế tàn khốc của phần cứng vật lý. DFS có thể ngốc nghếch về mặt định hướng nhưng nó lại là một thiên tài về mặt tiết kiệm bộ nhớ.
+Thiên tài tiết kiệm bộ nhớ và cứ thế men theo đó mà đi
+chuẩn. Họ có thể đi một quãng đường cực kỳ vòng vèo, mất hàng giơ đồng mồ, nhưng họ không cần giấy bút để ghi nhớ bất cứ thứ gì ngoài cái trục đường họ đang đứng.
+À DFS giải quyết bài toán tài nguyên. Đối khi có một câu trả lời khả thi dù không hoàn hảo vẫn tốt hơn là hệ thống sập nguồn.
+Một sự đánh đổi kinh điển trong khoa học máy tính.
+Nhưng rõ ràng chúng ta không lập trình ra những hệ thống AI trị giá hàng triệu đô chỉ để nó sờ tường như người mù.
+Chắc chắn rồi. Nó phải thông minh hơn thế. Và đây là bước ngoặt của chương 3. Khái niệm tìm Kiếm có thông tin hay inform search.
+Ai không còn bịt mắt nữa. Nó được trao một chiếc la bản. Tại liệu gọi chiếc la bản này là hàm huristic. Ký hiệu là Henner.
+Hàm huristic chính là linh hồn của trí tuệ nhân tạo cổ điển. Nó không mang lại bản đồ kho báo hoàn chỉnh nhưng nó cung cấp một trực giác.
+Một sự phỏng đoán có cơ sở. Ai giờ đã có khả năng ước tính là từ chỗ này đến đích còn bao xa.
+Quay lại bản đồ đi từ AT đến Borest. Cuốn sách dùng một hàm huristic cực kỳ dễ hiểu. Đó là khoảng cách đường chim bay.
+Ký hiệu là HSLD,
+nghĩa là bất chấc việc đồi núi hay sông nòi ngáng đường, AI luôn biết một đường thẳng tưởng tượng nối đến đích dài bao nhiêu.
+Có la bàn trong tay, AI thử nghiệm chiến lược Greedy Best First Search, tức là tìm kiếm tham lam.
+Nó nhìn vào các ngã rẽ trước mặt, hỏi chiếc la bàn xem ngã rẽ nào có khoảng cách đường chim bay gần đích nhất và lao ngay vào đó.
+Và phần này mới thực sự thú vị đây.
+Đúng thế. Khi áp dụng thuật toán tham lam này, nó lại chọn đường đi qua CB. rồi đâm đầu vào thành phố Fagarus. Quả là tổn quãng đường thực tế phải lái xe xa hơn tới 32 dặm so với con đường tối ưu đi vòng qua Pitestti. Tại sao vậy? Rõ ràng nó có định hướng, có thông tin, tại sao lại cứng đầu đâm vào một lộ trình tốn kém hơn.
+Khá chối chiêu nhỉ?
+Chẳng khác nào tôi bị lừa bởi mấy cái biển báo đường tắt trên núi, đâm vào đó rồi phát hiện ra đường toàn ổ voi.
+Nếu chúng ta nhìn rộng ra bức tranh toàn cảnh một chút thì Long Sam thường làm mở mắt.
+Thuật toán tham lam bị mù quáng bởi khao khát tiếp cận mục tiêu thật nhanh. À
+đúng vậy. Nó Nó chỉ quan tâm đến một biến số duy nhất đó là tương lai. Nó luôn hỏi bước tiếp theo nào trông có vẻ kéo tôi gần đích nhất.
+Giống như việc mình băng quả rừng để đến ngọn núi phía xa, thấy một con đường mòn đâm thẳng tắp thì lao vào.
+Nhưng lại không tính được thẳng đó dẫn thẳng vào một đầm lầy hiểm trở. Trong khi đi đường vòng một chút lại có đường nhựa phẳng ly.
+Thuật toán tham lam thất bại vì nó phớt lở những chi phí thực tế đã tích lũy ở sau lưng nó. Nó là một kẻ sống hoàn toàn vì tương lai ảo tưởng.
+Chà, một đúc kết rất chính xác. Nó se LGN tức là chi phí trong quá khứ chỉ quan tâm đến HN là tương lai.
+Và chính từ việc nhận ra lỗ hỏng chết người này, khoa học máy tính đã sản sinh ra một kiệt tác ngôi sau sáng nhất của cuốn sách
+thuật toán định hình lại toàn bộ hệ thống dẫn đường. Đó là thuật toán A sao AO giải quyết sự thiển cận của gã tham lam kia bằng một cách tiếp cận kết hợp. Nó theo dõi hai chiếc la bàn cùng một lúc.
+Thay vì chỉ nhìn về phía trước, nó cộng cả hai thứ lại. Chi phí ước tính cho toàn bộ chuyến đi gọi là FN.
+Bằng chi phí thực tế từ vạch xuất phát là GN cộng với ước tính đến đích là HN
+một sự tổng hòa hoàn hảo. A sao không thiển cận như tìm kiếm tham lam cũng không đâm quằng bụi rậm như BFS hay DFS.
+Bằng thách theo dõi tổng chi phí dự kiến từ đầu đến cuối. Nó tạo ra một cơ chế tự kiểm tra chéo liên tục.
+Hãy nhìn cách AO xử lý bản đồ Romania. Nó khởi hành từ Aras ngó qua nhánh Fagaras vì đường chim bay rất ngắn.
+Nhưng khi tính toán tổng chi phí cả quá khúng và tương lai, bảng đồng hồ FNA Tột ngột nhảy vọt lên con số 450 dặm.
+Ngay lập tức A Sào giật mình. Nó khựng lại
+nó nhận ra. Khoan đã, nếu đi theo nhánh qua Pest, dù đường chim bay xa hơn nhưng tổng chi phí lúc này mới là 417 dặm.
+Thế là lập tức AO quay xe, nó đóng băng nhánh Faras lại, lùi về và khám phá nhánh Peter Se.
+Và quả nhiên, con đường qua Pestti dẫn đến đích với tổng chi phí chỉ 418 dặm, con số tối ừ tuyệt đối.
+Việc nhận ra nhánh 450 dặm đắt đỏ hơn và đóng băng nó lại dẫn đến một khái niệm kỳ diệu. Tài liệu gọi là cắt tỉa hay pruning.
+Thảo có tổng FN lớn hơn con số đó, nó vung kéo các tiện. ngay
+nó không thèm đi thử, không tốn thêm một ram nào để mở rộng nhánh đó.
+Tại sao phải cất công đi thử một con đường mà toán học đã chỉ ra là chắc chắn tốn kém hơn?
+Vậy tất cả những điều này thực chất có ý nghĩa gì? Toán học ở đây đóng vai trổ như một lời tiên chi.
+Lời tiên chi có cơ sở.
+Nó không cần trải nghiệm thất bại mới biết là ngõ cụt. Nó chứng minh được sự đắt đỏ từ trước khi đặt chân đến. Thật đáng kinh ngạc.
+Nhưng cuốn sách có lưu ý một điều kiện tiên quyết cực kỳ nghiêm ngặt đấy.
+Để A Sao không vung kéo cắt nhầm con đường tốt nhất thì hàm Huris phải có
+tính chấp nhận được.
+Đúng. Admissible huristic tức là hàm này phải luôn mang một tinh thần là quan thái quá. Là quan thái quá. Nó không bao giờ được đánh giá quá cao chi phí thực tế đúng không?
+Điều này đặt ra một câu hỏi rất quan trọng. Tại sao lại phải lạc quan? Lấy lại ví dụ đường chim bay.
+Đường thẳng nối hai điểm trên không trung luôn là đường ngắn nhất. Khi lái xe dưới đất phải vòng vèo nên quãng đường thực tế luôn lớn hơn hoặc bằng khoảng cách chim bay.
+Vì thế đường chim bay là một ước tính lạc quan hoàn hảo. Nó hứa hẹn một chi phí thấp hơn Thực tế.
+Để làm rõ hơn, cuốn sách đưa ra bài toán 8 ô vuông puzzle. Trượt các mảnh ghép để sắp xếp thứ tự.
+Các nhà khoa học dùng khoảng cách Manhat Toan làm la bàn. Họ đếm số bước dịch chuyển của mỗi mảnh ghép về đích nhưng giả vờ như các mảnh khác không tồn tại.
+Tức là cho chúng bi xuyên qua nhau như bóng ma. Rõ ràng thực tế các mảnh ghép sẽ ngáng đường nhau chợt vất vả hơn nhiều.
+Bằng cách phớt lờ vật cản. Khoảng cách Manhattan luôn đưa ra số bước ít hơn thực tế lại là một sự lạc quan.
+Nhưng tại sao sự lạc quan này lại bảo vệ thuật toán khỏi việc chọn sai đướng?
+Hãy tưởng t A đang vẽ ra những đường đồng mức giống như trên bản đồ địa hình.
+Thay vì vẽ độ cao ngọn núi, nó vẽ các vòng tròn biểu thị tổng chi phí, mở rộng dần từ điểm xuất phát 300, 400 rồi 418.
+Vì Huristic luôn đánh giá thấp chi phí nên các vòng tròn này đảm bảo bao chọn mọi khả năng một cách an toàn.
+Khi Aar chạm vạch đích gọn trong vòng tròn 418, nó biết chắc chắn mọi con đường bên ngoài đều cao hơn.
+Không thể bỏ sót con đường lén lút nào rẻ hơn vì sự lạc quan đã ép mọi tiềm năng xuất hiện bên trong vòng tròn rồi.
+Wow! Vậy là tất cả kết nối lại với nhau. Việc AI giải quyết vấn đề thực chất là quá trình tìm kiếm.
+Từ những gã thựa mò cầy bừa nhắm mắt, BFSDS bị đè bẹp bởi phần cứng
+đến việc tiêm sự khao khát bằng Huristic, tạo ra thuật toán tham lam đâm đầu vào đầm lầy.
+Và cuối cùng, AI đời kết hợp bài học quá khứ với tầm nhìn lạc quan về tương lai để tìm con đường hoàn hảo.
+Những nguyên lý này là trái tim của hệ thống định vị xe hơi hay cách robot dọn dẹp di chuyển đúng không?
+Không chỉ nằm trên giấy, nó ứng dụng khắp mọi nơi.
+Nhưng trước khi khép lại có một tư duy thế này nếu được cấp hàm huristic AI sẽ luôn tìm ra cách hoàn hảo nhất để đạt mục tiêu.
+Một người thi hành mệnh lệnh không có tỷ vết.
+Nhưng quyến sắc có nhắc đến vấn đề căn chỉnh giá trị. Truyền thuyết vua Midas tối ưu hóa việc biến mọi thứ thành vàng nhưng lại hủy hoại thức ăn và người thân.
+Hệ thống đạt mục tiêu tuyệt đối nhưng phá hủy thế giới thực. Nếu ta lập trình một AI quyền năng và giao cho nó một mục tiêu có lỗ hỏng giá trị nhân loại thì sao?
+Nó sẽ không biết nói khoan đã mà dùng sức mạnh tính toán lao thẳng tới mục tiêu đó gạt phăng mọi thứ.
+Thực sự là một góc nhìn khiến chúng ta nổi ra gả.
+Ngồi trên xe tự lái có thuật toán vĩ đại nhất, lỡ nhập nhầm tọa độ vách đá, nó sẽ chọn đường tiết kiệm xăng nhất để lao xuống vực.
+Công cụ càng mạnh thì rủi ro càng lớn.
+Lần tới thấy AI giải bài toán kỳ diệu, đừng chỉ hỏi làm sao nó tìm đường nhanh thế mà hỏi chúng ta đã giao cho nó mục tiêu gì?
+Một câu hỏi rất đáng để mang theo.
+Cảm ơn mọi người đã đồng hành cùng buổi phân tích chuyên sâu hôm nay. Hãy tiếp tục tò mò và đặt câu hỏi nhé. Hẹn gặp lại.

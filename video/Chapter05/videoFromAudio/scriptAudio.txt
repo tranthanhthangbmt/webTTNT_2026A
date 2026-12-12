@@ -1,0 +1,143 @@
+Xin chào quý thính giả. Chào mừng các bạn đến với một chuyến lặn sâu vào tài liệu hoàn toàn mới. Nhiệm vụ của chúng ta hôm nay thực sự rất đặc biệt.
+Đúng vậy, một chủ đề cực kỳ thú vị đấy.
+Chắc chắn rồi. Suốt nhiều thập kỷ qua, kiểu chúng ta luôn hình dung trí tuệ nhân tạo là một cái siêu máy tính bí ẩn nào đó. Kiểu nó nuốt chọn dữ liệu khổng lồ rồi nhổ ra một câu trả lời hoàn hảo bằng một phép màu nào đó.
+Một sự hiểu lầm rất phổ biến.
+Những sự thật thì trong những ngày đầu AI giống hệt một kẻ biện mắt đi trong mê cung. Ý tôi là Nó cứ mò mẫm thử từng con đường, đập đầu vào tưởng rồi mới chịu lùi lại để thử đường khác.
+Một quá trình thử sai mù quáng vô cùng cổng kềnh và ờ thực sự rất tốn kém.
+Đúng. Và hôm nay chúng ta sẽ cùng giải mã cách AI tháo chiếc khăn bịt mắt đó ra để xem làm thế nào nó có thể nhìn vào cấu trúc của mê cùng, suy luận sắc bến y như con người và loại bỏ ngay những con đường dẫn đến ngõ cụt mà không cần phải cất công buốc vào.
+Và hành trình mổ sẻ tài liệu hôm nay của chúng ta sẽ dựa trên một tượng đài thực sự trong ngành khoa học máy tính.
+Chỉ đang nói đến cuốn sách của Russell và Norck phải không?
+Chính xác. Cuốn sách kinh điển Artificial Intelligence a Modern Approach ấn bản lần thứ tư của Stuart Russell và Peter Norvig. Cụ thể thì mọi sự tập trung của chúng ta sẽ dồn vào cốt lõi của chương 5.
+Nơi phân tích sâu về bài toán thỏa mãn giảng buộc.
+Đúng rồi. Hay giới học thuật còn gọi tắt là CSP. Đây chính là điểm bùng nổ đánh dấu sự chuyển mình từ chỗ mò mẫm sang suy luận có hệ thống của máy móc.
+Hứa hẹn sẽ rất thú vị đấy. Tôi tin chắc rằng sau buổi thảo luận này, quý thính giả sẽ nhìn nhận các trò chơi như Sudoku hay thậm chí là việc sắp xếp lịch trình làm việc dưới một lăng kính hoàn toàn khác.
+Một lăng kính của những hệ thống AI hàng đầu thế giới.
+Chuẩn luôn. Vậy hãy bắt đầu ngay thôi. Phá vỡ cái hộp đèn mà chúng ta vừa nhắc tới. Khái niệm bài toán thỏa mãn rang buộc CSP rốt cuộc được định nghĩa như thế nào?
+Ờ để hiểu CSP chúng ta phải thấu hiểu sự thay đổi góc nhìn căn bản của trí tuệ nhân tạo. Trước đây ấy. AI nhìn một bài toán dưới dạng các trạng thái nguyên tử không thể chia cắt.
+Nghĩa là sao nhỉ? Trạng thái nguyên tử á?
+Kiểu như việc quan sát một chiếc ô tô từ xa, bạn chỉ thấy nó là một khối sắt duy nhất di chuyển trên đường thôi. Không thấy động cơ, không thấy vô lăng. Đó chính là cách tiếp cận hộp đen.
+À hiểu.
+Nhưng CSP thì khác. Nó mang theo một chiếc bố tạ vô hình đập vỡ chiếc hộp đen đó ra. Nó chia nhỏ bài toán thành một biểu diễn có cấu trúc cực kỳ giành mạch gồm ba yếu tố cốt lõi.
+Ba yếu tố đó là gì?
+Đó là biến miền giá trị. và rang buộc. Lời giải của bài toán chỉ được hệ thống chấp nhận khi tất cả các biến đều được gán một giá trị hợp lệ sao cho tuyệt đối không có bất kỳ ràng buộc nào bị vi phạm.
+Ok, hãy cùng phân tích điều này để xem nó hoạt động ra sao trong thực tế nhé. Ý tôi là nó giống như việc sắp xếp chỗ gồi cho một bữa tiệc tối vô cùng căng khẳng vậy.
+Một sự so sánh rất hay
+đúng không? Trong trường hợp này, biến chính là những chiếc ghế chống quanh bàn ăn. Miền giá trị là danh sách khách mời có thể được xếp vào những chiếc ghế đó.
+Còn rằng buộc thì sao?
+Phần đau đầu nhất chính là giảng buộc. Kiểu như khách A từ chối ngồi cạnh khách B vì họ vừa cãi nhau hoặc khách C bị dị ứng đậu phộng nên tuyệt đối không thể ngồi cái ghế gần cửa bếp.
+Rất chính xác, bữa tiệc chỉ thành công khi mọi người đều yên vị mà không có ly rượu nào bị hất vào mặt nhau.
+Chuẩn luôn. Vậy trong tài liệu thì sao?
+Trong cuốn sách Roser và Norrick đưa ra một ví dụ kinh điển trong toán học để minh họa cấu trúc này. Đó là bài toán tô màu bản đồ nữ Úc.
+A bài toán tô màu bản đồ nghe có vẻ quen thuộc
+nhưng ai ai không nhìn bản đồ như cách con người nhìn vào cách đường biên. dưới trên giấy đầu nó mã hóa toàn bộ bản đồ thành một cấu trúc toán học gọi là đồ thị.
+Khoan đá. Ý của đồ thị ở đây là kiểu giống như bản đồ các trạm tàu điện ngầm phải không? Nơi mỗi nhà ga là một điểm và các đường ray nối trúng lại với nhau.
+Hoàn toàn chính xác. AI coi bảy vùng lĩnh thổ của nước Úc bao gồm Tây Úc, Bắc Úc, Nam Úc, Queensland, New South Wales, Victoria và Tasmania là bảy nút hay bảy biến trên đồ thịt.
+Và miền giá trị sẽ là gì?
+Miền giá trị trong mỗi biến là ba màu: Đỏ, xanh lá và xanh dương. Và phần quan trọng nhất, các đường biên giới giáp danh giữa hai vùng lãnh thổ chính là các cạnh nối các nút lại với nhau. Đại diện cho ràng buộc.
+Ràng buộc ở đây là hai vùng kề nhau không được cùng màu. Đúng chưa?
+Đúng vậy. Hai nút được nối với nhau tuyệt đối không được phép có cùng một màu. Ví dụ trên đồ thị nút Tây Úc và nút Nam Úc có một cạnh nối nhau. Nếu Tây Úc mang giá trị đỏ thì Nam Úc bắt buộc phải lấy giá trị xanh lá hoặc xanh dương.
+Ừ nghe thì có vẻ chỉ là một cách mô tả khác đi của bài toán tô màu cho học sinh tiểu học thôi. Tại sao AI lại phải tốn công mã hóa vạn vật thành các nút và cạnh, thành biến và ràng buộc như vậy? Sự phức tạp này mang lại lợi ích gì cốt lỗi? Điều hấp dẫn ở đây chính là sức mạnh của việc cắt tỉa không gian tìm kiếm. Nếu không có cấu trúc CSP, một cỗ máy AI thô sơ sẽ tạo ra hàng ngàn bản đồ được tô màu ngẫu nhiên một cách mù quáng.
+Kiểu cứ tô bừa rồi mới kiểm tra xem có đúng không ạ?
+Đúng rồi. Nó sẽ lãng phí tài nguyên để xét cả những bản đồ mà năm vùng kề nhau đều bị tô màu đỏ. Nhưng với mô hình đồ ti của CSP AI sở hữu một thứ vũ khí sắc bén
+nó hoạt động như thế nào?
+Ngay khi nó quyết định gán màu xanh dương cho vùng Nam Úc, hệ thống tự động chạy dọc theo các cạnh trên đồ thị và gạch bỏ màu xanh dương khỏi miền giá trị của tất cả năm vùng láng giềng xung quanh.
+Wow! Vậy là nó loại bỏ ngay lập tức những nhánh tìm kiếm vô ích ở tương lai.
+Chuẩn luôn. Số lượng các trường hợp AI phải thực sự xem xét giảm từ một con số khổng lồ xuống chỉ còn vỏn vẹn vài chục. Đó là một sự tiết kiệp tài nguyên máy tính khổng lồ.
+Quả thực việc loại trừ ngay từ đầu luôn thông minh hơn là đâm đầu vào ngó cụt rồi mới nhận ra. Nhưng à nếu chỉ gán một giá trị rồi mới kiểm tra các láng giềng thì vẫn là một cách phản ứng có phần thủ động. Ý bạn là sao?
+Liệu một AI hiện đại có chịu ngồi yên đợi bế tắc xảy ra không? Hay nó có cách nào để kiểu như nhìn trộm trước tương lai và siết chặt các lựa chọn ngay từ khi chưa gán bất cứ biến nào?
+Một câu hỏi chỉ thẳng vào trái tim của chương 5. Lời giải cho điều đó nằm ở một kỹ thuật sâu hơn mang tên lan truyền ràng buộc hay constraint propagation.
+Lan truyền ràng buộc nghe có vẻ nguy hiểm đấy.
+Ai hoàn toàn không thích việc đoán mỏ nó sử dụng lan truyền rằng buộc như một mạng lưới thông tin tình báo vậy. Dùng thông tin từ biến này thu hẹp lựa chậm của biến khác
+trước cả khi đưa ra dự đoán.
+Đúng dậy. Để minh họa cơ chế này, sách của Russ và Norvic phân tích một bài toán vô cùng quen thuộc.
+Sudoku a Sudoku đối với những ai đam mê giải đố thì đó là một thú vui. Những tôi cá là AI nhìn bảng Sudoku không phải bằng con mắt của một người nhâm nhi cà phê sáng chủ nhật đâu.
+Chắc chắn rồi. Nó nhìn thấy một ma trận ràng buộc khổng lồ. Với AI, một bảng sudoku là một bài toán CSP hoàn hảo. Nó không thấy các ô vuông, nó thấy 81 biến. 81 biến tương ứng với 81 ô vuông.
+Đúng. Miền giá trị của mỗi biến là các con số từ 1 đến 9 và rang buộc là một luật gọi là all di. Tất cả phải khác biệt trên mỗi hàng cột và ô 3 x 3.
+Vậy AI dùng công cụ gì để giải cái ma trận này?
+Nó sử dụng một thuật toán mang tên AC3 viết tắt của Nhất Quán cung hay Arc Consistency. Thuật toán này không hề đoán. Nó chỉ liên tục giả soát đồ thị.
+Vậy thuật toán AC3 áp dụng sự lan truyền này vào Suduku như thế nào? Trong thực tế chị có thể lấy ví dụ chi tiết từ tài liệu không?
+Ờ giả sử thật toán đang nhấm vào một ô trống ở hàng E cột 6 gọi là ôe ban đầu E6 có thể là bất kỳ số nào từ 1 đến 9.
+Chín lựa chọn
+đúng. AC3 bắt đầu kiểm tra các cung rằng buộc. Từ các dàng buộc của khối 3 x 3 chứa E6, nó lập tức loại bỏ các số 1 2 7 8 vì chúng đã nằm sờ sờ. ở trong khối đó rồi.
+À vậy là chỉ còn lại vài số.
+Tiếp tục quét dọc theo cột số sáu, nó lại loại bỏ thêm 3 5 6 8 9. Kết quả là miền giá trị của OE6 bị thu hẹp lại một cách triệt để, chỉ còn duy nhất 4.
+Wow, chỉ bằng cách loại trừ.
+Đúng thế. AI tự tin điền số 4 và E6 mà không cần tốm một giọt mồ hôi để thử sai.
+Giống như một thám tử tài ba, loại trừ mọi nghi phạm có bằng chứng ngoại phạm vậy, kẻ cuối cùng còn lại dù có vẻ vô lý đến đâu cũng bắt buộc phải là hung thủ.
+Một sự so sánh rất hình tượng.
+Và tôi hình dung là Việc tìm ra hung thủ ở E6 này sẽ lập tức cung cấp manh mối để phá các vụ án ở những ô bên cạnh.
+Chính xác, đó chính là sự lan truyền. Khi ô E6 được chốt là số 4, một hiệu ứng domino bắt đầu. Việc E6 là số 4 trở thành một bằng chứng mới.
+Thuật toán chuyển thông tin này đi tiếp.
+Đúng. Lập tức nó đánh thức các biến có liên quan. Nó nhìn xuống OI6 ở cùng một cột dọc. Trước đó OI6 có vài lựa chọn nhưng bây giờ số B đã bị gạch bỏ khỏi miền giá trị của nó.
+Bị loại vi cùng cột với E6. Nhờ sự siết chặt liên tục này, ô I6 cuối cùng có thể chỉ còn lại một lựa chọn duy nhất là số 7. Cứ thế thông tin chạy dọc ngang khắp 81 ô vuông.
+Những quân domino đổ rạp nối tiếp nhau cho đến khi toàn bộ bản được giải mã.
+Ờ đây mới là phần thực sự thú vị này.
+Sao vậy?
+Thuật toán AC3 nghe có vẻ như một thứ vũ khí tối thượng, một phép màu của logic học. Nhưng chúng ta phải đặt câu hỏi phản biện. Nếu nó thực sự vô địch như vậy, liệu nó có giải quyết được mọi bảng sodoku trên đời không?
+Câu hỏi rất hay. Ý tôi là có bao giờ AI áp dụng dụng AC3 chạy hết một vòng lan chuyển rồi chợt nhận ra mình bị kẹt, đứng hình y hệt như con người khi chơi một ván Sudoku cấp độ ác mộng. Không
+lại một góc nhịn rất sắc xảo. Câu trả lời của các nhà khoa học là AC3 không vạn năng.
+Thật á, nó cũng bị kẹt sao?
+Dựa trên phân tích thửa tài liệu, thuật toán AC3 chỉ tự động giải quyết chọn lẹn được các bài Sudoku ở mức độ dễ thôi. Đối với những ván khó hơn, việc loại trừ đơn thuần của AC3 sẽ đi đến một điểm bế tắc.
+Điểm bế tắc là sao? Không có ô nào bị dồn xuống còn một lựa chọn duy nhất. À
+đúng rồi. Sự l truyền dừng lại vì vẫn còn hàng trup ô có từ hai đến ba lựa chọn. Ngay cả khi chúng ta trang bị cho AI những chiến lược suy luận nâng cao của cao thủ loài người như kiểu bộ ba trần trụi negate triples thì vẫn sẽ có những lúc logic đơn thuần chịu thua.
+Vậy khi mọi phiếp suy luận thanh lịch đã cạn kiệt, AI đầu hàng và vứt bỏ bàng Suidoku sao?
+Không bao giờ. Khi bị dồn vào chân tường, AI buộc phải chuyển sang một phương pháp mạnh mẽ hơn, có phần bạo lực những chắc chắn. Tìm kiếm quay lui hay thuật ngũ học thuật gọi là back tracking search.
+Tìm kiếm quay lui nghe như kiểu một người đi thám hiểm rừng sâu, dùng dao khắc giấu lên thân cây, cứ đi mãi cho đến khi gặp ngõ cụt thì lùi lại đúng cái cây có vết khác để rẽ sang hướng khác.
+Hình tượng đó mô tả hoàn toàn chính xác bản chất vấn đề đấy. Khi các phép suy luận cạn kiệt, AI sẽ chọn một biến, gắn đại một giá trị cho nó và tiếp tục đi sâu xuống nhánh đó.
+Và nếu thất bại thì sao?
+Nếu con đường đó dẫn đến ngõ cột ở tương lai, nó sẽ quay lui backtrack, hủy bỏ việc gán giá trị đó và thử ngã rẽ phác.
+Như khoan đã, nếu chỉ thử ngẫu nhiên theo kiểu bốc thăm thì thời gian tính toán sẽ kéo dài đến tận ngày tận thế đối với cả bài toán lớn mất.
+Rõ ràng. Vì thế có một phát hiện toán học cực kỳ quan trọng mà cuốn sách nhấn mạnh đó là các bài toán CSP có đặc tính giao hoán.
+Tính giao hoán commutativity ý chị là sao?
+Nghĩa là thứ tự thực hiện các phép gán không hề làm thay đổi kết quả cuối cùng. Việc gán màu đỏ cho Tây Úc rồi sau đó mới gán màu xanh cho Nam Úc cũng mang lại kết quả y hệt như việc làm ngược lại.
+Vậy tất cả những điều này có ý nghĩa gì đối với tốc độ xử lý của AI?
+Nhờ tính Giao hoán. AI chỉ cần rẽ nhánh cho một biến duy nhất tại mỗi bước thay vì phải tính tổ hợp của tất cả các biến. Đồ thị tìm kiếm được cắt gọt khổng lồ.
+Wow. Vậy số lượng nhánh giảm từ một con số giai thừa không tưởng sướng mức có thể tính tán được. Nó giống như việc giải một bài thi vậy.
+Giải bài thi
+ờ kiểu một sinh viên bước vào phòng thi. Người đó không cần bận tâm nên làm câu một trước hay câu năm trước. Nhưng một sinh viên khôn ngoan sẽ luôn chọn làm câu khó nhất trước, đúng không? Để khi hoàn thành các câu còn lại tự động trở nên dễ thở hơn.
+Rất có lý.
+Nhưng tôi thắc mắc là làm sao AI một cỗ máy vô chi lại biết chọn câu khó? Ý tôi là chọn biến nào để gán trước.
+Để giải quyết việc đó, AI sử dụng các mẹo khôn ngoan gọi là Huristics. Một trong những huristic kinh điển nhất là MRV, minimum remaining values.
+Nghĩa là gì nhở?
+Chọn biến đang có ít giá trị hợp lệ nhất để làm trước.
+À luôn tấn công vào cái biến nào đang bị dồn vào chân tưởng nhất.
+Đúng vậy. Mục đích của MRV nhằm phát hiện bế tắc căng sực càng tốt. Thà thất bại sớm và sửa sai lập tức, còn hơn là đi cả một đoạn đường dài rồi mới nhận ra.
+Vùng lãnh thổ đều chỉ còn đúng hai màu AI sẽ làm gì?
+Đó là lúc AI dùng đến huristic thứ hai. Degreeistic hay bậc dàng buộc
+dùng chính xác để phá vỡ thế hòa.
+Phá vỡ thế hòa như thế nào?
+Nó sẽ ưu tiên chọn biến nào đang tham gia vào nhiều dàng buộc nhất. Ví dụ ở bản đồ Úc, vùng Nam Úc chạm tới tận năm vùng khác. Nó là kệ gây rối trung tâm
+nên nó phải được ưu tiên giải quyết trước.
+Chuẩn luôn. Giải quyết nó trước sẽ phát đi một làn sóng giới hạn, thu hẹp lựa chọn của các vùng xung quanh rất nhanh.
+Nhưng chúng ta hãy nhìn vào mặt tối của vấn đề một chút nhé. Đoán và quay lui thì tốt nhưng nếu ai quay lại sửa nhầm chỗ thì sao?
+Chà, đó chính là điểm mù của phương pháp quay lui truyền thống Chronological backtracking.
+Quay lui theo trình tự thời gian. Nghe có vẻ tuần tự mà nó tuần tự nhưng lại thiếu trí tuệ. Giả sử ai đã tô tơ Úc rồi đến Bắc Úc Queensland và rồi nó vọt sang tô màu vùng đảo Tasmania tiết ngoài khơi.
+Đảo Tasmania chỗ đó trà liên quan gì? đến đất liền cả.
+Đúng. Và bước cuối cùng nó mới quay lại trung tâm là Nam Úc và phát hiện Nam Úc đã hết màu hợp lệ. Bé tắc.
+Vậy máy móc truyền thống sẽ làm gì?
+Nó sẽ lùi lại đúng một bước ngay trước đó. Tức là nó xóa màu của Tasmania.
+Thật ngớ ngẩn. Tasmania đâu có đường biên giới nào với Nam Úc. Đổi màu nó đâu giải quyết được gì
+đó. Nó lặp đi lặp lại vòng luẩn quận ngớ ngảnh đó.
+Vậy giải pháp là gì? Làm sao AI hiện đại vượt qua điểm mù này?
+Ai hiện đại dùng B Trumping bước nhảy lùi. có hướng xung đột. Khi Nam Úc bế tắc, nó mở một hồ sơ gọi là tập xung đột conflict set.
+Để làm gì cơ?
+Để biết chính xác biến nào của quá khứ đã gây ra bế tắc hiện tại và nó nhảy vọt qua đầu Tasmania về thẳng đúng chỗ gầy lỗi. Ví dụ như New South Wells để sửa sai.
+Wow. Bỏ qua các bước trung gian vô thưởng vô phạt. Và chắc nó cũng kết hợp kiểm tra tương lai nữa chứ.
+Chắc chắn nó kết hợp forward checking, kiểm tra hướng tới để dòn dẹp các giá trị vô lý của hàng xóm ngay. khi vừa gán màu. Và nếu chúng ta liên kết điều này với bức tranh lớn hơn,
+bức tranh lớn hơn,
+sự tinh chỉnh tuyệt vời nhất nằm ở khái niệm constraint learning, học ràng buộc.
+Nghe như kiểu nó tự nhận thức vậy.
+Khi vấp ngã, AI lưu lại các no good, những cặp giá trị tồi vào bộ nhớ. Nó giống như việc con người ghi nhớ một vết xe đổ để không bao giờ lặp lại nó nữa vậy.
+Ghi nhớ sai lầm để cắt cụt nhánh sai trước khi bước vào. Nhưng với các bài toán khổng lồ thực tế như lập lịch trình cho kính viễn vọng không gian HBO thì sao? Quay lui có quá chậm không?
+Rất tinh ý. Với Hubble, AI chuyển sang thuật toán tìm kiếm cục bộ tên là Min Conflict. Thay vì xây từng bước, nó gán đại giá trị cho toàn bộ các biến, tạo ra một mớ hỗn độn,
+một đúng lỗi vi phạm ràng buộc.
+Đúng. Rồi nó nhắm vào từng biến gây xung đột và đổi sang giá trị giúp giảm thiểu xung đột nhất, sửa trước các điểm nóng liên tục với tốc độ ánh sáng.
+Quả là một chuyến lặn sâu ngọn mục. Qua buổi thảo luận hôm nay, quý thính giả có thể thấy AI không phải là một cỗ máy nghiền dữ liệu thô bạo. Nó sở hữu cách tiếp cận cực kỳ thanh lịch, biết nhìn xa, biết ưu tiên rủi ro với MRV và quan trọng nhất là biết rút kinh nghiệm sâu sắc từ sai lầm nhờ back jumping và constraint learning.
+Rất thanh lịch nhưng điều này đặt ra một câu hỏi quan trọng, một tư duy khơi gợi mà sách của Russel và Novic đã nhắc đến.
+Đó là gì vậy?
+Xuyên suốt buổi thảo luận, chúng ta thấy AI giải quyết xuất sắc các bài toán khi mục tiêu và rằng buộc được xác định danh mạch. Nhưng khi đưa AI vào thế giới thực, ví dụ như một chiếc xe tự lái, làm thế nào để chúng ta mã hóa các giá trị đạo đức hay lòng nhân chắc của con người thành những phương trình toán học?
+Ừm. Việc này dường như vô cùng khó.
+Nếu chúng ta cung cấp cho AI một mục tiêu cố định mà thất bại trong việc truyền đạt các rằng buộc đạo đức ẩn, AI có thể đưa ra những cách giải quyết tan nhẫn nhưng hoàn toàn hợp lý về mặt thuật toán. Đây gọi là value alignment problem.
+Rốt cuộc liệu con người có đủ khả năng định nghĩa các giới hạn đạo đức của chính mình bằng những con số để dạy cho AI tuân đủ hay không? Một suy nghĩ thực sự đáng giá.
+Cảm ơn quý thính giả đã đồng hành cùng chúng tôi trong hành trình khám phá tri thức hôm nay.
+Hẹn gặp lại các bạn ở những buổi thảo lẫn tiếp theo. Tạm biệt.

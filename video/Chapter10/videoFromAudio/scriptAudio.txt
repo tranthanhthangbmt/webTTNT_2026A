@@ -1,0 +1,108 @@
+Mọi người thử tưởng tượng điều này nhé. Nếu chúng ta lấy một con lợn đất và dùng cưa cắt nó ra làm đôi. Nghe hơi ghê một chút nhưng chắc chắn chúng ta sẽ không có hai con lợn đất.
+Ừ, chắc chắn là mất luôn con lợn đất rồi,
+đúng không? Nhưng mà nếu chúng ta lấy một tảng bơ và cắt đôi nó ra thì chúng ta lại có trọn vẹn hai tảng bơ. Hôm nay trong buổi phân tích sâu này, chúng ta sẽ cùng mổ sẻ xem tại sao việc dạy cho một cỗ máy tính hiểu được cái sự thật có vẻ ngớ ngẩn đó lại là nói thế nào nhỉ? lại chính là rh giới giữa một cái máy tính bỏ tối thông thường và một trí tuệ nhân tạo thực sự.
+Chào mọi người. Nguồn tài liệu nền tảng cho cuộc thảo luận hôm nay của chúng ta là chương 10 trong cuốn trí tuệ nhân tạo một cách tiếp cận hiện đại phiên bản thứ tư của hai tác giả Stuart Russell và Peterovic.
+Một cuốn sách được coi là Kinh Thánh trong ngành luôn đấy.
+Chuẩn luôn. Và trọng tâm của chương này là biểu diễn tri thức. Đặc biệt là đi sâu vào một khái niệm cốt lõi gọi là kỹ nghệ bản thể luận hay thuật ngữ tiếng Anh là ontological engineering.
+Khoan. Cái tên nghe có vẻ hơi hàn lâm nhỉ. Chị có thể giải thích ngắn gọn nó là gì không?
+Ờ giải thích một cách đơn giản thì đó là cách các lập trình viên giúp AI phân loại, sắp xếp và kiểu như là hiểu được cái cấu trúc thực sự của thế giới đầy hỗn độn này. Nó giống như việc xây dựng một bộ khung để AI biết thế giới được cấu tạo từ những thứ gì vậy.
+Ok, hãy cùng mở mang vấn đề này. Thay vì cứ đi qua từng cái định nghĩa khô khan trong sách thì tôi muốn đặt ra một thử thách thực tế cho chúng ta.
+Ô, nghe thú vị đấy. Thử thách gì vậy anh?
+Giả sử chúng ta đang cố gắng chế tạo bộ não cho một con robot quản gia đi ờ để nó không dọn dẹp nhà cửa bằng cách kiểu ném thẳng cái laptop của chúng ta vào thùng giác ấy thì nó phải nhận diện được vạn vật. Tài liệu có nói đến việc AI tư duy qua các phân loại thay vì từng vật thể riêng lẻ đúng không?
+Đúng vậy. Sách gọi nó là categories.
+Tức là con robot của chúng ta không cần biết tới từng quả cà chua cụ thể đang tồn tại trên đời. Nó chỉ cần hiểu cái khái niệm chung là cà chua thôi phải không?
+Chính xác. Vì ý tôi là việc AI mà lưu trữ thông tin của từng nguyên tử hay từng vật thể duy nhất trên thế giới là điều bất khả thi về mặt điện toán, bộ nhớ nào mà chứa cho nổi.
+Đúng rồi, quá tải ngay lập tức.
+Nên AI sử dụng một thủ thuật mà sách gọi là cụ thể hóa hay refisication. Nó biến cái khái niệm trừu tượng cà chua đó thành một vật thể logic hữu hình bên trong bộ nhớ luôn.
+Ô, biến một danh mục thành một vật thể để xử lý. À,
+đúng thế. Từ đó thì AI có thể lập trìnhn các quy tắc áp dụng chung cho toàn bộ họ nhà cà chua. Kiểu như là lấy một đại diện ra để xử lý cho cả một nhóm vậy.
+Nhưng mà khoan đã, nếu nghĩ kỹ thì chỗ này hơi cấn. Thế giới thực làm gì có quả cà chua nào hoàn hảo như trong định nghĩa toán học đâu.
+Ý anh là sao?
+Thì có quả màu xanh này quả thì méo mó sẹo sọ quả lại bé tí như cà chua bi. Nếu chúng ta định nghĩa bằng mã cốt cứng nhắc kiểu cà chua thì phải màu đỏ và hình tròn thì con robot nhìn thấy quả cà chua xanh nó có bị báo lỗi hệ thống không?
+Ờ đây là lúc mà một khái niệm rất hay gọi là loại tự nhiên natural kinds phát hủy tác dụng. Điều thú vị ở đây là AI không dùng một định nghĩa danh giới danh giỏi tuyệt đối rạch ròi kiểu đen trắng đâu.
+Vậy nó dùng cái gì để nhận diện
+trong Mã Nguồn ấy? Nó sẽ tạo ra một danh mục nguyên mẫu gọi là typical tomatoes, tức là cà chua tiêu biểu. Nhóm này sẽ chứa các đặc điểm mang tính thống kê phổ biến nhất của một quả cà chua như là vỏ đỏ này, hình tròn này và có hạt.
+À tức là nó tìm kiếm sự tương đồng nhiều nhất có thể thay vì đòi hỏi sự hoàn hảo tuyệt đối.
+Chuẩn luôn. Khi robot nhìn thấy một quả cá chua xanh thì hệ thống sẽ đối chiếu. Nó nhận ra quả này ở không khớp 100% với cái nhóm tiêu biểu kia. Nhưng mà nó vẫn có đủ số lượng đặc điểm để được xếp vào cái danh mục cà chua. lớn hơn.
+Wow. Tức là nó rung nạm được sự sai số của tự nhiên luôn. Khá là thông minh đấy.
+Thực ra thì đó là cách duy nhất để máy móc có thể tồn tại được ngoài thế giới thực. Trên nèo cứ cứng nhắc thì nó chẳng làm được việc gì cả.
+Đúng là vậy. Nhưng mà đó là với những thứ có hình hài đếm thuậc nhé. Như là cà chua hay là đồ chơi. Hãy quay lại cái ví dụ kỳ quặc ở đầu chương trình của chúng ta đi. Cắt con lợn đất thì mất con lợn đất nhưng cắt tảng bơ thì vẫn là bơ. Tại sao con robot quản gia lại cần phải biết sự khác biệt này?
+À vì một lý do rất cốt lõi. Nó phải phân biệt được cái gì là đồ vật tức là things và cái gì là chất liệu tức là stuff.
+Đồ vật là những thứ đếm được đúng không?
+Đúng rồi. Lợn đặt là một đồ vật đếm được. Nó bị chi phối bởi các thuộc tính bề ngoài. Thuật ngữ gọi là extrensic properties. Kiểu như là hình dáng hay là danh giới vật lý của nó.
+À hiểu rồi. Nên nếu mình phá vỡ cái hình dáng đó thì coi như là phá vỡ luôn định nghĩa về cái đồ vật đó. Còn lợn đất bị vỡ thì không còn là lợn đất nữa.
+Chính xác. Trong khi đó thì bơ lại là chất liệu. Nó là thứ không đếm được và nó được định nghĩa bằng các thuộc tính bản chất intrinsic properties như là mật độ này, màu sắc hay là hương vị.
+Tức là mình có cắt nhỏ nó ra hay là nó biến dạng thì cái bản chất bên trong của nó vẫn giữ nguyên.
+Đúng vậy. Một nửa tảng bơ thì vẫn là bơ thôi.
+Chỗ này thực sự rất thú vị nhá. Kiểu chúng ta phải quay lại cái câu chuyện con robot dọn nhà. Giả sử ở trên sàn nhà đang có một bức tượng sư tử được xếp bằng Lego và ngay cạnh đó là một cái đống nhựa đang chảy giữa ra vì vô tình bị nung nóng đi.
+Ừm, một tình uống khá là oái oăm đấy.
+Đúng không? Thì cái bức tượng Lego rõ ràng là đồ vật rồi, cái hình dáng con sư tử tạo nên nó. Nhưng mà cái đống nhựa chảy kia lại là chất liệu. Nếu con robot mà không phân biệt được hai khái niệm này thì sao? Nó có thể thò tay cố gắng cầm cái đống nhựa chảy lên vì tưởng đó là một cái đồ vật bằng nhựa đếm được.
+Và kết quả là nó sẽ làm hỏng luôn cái hiệu mạch trên cánh tay robot của nó.
+Chuẩn luôn. Rất là tai hại.
+Việc hiểu được chất liệu thực sự là một bước tiến khổng lồ. Đấy. Nó giúp AI biết cách tương tác với chất lỏng này hay là biết cách đong đếm bột mì khi nó nấu ăn và xa hơn nữa là nó có thể hiểu được các khối lượng không định hình kiểu như là không khí hay năng lượng ấy.
+Da thế giỡ thực sự không chỉ là một cái rổ đựng các đồ vật đếm được mà nó là một sự pha trộn với những cái luồng vật chất không đếm được nữa.
+Đúng vậy. Nếu không phân biệt được thì ai hành xử sẽ rất ngớ ngẩn.
+Được rồi. Vậy coi như con robot của chúng ta đã biết cách nhặt quả cà chua lên và biết lấy khăn lau vũng sữa bị đổ thay vì cố bốc cái vũng sữa đó lên. Nhưng mà ờ mọi thứ trong nhà đâu có đứng yên đâu.
+Ý anh là sự thay đổi thơi thời gian. À
+đúng rồi. Sữa thì đang loang dần ra trên sàn này, đồng hồ thì đang chạy. Mã cốt máy tính thì vốn dĩ nó là tĩnh. Làm sao người ta lập trình được cái dòng chảy của thời gian vào trong một cỗ máy?
+Ờ cuốn sách giải quyết bài toán này bằng một khái niệm gọi là đại số sự kiện. Event calculus. Và cái trung tâm của đại số sự kiện chính là các fluence.
+Fluence à? Nghe giống như fluid, kiểu những thứ trôi nổi hay biến đổi. À
+cách hiểu đó khá là sát đấy. Fluence là những khía cạnh của thế giới mà nó có thể thay đổi theo thời gian. Kiểu trạng thái thời tiết bên ngoài là một fluẩn hay là cái trạng thái vũng sựa đang loa rượng trên sàn cũng là một fluẩn.
+Tức là nó đóng gói các trạng thái đang biến đổi lại. À
+gần như thế. Cách AI xử lý là nó sẽ cụ thể hóa luôn cả sự kiện. Thay vì hệ thống chỉ ghi nhận một câu đơn giản là có một chuyến bay từ điểm A đến điểm B thì AI sẽ đóng gói cái hành động bay đó thành một vật thể logic.
+Đóng gói động từ thành danh từ luôn.
+Chuẩn luôn. Từ đó nó có thể gắn thêm các thuộc tính, các dữ liệu phụ vào. Ví dụ như nó có thể thêm thông tin là chuyến bay này bị sóc nch dữ dội chẳng hạn.
+Wow. Biến hành động thành một vật thể logic để dễ quản lý dữ liệu. Nhưng mà đợi chút, trong tài liệu có một phần nói về sự kiện được khái quát hóa Generalized events. Chỗ này tôi thấy hơi khó hiểu.
+Anh thấy khó hiểu ở điểm nào?
+Nó bảo rằng AI nên coi những vật thể vật lý, ví dụ như cái bàn gỗ hay thậm chí là một quốc gia như Hợp Chủng quốc Hoa Kỳ là một sự kiện đang diễn ra. Tôi thấy hơi cấn chỗ này. Ý tôi là coi cái bàn đang đứng yêm kia là một sự kiện á, nghe giống triết học hơn là khoa học máy tính rồi.
+Ờ thoạt nghe thì có vẻ triết học bay bổng thật nhưng mà thực ra nó cực kỳ thực dụng về mặt điện toán luôn. Anh thử nghĩ xem nhá. Nước Mỹ không chỉ là một cái mảng đất đứng yêm trên bản đầu
+ờ thì nó có lịch sử.
+Đó có chứa một thứ gọi là chức danh tổng thống. Cái chức danh đó có thể thay đổi từ người này sang người khác, từ Washington sang Lincoln. Nhưng tất cả vẫn nằm gọn trong cái khối sự kiện không thời gian bốn chiều đó.
+À khoan đã. Nếu áp dụng cái tư duy đó vào cái bàn trong bếp của chúng ta thì sao? Ví dụ nếu thông qua cái bàn vừa bị gãy mất một chân
+thì con robot sẽ xử lý thế nào?
+Thì robot không cần phải bối rối chạy thuật toán xem đây có còn là cái bàn không. Nó chỉ cần coi cái bàn là một sự kiện kéo dài từ lúc mua về cho đến tận bây giờ. Trạng thái đủ bốn chân hay là gãy một chân thì nó chỉ là hai lát cắt thời gian khác nhau của cùng một sự kiện thôi đúng không?
+Bằng cách ép cả không gian và thời gian thành một khối thuật ngữ gọi là các khoảng thời gian hay intervals, AI có thể chạy các thuật toán so sánh cực kỳ dễ dàng.
+So sánh như thế nào?
+Kiểu nó sẽ tính được là sự kiện A xảy ra trước hay là trong khi hay là kết thúc cùng lúc với sự kiện B. Việc toán học hóa thời gian chính là cái mấu chốt để AI không bị loạn trước những sự thay đổi liên tục của thế giới thực.
+Thực sự rất thông minh và thực dụng. Ok, vậy là không gian này, thời gian này, chất liệu phân biệt xong hết rồi. Nhưng đây mới là lúc vấn đề trở nên rắc rối nhất đây này.
+Lại có chuyện gì với con robot quản gia nữa lậy?
+Nó đang lâu vũng sữa ở dưới nhà nhưng chù của nó đang ở trên lầu hoàn toàn không biết gì về cái việc sữa bị đổ cả. Làm sao con robot hiểu được rằng con người có thể không biết một thứ đang sờ sờ diễn ra ngay trong nhà. Làm sao một cỗ máy AI vô chi có thể tính toán được cả cái niềm tin và suy nghĩ vô hình của con người.
+Ờ đây là lúc chúng ta bước vào một vùng đất cực kỳ phức tạp, đó là các thái độ mệnh đề, propositional attitudes. Nó là cách mà các nhà khoa học mô hình hóa các trạng thái như là biết, tin tưởng hay là muốn.
+Khác với vật lý thì niềm tin của con người kiểu chứa đầy lỗ hồng lối dịch đúng không?
+Chuẩn luôn. Tài liệu có nhắc đến một cái nghịch lý gọi là tính mờ tham chiếu referential opacity và Họ dùng một ví dụ rất xuất sắc về Lois Lane và Superman.
+Khúc này kính điện này, tôi nhỡ rồi. Để tôi tóm tắt lại xem nhé. Ly thì chắc chắn là biết Superman bay được rồi.
+Đúng vậy.
+Mà thực tế khách quan thì Superman chính là anh chàng phóng viên Clark Kent. Nếu dùng cái logic Bắc cầu đơn thuần của máy tính ấy thì A biết B bay mà B lại bằng C. Suy ra A cũng phải biết C bay. Tức là Loislen phải biết Clen bay được.
+Nhưng sự thật thì sao?
+Sự thật là cô ấy không hề biết logic của máy tính. hoàn toàn gãy vụn ở chỗ này. Vậy các kỹ sư phải viết code như thế nào để con robot không bị treo máy khi nó gặp phải cái nghịch lý niềm tin này? Chẳng lẽ nó phải tạo ra một cơ sở dữ liệu giả khác à?
+Điều này đặt ra một câu hỏi rất lớn về cấu chức bộ nhớ của AI. Đúng như anh nói đấy, AI không thể dùng chung một cái kho dữ liệu khổng lồ cho mọi thứ được. Nó phải được thiết kế để tạo ra các môi trường kiến thức cục bộ.
+Cục bộ nghĩa là sao?
+Nghĩa là một bên nó giữ một cơ sở dữ liệu khách quan của thế giới, nơi lưu sự thật là Superman bằng Clock Kent. Còn một bên nó tạo ra ra một cái mô hình niềm tin của Loisland. Đây là một tập hợp dữ liệu con bị cô lập hoàn toàn với cái thế giới khách quan kia.
+À ý chị là con robot nó tự tạo ra một phiên bản giả lập của cô chủ nó ở trong đầu và nó cố tình xóa đi một số thông tin sự thật trong cái bộ giả lập đó.
+Chính xác khi AI tính toán hay dự đoán hành động của Lois Land nó bị cấm không được phép truy vấn dữ liệu từ cái bộ nhớ tổng khách quan. Nó bị ép phải chui vào cái hộp dữ liệu nhỏ hẹp thiếu sót mang tên là niềm tin của Loestland.
+Cái nơi mà sợi dây liên kết giữa Clark C và Superman đơn giản là không hề tồn tại.
+Đúng thế. Quay lại ví dụ dọn nhà, robot biết rõ là sữa bị đổ nhưng trong cái mô hình niềm tin của người chủ trên lầu mà nó đang giả lập ấy thì cái biến giá trị sữa đổ đang được đặt bằng false, tức là sai.
+Wow. Với tất cả những điều này có ý nghĩa gì khi ghép lại với nhau? Chúng ta đang có một cỗ máy phải tự phân loại cà chua méo, biết cắt bơ sao cho không hóng bản chất này, rồi coi cái bàn là một lát cắt thời gian. Và giờ lại phải tự cô lập dữ liệu để hiểu được cái sự thiếu hiểu biết của con người nữa. Làm sao người ta nhồi nhét tất cả cái mớ bồng bong này vào một hệ thống mà không làm nó bị xung đột hay là chậm gì đi?
+Giải pháp cho vấn đề nhồi nhét đó nằm ở các hệ thống suy luận reasoning systems. Tài liễu nhấn mọng hai công cụ luôn phải đi song hành với nhau. Thứ nhất là mạng ngữ nghĩa semantic networks.
+Mạng ngữ nghĩa à nó hoạt động ra sao?
+Nó khởi nguồn từ các biểu đồ tồn tại của Charles Pierce. Anh có thể hình dung nó như một bản đồ trực quan vậy. Có các nút đại diện cho các khái niệm. Ví dụ nút tên là Mary được nối với một nút khác tên là phụ nữ. Thông qua một đường kẻ mang cái nhãn là thành viên của.
+Nghe giống hệt như hồi cái sơ đồ tư duy mai mép không lổ nhỉ? Nhưng mà sơ đồ tư duy thì thường chỉ trực quan và dễ hiểu với mắt người thôi. Chứ nếu để chạy các thuật quán toán học phức tạp trên đó thì tôi thấy nó khá là lòng lẻo và dễ sinh ra sai sót đấy.
+Anh nhận xét rất chuẩn. Mạng ngữ nghĩa rất linh hoạt nhưng lại thiếu chặt chẽ. Đó chính là lý do chúng ta bắt buộc phải có công cục thứ hai hoạt động ngầm bên dưới, đó là logic mô tả. Description logic. Nó đúng vai trò gì?
+Nếu mạng ngữ nghĩa là một bức tranh vẽ tổng thể thì logic mô tả là một cỗ máy toán học cực kỳ lạnh lùng và nghiêm ngặt. Nhiệm vụ của nó là kiểm tra tự động hai thứ.
+Hai thứ đó là gì vậy?
+Đầu tiên là tính bao hàm, thuật ngữ gọi là subsumption. Kiểu như nó sẽ tự động tính toán xem toàn bộ đặc tính của tập hợp động vật có vú có thực sự nằm gọn 100% bên trong cái tập hợp động vật hay không.
+Để đảm bảo không có cái râu di nào bị lòi ra ngoài danh mục đúng không?
+Nó sẽ già soát vô cùng gắt gao xem một vật thể ích có đáp ứng đủ mọi điều kiện khắt khe để được quyền chui vào cái danh mục Y hay không?
+Nếu liên hệ với hiện tại thì điều này thực sự rất đáng suy ngẫm nhá. Hàng ngày chúng ta đang dùng các mô hình ngôn ngữ lớn như chest GPT hay clot chẳng hạn. Đôi khi chúng ta thấy nó trả lời những câu cực kỳ ngớ ngẩn hoặc là bị ảo giác hallucinate đấy.
+Ừ, chuyện đó xảy ra như cơm bữa luôn.
+Có phải vì các mô hình đó hiện nay hoạt động phần nhiều dựa trên xác suất đoản từ tiếp theo thay vì có một hệ thống logic mô tả lạnh lùng và chặt chẻ đứng gác cổng như chị vừa nói không? Nghĩa là mạng ngữ nghĩa của các con AI này thì siêu khổng lồ nhưng nó lại thiếu cái cỗ máy kiểm tra toán học để ngăn nó không bỏ nhầm một chiếc xe đạp vào trong cái danh mục trái cây chẳng hạn.
+Ồ, đó là sám đối chiếu rất tuyệt vời đấy. Logic mô tả sinh ra chính là để làm một người gắc cổng khó tính như vậy. Sự kết hợp giữa khả năng liên kết linh hoạt của mạng ngữ nghĩa và cái tính kỷ luật thép của logic mô tả tạo ra một hệ thống hoàn hảo, một hệ thống không chỉ biết nhớ lượng dữ liệu khổng lồ mà còn biết suy luận trên cái mới dữ liệu đó một cách hợp lý và cực kỳ an toàn.
+Một hành trình thực sự mở mang. Khởi đầu chương trình thì chúng ta chỉ thắc mắc tại sao cắt đôi tảng bơ thì bơ không biến mất như là cắt con lợn đất.
+Và sau đó chúng ta đã đi được một chặng đường rất dài.
+Đúng thế. Rồi chúng ta thấy AI phải chia thế giới thành đồ vật và chất liệu này, phải ép cả không gian và thời gian vào những lát cắt sự kiện để dễ làm toán và đỉnh điểm là việc phải dạy cho máy móc biết trân trọng và mô phỏng lại những lỗ hồng kiến thức trong tâm trí con người qua cái nghịch lý Lois lên
+đúng là một bầu trời kiến thức.
+Việc hiểu cách AI tổ chức tri thức cho chúng ta thấy một điều rất sâu sắc. Kiến thức thực sự không nằm ở việc chúng ta thu thập được bao nhiêu dữ liệu mà nó nằm ở cái kiến trúc mà chúng ta xây dựng để kết nối các dữ liệu đó lại với nhau. AI đang học cách bắt chước tư duy của chúng ta. nhưng bằng một bộ không toán học có tính hệ thống cao hơn rất nhiều.
+Có thể nói việc ánh xạ toàn bộ sự phức tạp của tự nhiên vào những con số 0 và 1 chính là thành tựu vĩ đại nhất của kỹ nghệ bản thể luận. Nó là cầu nối giữa tư duy con người và máy móc.
+Nhưng đây là điều tôi muốn mọi người thường nghĩ đến để khép lại buổi thảo luận hôm nay. Từ đầu chương trình đến giờ chúng ta đang gò FAI bằng cấu trúc bản thể luận của con người. Chúng ta dạy nó phân loại thế giới theo lăng kinh tiến hóa của sinh học con người gồm đồ vật, chất liệu hay là thời gian đang trôi.
+Ừ thì chúng ta là người tạo ra nó mà.
+Xây dựng một hệ thống phân loại vạn vật của riêng nó hoàn toàn từ con số không. Liệu cái thế giới thực qua lăng kính của cỗ máy đó có trở thành một chiều không gian nhận thức hoàn toàn xa lạ, một thứ mà bộ não sinh học của con người vĩnh viễn không tài nào hiểu nổi hay không? Cảm ơn mọi người đã đồng hành cùng chúng tôi trong buổi phân tích sâu này. Hẹn gặp lại người nghe trong những cuộc khám phá tiếp theo.

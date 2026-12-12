@@ -24,6 +24,21 @@
   <iframe src="video/Chapter02/index.html" width="100%" height="100%"></iframe>
 </div>
 
+#### **Video Podcast**
+
+<div style="margin: 8px 0 14px 0; padding: 12px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+  <div style="font-size: 0.94rem; color: #1e3a8a; line-height: 1.5;">
+    <strong>🎧 Nghe Podcast phân tích sâu đồng bộ Slide (14 phút):</strong> Trình phát đồng bộ file audio thảo luận với từng trang slide và phụ đề tiếng Việt.
+  </div>
+  <a href="video/Chapter02/videoFromAudio/index.html" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; background: #1a73e8; color: #ffffff !important; padding: 9px 16px; border-radius: 8px; font-weight: 600; font-size: 0.9rem; text-decoration: none; white-space: nowrap; box-shadow: 0 3px 10px rgba(26, 115, 232, 0.25);">
+    ▶ Mở trình phát Podcast + Slide
+  </a>
+</div>
+
+<div class="pdf-container" style="margin-bottom: 20px;">
+  <iframe src="video/Chapter02/videoFromAudio/index.html" width="100%" height="100%" loading="lazy" allowfullscreen allow="fullscreen"></iframe>
+</div>
+
 #### **Trắc nghiệm**
 <div id="quiz-container" data-chapter="02"></div>
 

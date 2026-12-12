@@ -1,0 +1,155 @@
+Thử mồ xè vấn đề này xem sao. Giả sử chúng ta hỏi một hệ thống AI siêu việt hiện nay một câu đơn giản, kiểu như trời mưa, tôi không mang ô, tôi có bị ớt không, nó sẽ lập tức trả lời có.
+Ầm. Trông có vẻ như cỗ máy thực sự hiểu mưa là gì và sự ướt át là gì nhỉ?
+Đúng thế. Cảm giác cứ như nó đồng cảm với tình trạng của con người vậy. Nhưng sự thật là bên dưới lớp vò bóng bảy và những câu chữ tự nhiên đó, cỗ máy hoàn toàn mù tịt. Nó chả có cảm giác ấm ướt nào cả. Tức là nó chỉ đang chạy một cái ma trận logic toán học vô cùng lạnh lùng để kết nối các ký tự lại với nhau thôi. Đúng không?
+Chính xác là vậy. Nhưng mà này sự lạnh lùng đó thực chất lại chính là vẻ đẹp cốt lõi của trí tuệ nhân tạo đấy.
+Ừ. Tôi hoàn toàn đồng ý. Để đi từ những dòng dữ liệu vô hồn đến những kết luận có vẻ như mang đầy tính triết lý nhân sinh, cỗ máy phải dựa vào một bộ khung toán học thực sự tinh xảo.
+Và hôm nay chúng ta đang bước vào phòng máy trung tâm của cái bộ không đó. Chúng ta sẽ đào sâu vào nền tảng từ công trình kinh điển cuốn AD. của một cuốn sách gối đầu giường của bất kỳ ai làm trong ngành. Cụ thể thì trọng tâm của cuộc thảo luận hôm nay là chương 9 phân tích về cách một cỗ máy tư duy trong không gian của logic bậc nhất.
+Phải làm rõ sự khác biệt ở đây một chút cho người nghe. Logic mệnh đề cái mà chúng ta hay nghe nói đới ấ thì nó quá đơn giản. Nó chỉ là những sự thật trắng đen đúng hoặc sai. Kiểu như việc bạn bấm một cái công tác đèn vậy.
+Chuẩn rồi. Bật hoặc tắt không có sắc thái nào ở giữa. Nhưng logic bậc nhất lại là một câu chuyện hoàn toàn khác. Đây là nơi cỗ mái bắt đầu hình thành các quy luật phổ quát của thế giới. Đại loại như tất cả những ai đứng dưới mưa mà không có ô thì đều bị ướt.
+Vậy vấn đề đặt ra là làm thế nào những dòng cốt vô chi có thể chuỗi các quy luật đó lại rồi đối chiếu với một rừng dữ liệu ngẫu nhiên để chốt ra được một kết luận có ý nghĩa. Điểm xuất phát của cái dây truyền tư duy này nằm ở đâu?
+Theo tôi thấy thì điểm xuất phát là một bài toán rất cơ bản nhưng mang tính sống còn đó là nhận diện sự tương đ À ý bạn là trước khi cỗ máy có thể lập luận, nó phải giải quyết câu hỏi làm sao biết hai mảnh thông tin khác nhau có đang nói về cùng một thứ hay không chứ gì.
+Đúng rồi, quá trình này được gọi là hợp nhất hay thuật ngữ chuyên ngành trong sách gọi là unification. Nói nô na thì nó tìm kiếm một phép thế để ép hai biểu thức logic trông giống hệt như nhau.
+Ép cho giống hệt nhau? Nghe hơi khiên cưỡng nhỉ. Nếu thông tin là thông tin thì tự nó phải rõ ràng rồi chứ sao lại phải ép.
+Ừ, để tôi lấy thử một tình huống nhá. Hệ thống được đặt một câu hỏi là John Ai biểu diễn dưới dạng logic sẽ là nose mở ngoặc john phẩy x đóng ngoặc.
+Trong đó x là cái biến số ẩn mà chúng ta cần tìm đúng không?
+Chính xác. Bây giờ hệ thống mới lục loại trong kho dữ liệu khổng lồ của nó và thấy một dòng thông tin chung chung ghi là mọi người đều biết build. Tức là mở ngoặc y phẩ build bill.
+Ừ. Với con người thì chúng ta chỉ mất chắc chưa tới 1/10 giây để chốt luôn kết quả John biết biểu.
+Vì sao? Vì não bộ chúng ta tự hiểu John nằm trong cái tập hợp mọi người.
+Đúng vậy. Nhưng máy tính thì nó chỉ nhìn thấy hai chuỗi ký tự khác nhau hoàn toàn. Một bên có chữ John và chữ X, một bên lại có chữ I và chữ Bill.
+Đó, đó chính là lúc thuật toán hợp nhất phải can thiệp. Nó chạy qua và so khấp từng thành phần của hai biểu thức.
+À, tôi hiểu rồi. Thoạt toán sẽ nhận ra rằng nếu nó gán cái biến Y bằng John và gắn biến X bằng buill thì cả hai biểu thức ban đầu đều sẽ biến đổi thành no John Bill.
+Chuẩn luôn. Lúc này sự hợp nhất hoàn tất, biểu thức đã đồng nhất và AI vừa rút ra được cái kết luận hợp lý đầu tiên của nó.
+Việc này làm tôi nhớ đến cách một phần mềm tuyển dụng cố gắng khớp một mô tả công việc ấy, kiểu tìm người có kỹ năng X với hàng ngàn cái CV của những người Y có kỹ năng Z. Nó phải tìm cách thế đúng ứng viên vào đúng cái yêu cầu.
+Một sự so sánh rất thực tế. Cơ chế này nhìn chung khá giống với cách hoạt động của các bộ lọc tìm kiếm, nhưng có vẻ sẽ rất rắc rối nếu dữ liệu đầu vào quá đồ xộ.
+Chắc chắn rồi.
+Chẳng hạn, nếu hệ thống cứ điển bừa một giá trị cụ thể vào mọi biến số mà nó gặp thì trời ơi, bộ nhớ nào chứa cho nổi hàng tị cái phép thế.
+Các kiến trúc sư II tất nhiên là đã lường trước điều này nên cốt lõi của quá trình unification này nằm ở một thứ gọi là MGU, most general unifier, tức là bộ hợp nhất, tổng quát nhất.
+Bộ hợp nhất, tổng quát nhất. Cơ chế hoạt động của nó là gì?
+Nguyên tắc của MGU rất thú vị, đó là thuật toán sẽ không bao giờ vội vàng gán một giá trị cụ thể nếu nó không thực sự bị bắt buộc phải làm thế.
+Tức là nó cố tình giữ cho mọi thứ mập mờ. À
+không hẳn là mập mờ mà là giữ cho các biến số ở trạng thái khái quát nhất có thể. Giả sử thay vì hỏi John biết ai, chúng ta hỏi có ai biết ai không?
+Khó hơn rồi đấy.
+Lúc này MGU sẽ không vội vàng điền tên cụ thể kiểu John hay Bill vào đâu mà nó cố tìm ra một cái quy luật chung bao trùm nhất. Nếu không có cái lớp lọc tổng quát này, hệ thống sẽ rơi vào một cái hố đen.
+Hố đen của việc đếm từng hạt các một trên bãi biển.
+Chuẩn. Nó sẽ lưu chữ hắng tỷ câu khẳng định riêng lẻ kiểu John Bitbill, Mary Bitbill. Thay vì chỉ cần hiểu một cấu trúc duy nhất của cả bãi Tuyệt vời. Nhưng đợi chút thừ nghĩ đến một rào cản toán học oái om hơn xem sao. Giả sử câu hỏi vẫn là John biết ai? Knows John phẩy X.
+Ừ.
+Nhưng cơ sở dữ liệu lại nói là mọi người đều biết Elizabeth. Ký hiệu là Nose X' Elizabeth. Bạn thấy vấn đề chưa?
+Ký tự X xuất hiện ở cả hai nơi.
+Đúng thế. Xuất hiện ở cả hai nơi nhưng mang ý nghĩa hoàn toàn trái ngược. Một bên X là kẻ bị biết, tức là mục tiêu câu hỏi. Một bên X lại mang nghĩa là mọi người tức là kẻ đi biết cỗ máy làm sao để không tự làm rối chính mình. Thuật toán chẳng lẽ lại lấy biến X điền vào biến X?
+Ờ đây thực sự là một điểm nghẽn kỹ thuật tuyệt đối đấy. Thuật toán hợp nhất sẽ sục đổ ngay lập tức vì logic toán học không bao giờ cho phép một biến số gánh hai giá trị khác nhau trong cùng một không gian tính toán.
+Vậy họ làm cách nào để phá vỡ thế bế tắc này?
+Rất thông minh. Trước khi tiến hành hợp nhất, hệ thống sẽ tự động chạy một bước tẩy rửa gọi là standardizing apart. Tạm dịch là chẩn hóa bằng cách tách biệt,
+tức là đổi tên biến để tránh việc chúng giẫm chân lên nhau.
+Chính xác. Hệ thống quét qua toàn bộ và gán cho các biến số những cái nhãn định danh duy nhất. Câu nose x Elizabeth lúc nãy sẽ bị biến đổi ngầm thành nose x17 Elizabeth chẳng hạn.
+À thêm một con số ngẫu nhiên vào. Thế là xong.
+Đúng vậy. Thuật toán lấy nose John X hợp nhất với nose x17 Elizabeth một cách cực kỳ trơn chu. Kết quả trả về X là Elizabeth và X17 là John. Không còn bất kỳ sự trồng chéo nào nữa.
+Quả thực là một thủ thuật đánh lực Cửa thị giác toán học khá tinh vi. Vậy là bước đầu tiên đã xong. AI đã biết cách ghép các mảnh dữ liệu lại với nhau nhờ thuật toán hợp nhất. Nhưng biết ghép chữ không có nghĩa là biết tư duy đâu.
+Đúng. Để đi từ vạch xuất phát đến vạch đích, nó cần một hướng đi cụ thể.
+Và trong cuốn sách có chỉ ra hai hướng tư duy nền tảng. Hướng thứ nhất là suy diễn tiến. Forward training. Đây là phương pháp đi từ dữ liệu tức là data driven.
+Nghe có vẻ trực quan nhỉ. Cụ thể nó vẫn hành ra sao.
+AI sẽ gom hết tất cả những sự thật mà nó đang cầm trên tay rồi đối chiếu với danh sách các quy luật. Hệ điều kiện của quy luật nào được thỏa mãn, nó sẽ kích hoạt quy luật đó, sinh ra một sự thật mới
+và rồi lại ném dữ thật mới đó ngược trở lại kho dữ liệu để tiếp tục so sánh.
+Đúng vậy, vòng lặp cứ tiếp diễn như thế cho đến khi vấp phải câu trả lời chúng ta cần hoặc là không thể sinh thêm sự thật nào nữa. Cái trạng thái rừng này người ta gọi là điểm cố định.
+Thử ráp nó vào một vụ án cụ thể đi để người nghe thấy cách nói chạy. Bài toán về đại tá West trong tài liệu của Russell và Norris chẳng hạn.
+Rồi dữ kiện ban đầu chúng ta cung cấp tram tính là thứ nhất West là người Mỹ, thứ hai West bán tên lửa cho Nono và thứ ba Nono là một quốc gia thù địch.
+Ok. Ba sự thật cơ bản.
+Sau đó chúng ta nạp cho hệ thống một luật tối cao. Người Mỹ nào bán vũ khí cho quốc gia thù địch thì là tối phàm.
+Bắt đầu quá trình suy diễn tiến ấy,
+máy tính sẽ dùng thuật toán hợp nhất ban nãy để dò các sự thật. Thấy West khớp với người Mỹ, tên lửa khớp với vũ khí, quốc gia khớp với thù địch, nó lập tức suy ngang ngay một sự thật mới.
+Đó là West là tội phạm.
+Ký hiệu là Criminal West. Xong.
+Nghe qua thì quá trơn chu nhưng nếu phân tích kỹ phương pháp này có vẻ vô cùng ngớ ngận và phí phạm tài nguyên.
+Sao bạn lại nghĩ thế?
+Thì AI sẽ giống như một chiếc máy phát điện chạy hết công suất mà chẳng buồn quan tâm dòng điện đi về đâu. Chẳng hạn biết West là nhề Mỹ, nó hoàn toàn có thể kích hoạt hạng ngán quy tắc vô thưởng vô phạt khác. Kiểu người Mỹ thì phải đóng thuế hay người Mỹ thì thích ăn hamburger.
+Cũng có lý.
+Rồi biết ông ăn hamburger lại suy ra ông hay đi nhà hàng đồ ăn nhanh. Cuối cùng Thái Vị tập trung tìm xem West có phải tội phạm không, bộ nhữa máy tính lại bị lấp đầy bởi các suy luận về thói quen ăn uống của ông ta. Chẳng phải rất vô bổ sao?
+Khẳng định với bạn, lỗ hồng đó từng là rào cản trí mạng đối với các hệ thống AI sơ khai. Suy diễn tiến nguyên bản rất dễ bùng nổ dữ liệu rác. Vì vậy, các hệ thống thực tế bắt buộc phải thiết kế thêm các van điều hướng.
+Van điều hướng hoạt động như thế nào?
+Cái van đầu tiên là thuật toán reset. Nhiệm vụ của nó là ghi nhớ các trạng thái tính toán đang bị rang dở. Giả sử một luật cần ba điều kiện. mà hiện tại mới có hai điều kiện thỏa mãn, reset sẽ lưu lại cái nút thắt đó. Việc này ngăn chặn máy tính, tính đi tính loại hàng triệu lần những gì nó đã biết. Nhưng reset chỉ giải quyết việc lặp lại tính toán thôi. Nó đâu có ngăn cản việc máy tính suy nghĩ mông lung. Việc suy luận ra thói quen ăn hamburger của West vẫn tiêu tốn tài nguyên cơ mà.
+Tình ý lắm. Khắc phục sự mông lung đó lại là nhiệm vụ của kỹ thuật thứ hai gọi là tập hợp ma thuật Magic Sets.
+Magic sets nghe khá bí ẩn.
+Kỹ thuật này hoạt động y như một loại chất phát quang sinh học trong y khoa vậy. Khi mục tiêu cần điều tra là tội phạm vào West. Hệ thống lập tức tiêm một cái nhãn Magic vào dữ kiện bể đại tá West.
+À đánh dấu mục tiêu.
+Sau đó nó âm thầm viết lại toàn bộ các luật trong cơ sở dữ liệu. Bất kỳ quy luật nào muốn được kích hoạt, phần điều kiện của nó bắt mục phải chạm được vào cái nhãn Magic này.
+Tôi hiểu rồi. Tức là chỉ những đối tượng mang đồng vị phóng xạ đó mới được phép kích hoạt quy trình tư duy. Còn hàng tỷ quy luật khác về bống bổ dục hay đồ ăn nhanh sẽ bị hệ thống làm ngơ vì chúng không liên quan đến cái nghi phạm bằng nhãn magic.
+Chính xác. Sự can thiệp này ép phương pháp Pháp suy diễn tiến phải có kỷ luật hơn hẳn. Giới hạn vùng không gian tìm kiếm lại chỉ xoay quanh mốc tiêu thôi.
+Nhưng mà này nếu cuối cùng chúng ta vẫn phải tìm mọi cách ép nó hướng về mục tiêu thì tại sao không xuất phát luôn từ mục tiêu ngay từ đầu? Đi ngược từ kết luận về nguyên nhân chẳng phải logic và hợp lý hơn nhiều sao?
+Đó đó chính là lý do phương pháp suy diễn lùi backward training ra rời. Nó chuyển hoàn toàn từ hướng dữ liệu sang hướng mục tiêu go directed
+nghĩa là đi ngược lại quá trình lúc nãy.
+Thay vì xuất phát từ việc West bán tên lửa, AI lấy ngay C hỏi West có phải tội phạm không, làm tâm điểm. Nó lật dở cơ sở dữ liệu để tìm xem có quy luật nào kết luận một người là tội phạm không.
+Có luật bán vũ khí cho kẻ thù đó.
+Vậy để cái luật này được thỏa mãn, cô máy đẻ ra các mục tiêu con. Nó tự giao cho nó ba mục tiêu. Chứng minh West là người Mỹ, chứng minh West bán vũ khí và chứng minh kẻ mua là kẻ thủ.
+Và tiếp tục nó lại lật cơ sở dữ liệu xem có sự kiện nào khớp với các mục tiêu con này không.
+Nhìn chung thì có một phép số xanh phổ biến thế này. Người ta coi for training như một cái camera an minh ghi lại mọi thứ, hy vọng bắt được tội phạm. Còn Bách H training là ông thám tử tài ba đi ngược từ hiện trường vụ án để tìm ra hung thủ.
+Chỗ này mới thực sự thú vị. Nhưng cá nhân tôi thấy ẩn dụ đó chưa lột tả được hết bản chất cấu trúc. Chúng ta nên hình dung nó giống như việc xây một cây cầu nối từ hai bờ thì đúng hơn.
+Xây cầu à? Bạn mô tả thử xem.
+Suy diễn tiến là bạn đứng từ bờ hiện tại ném vô số viên gạch sang bờ bên kia. Hy vọng mớ hỗn độn đó có một đường thẳng chạm đích. Còn suy diễn lùi là bạn đứng ở bờ đích phóng những sợi dây móc ngược về phía các mỏ neo ở bờ xuất phát. Sợi dây nào móc trúng, cây cầu tự động hình thành.
+Một hình ảnh quá trực quan, phóng dây móc tiết kiệm vật liệu hơn rất nhiều vì chỉ phóng dây tới những mỏ neo cần thiết. Hình ảnh đó mô tả cực kỳ chuẩn xác cấu trúc của Prolog, một trong những ngôn ngữ lập trình logic nền tảng của AI học thuật hiện nay.
+Tuy nhiên, tôi đoán là cái thuật toán phóng dây này cũng mang một rủi ro tiềm ẩn nào đó.
+Chắc chắn rồi. Điểm yếu của suy diễn lủi là nó vận hành theo cơ chế tìm kiếm theo chiều sâu depth first search.
+Nghĩa là sao?
+Nghĩa là nó có xu hướng mù quáng tuân theo một nhánh suy luận, cắm đầu lao xuống đáy vực cho đến khi chạm đáy hoặc là vỡ mộng mới thôi.
+Có nghĩa là rất dễ rơi vào một vòng lặp vô tận. Giả sử mục tiêu A yêu cầu phải chứng minh mục tiêu B rồi khốn nỗi mục tiêu B lại đòi hỏi phải chứng minh ngược lại mục tiêu A. Cỗ máy cứ thế loay hoay phóng dây qua lại giữa hai điểm đó mãi mãi.
+Không sai. Hoặc trong các cơ sở dữ liệu có những đường dẫn bị hội tụ. Máy tính có thể phóng hàng ngàn sợi dây từ nhiều nhánh khác nhau nhưng cuối cùng tất cả đều dẫn về cùng một cái mỏ nao bị lỗi.
+Vì nó không không có cái bộ nhớ toàn cục tốt như suy diễn tiến đúng không? Nên nó lặp lại sự thất bại một cách vô cùng cần mẫn và tiêu tốn năng lượng một cách vô ích.
+Đó chính là mặt trái của việc quá tập trung vào một mục tiêu. Nghe qua thì cả tiến và lùi đều khá mong manh nhỉ.
+Thực nếu quan sát kỹ, cả hai phương pháp này đều dựa trên những câu điều kiện nhân quả rất giành mạch. Sách gọi là definite clauses.
+Kiểu như nếu x thì y rất nguyên thủy.
+Đúng. Trong khi đó thông tin thế giới thực thì đầy dãy sự mơ hồ với vô số chữ hoặc và chữ không. Kiểu như người đó không ở hiện trường hoặc là anh ta có đồng phạm.
+À các định dạng mệnh đề bất định
+phải. Cả hai phương pháp suy diễn tiến và lủi chắc chắn sẽ bị đình công hoàn toàn trững những dữ liệu mơ hồ này.
+Đó quả thực là một danh giới khắc nghiệt. Suy diễn tiến hay lùi thì rất nhanh nhưng không bao giờ là đầy đủ. Để ai có thể chứng minh bất kỳ một định lý logic nào đối phó với mọi sự mơ hồ của thực tại các nhà khoa học đã thiết kế ra một quy tắc tối thượng.
+Đó là gì?
+Resolution tức là phương pháp hợp giải. Đây được xem là hệ thống suy luận hoàn chỉnh duy nhất cho mọi cơ sở tri thức logic bậc nhất. Bất chấp thông tin đầu vào phức tạp và rắc rối đến đâu hợp giải cũng xử lý được.
+Tuyệt đối đến vậy sao?
+Đúng vậy. Nhưng để vung được thanh kiếm này, cỗ máy phải làm một việc nghe có vẻ rất man tính phá hủy, đó là định dạng lại toàn bộ cơ sở tri thức.
+Ý bạn là quá trình chuyển đổi về dạng chuẩn hội viết tắt là CNF, conjunctive normal form.
+Chính nó
+thú thực. Nhìn vào quy trình biến đổi CNF, não bộ con người thực sự phản kháng. Tại sao hệ thống phải đập vỡ những câu lệnh Nếu thì đang rất dễ hiểu để nhào nặ thành một đống hỗn độn toàn dấu V với dấu hặc.
+Sự phản kháng đó là điều dễ hiểu vì con người chúng ta suy nghĩ theo luồng nhân quả. Cái phép kéo theo nếu a thì b nó là một cấu trúc có tính định hướng rõ ràng từ quá khú đến tương lai.
+Đúng mất thuận tự nhiên.
+Nhưng máy tính thì không ưu tiên sự định hướng đó. Quá trình chuyển đổi CNF sẽ loại bỏ hoàn toàn các mũi tên nếu thì nó đẩy các dấu phủ định vào sát tận biến số.
+Tức là nó san phẳng mọi cấu trúc phương tạp.
+Hoàn toàn san phẳng. Nó đưa mọi thứ về cùng một mặt phẳng ngang nơi các viên gạch chỉ chứa toàn dấu hoặc và liên kết với các viên gạch khác bằng dấu vả. Hãy tưởng tượng một tòa lâu đài kiến trúc tinh xảo của bạn bị tháo dỡ đập vụn ra thành những khối hình lập phương giống hệt nhau chỉ khác mỗi ký hiệu được khắc trên đó.
+Một hành động hoàn toàn phi nhân tính nhưng lại tối ưu một cách triệt để cho việc tính toán. Vậy câu hỏi tiếp theo là khi đã có bãi gạch CNF tiêu chuẩn đó rồi, thuật toán hợp giải sẽ làm gì với chúng?
+Nó triển khai một chiến lược cực kỳ sắc bén. Nguyên lý chứng minh bằng phản chứng hay refutation complete
+chứng minh bằng phản chứng
+thẳng cái giả định sai trái đó vào giữa bãi gạch CNF.
+Việc này giống như ném một hạt phản vật chất vào môi trường vật chất vậy. Chắc chắn sẽ có sự triệt tiêu.
+Sự triệt tiêu chính là bản chất của hợp giải. Cơ chế của nó là liên tục đập các khối mệnh đề vào nhau để tìm kiếm các ký tự đối lập complementary literals.
+Vậy trọng tâm của quá trình này không phải là sinh ra thông tin mới như suy diễn tiến mà là bào mòn thông tin.
+Tuyệt đối là sự bào mòn. Nếu có một viên gạch P hoặc Q đập vào một viên gạch không P hoặc R thì thành phần P và 0 P sẽ triệt tiêu lẫn nhau đến mất hoàn toàn.
+Tàn dư để lại là một khối mới đó là Q hoặc R.
+Đúng vậy.
+Và hệ thống cứ liên tục va đập trúng như vậy bao mol dần dần đập đi đập lại cho đến khi
+cho đến khi xuất hiện một sự mâu thuẫn tuyệt đối. Nghĩa là hệ thống bị dồn vào thế buộc phải hợp giải A và 0A cùng một lúc.
+Cái này bất khả thi về mặt logic.
+Đúng. Kết quả tạo ra là một mệnh đề rỗng chẳng còn lại một cái gì cả. Và khi hệ thống nhìn thấy cái lõi rỗng đó nó reo lên à h K giả định bị ném vào ban đầu đã phá hủy toàn bộ cấu trúc logic dẫn đến một sự phi lý không thể tồn tại.
+Do đó, giả định ban đầu là sai và từ đó suy ngược ra kết luận ban đầu phải là đúng. Một phương pháp tư duy thực sự rung rợn.
+Rung rợn nhưng hiệu quả.
+Rõ ràng nó không đi tìm chân lý bằng cách xây đấp lập luận mà bằng cách cho các mảnh thông tin chém giết lẫn nhau, loại trừ mọi thứ đối lập. Cho đến khi sự thật là thứ duy nhất còn sót lại, trần trụi và không thể bị phủ nhận.
+Tuy nhiên, bạn cũng phải thấy là cái chiến trường đó đi kèm một chi phí tính toán khổng lồ. Việc cho các khối mệnh đề va chạm ngẫu nhiên có thể tạo ra hàng tỷ tổ hợp vô nghĩa. Cố máy có thể chạy đến khi vũ trụ sụp đổ cũng chưa đối chiếu xong.
+Lại một bài toán về tối ưu
+nên trong kiến trúc AI người ta phải áp dụng các chiến lược thu hệp. Nổi bật nhất trong số đó là ưu tiên mệnh đề đơn. Unit preference.
+Ưu tiên mệnh đề đơn có phải là dùng các viên gạch nhỏ nhất không?
+Khá chính xác. Thuật toán sẽ luôn luôn ưu tiên chọn những mệnh đề ngấn nhất chỉ có một yếu tố để làm tác nhân va chạm. Nếu có một viên gạch ghi chữ A Nó sẽ chộp lấy viên đó và đập thẳng vào viên không A hoặc B hoặc C.
+A, cạch này gọt đ** nhanh hơn rất nhiều soi với việc bắt hai khối khổng lồ chữa hàng chục dấu hoặc va vào nhau.
+Đúng thế. Việc này đảm bảo kết quả của mỗi lần va chạp luôn tạo ra một khối ngắn hơn, thúc đẩy hệ thống lao dốc thật nhanh về phía cái mạnh đề rỗng để chốt hạ vấn đề.
+Thử mương tự lại toàn bộ kiến trúc này xem. Khi thông tin hỗn loạn tràn vào, hệ thống dùng hợp nhất để định danh và khớp các biến số lại với nhau một cách khái quát nhất.
+Ừ.
+Rồi để lần theo dấu vết, nó dùng suy diệt tiến kèm theo các bộ lọc đồng vị phóng xạ ma thuật hoặc nó phóng những rợi dây móc suy diễn lùi từ vạch đích
+đúng
+nhưng khi đối mặt với một thế giới đầy những mạnh để bất định nó thẳng tay san phẳng tất cả về chuẩn kích hoạt cái lò phản ứng hợp giải rồi bào mòn mọi thứ bằng phản chứng để tìm ra lõi sự thật phải công nhận đó chẳng phải là một hệ thống tư duy vô khuyết hay sao một cỗ máy dường như không thể bị đánh bại với bất kỳ định lý toán học nào.
+Sự hoàn mỹ đó chớ trêu thay lại bị đâm thủng bởi một lỗ hồng triết học ở tận cùng cốt lõi của nó. Lỗ hồng triết học. Ý bạn là sao?
+Ở gần cuối chương này, màng tối của ai hiện ra thông qua một định lý toán học kinh điển, định lý không đầy đủ của Gelo.
+Của C Gel.
+Đúng vậy. Mặc dù các nhà khoa học đã chứng minh hợp giải là một phương pháp hoàn chỉnh, có khả năng suy luận ra mọi thứ được bao hàm trong cơ sở trí thức, Cgel lại dùng chính toán học để chứng minh một sự thật cay đắng.
+Sự thật gì cơ?
+Đó là trong bất kỳ hệ thống logic nào đủ mạnh sẽ luôn luôn tồn tại những sự thật hiển nhiên đúng. Nhưng mãi mãi không bao giờ có thể được chứng minh là đúng bằng chính các quy tấp của hệ thống đó.
+Khoa đã, đó là một giới hạn cứng của bản thân vũ trụ từ dươi rồi. Ý bạn là dù cỗ máy AI có sức mạnh phần cứng tiến tới vô cược, tốc độ tính toán ngang vận tốc ánh sáng và chạy thuật toán hợp giải sắc bén đến đâu đi chăng nữa
+thì vẫn sẽ có những chân lý trôi nổi trong hệ thống mà nó vĩnh viễn bất lực trong việc chạm tới.
+Những chân lý không thể chạm tới nghe thật sự ám ảnh.
+Nó là một sự thật mang đầy tính khiêm nhường. Nó nhắc nhở chúng ta rằng cho dù logic bậc nhất có quy mô và quyền năng đến đâu trong việc mua phỏng quá trình tư duy thì thứ tư duy đó vẫn bị giam cầm trong những đường danh giới tuyệt đối của toán học. Máy móc cũng giống như con người, phải học cách chấp nhận có những mệnh đề không bao giờ có thể được xác quyết.
+Một cỗ máy phân tích vô tận nhưng ngay từ đầu đã được thiết kế với những điểm mù không thể xóa bỏ. Nếu ngay cả ngôn ngữ lo dịch bậc nhất nền tảng tối thượng của toán học và trí tuệ nhân tạo cũng hoàn toàn bất lực trước những danh giới này thì liệu sự thông tuệ của máy móc trong tương lai có bao giờ vượt qua được cái bóng của chính nó?
+Đó là một một nút thắt mà có lẽ không một thuật toán nào đủ sức gỡ bỏ.
+Thật là một góc nghìn sâu sắc để khép lại cuộc thảo luận. Cảm ơn quý thính giả đã đồng hành cùng cuộc đào sâu và bộ não logic của máy móc ngày hôm nay. Hẹn gặp lại chúng ta trong những không gian phân tích tiếp theo.

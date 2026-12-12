@@ -1,0 +1,142 @@
+Năm 2016, một cỗ máy tính đã đặt một viên đá đen xuống bàn cờ vây. Và nước đi đó kỳ quạc đến mức các bình luận viên truyền hình vốn đều là những kiện tướng hàng đầu thế giới. Họ đã thực sự bật cười.
+Đúng rồi, lúc đó ai cũng nghĩ là máy tính bị lỗi.
+Chính xác. Họ gọi đó là một sai lượm đáng xấu hổ, kiểu như một lỗ hổng ngớ ngẩn của hệ thống vậy. Đó chính là nước đi 37 nổi tiếng. Nhưng mà ừ nụ cười của họ tắt liệm chỉ vài chục phút sau đó. Nước đi bị coi là lội ấy, không chỉ định đoạt chiến thắng của ván đấu mà nó còn vạch trần một sự thật cực kỳ chấn động
+rằng cỗ máy đó đã nhìn thấy một chiến lược sâu thẩm mà trí tuệ loài người trong suốt hàng ngàn năm lịch sử ờ chưa từng chạm với
+chuẩn luôn. Chào mừng những người yêu thích học hỏi đã quay trở lại với hành trình khám phá tri thức hôm nay. Nguồn tài liệu mà chúng ta sẽ mổ sẻ không gì khác chính là cuốn sách được mạnh danh là Kinh Thánh của ngành trí tuội nhân tạo.
+Cuốn Artificial Intelligence A Modern Approach ấn bản thứ tư
+đúng vậy. Tác giả vĩ đại Stuart Russell và Peter Novic. Trọng tâm của chúng ta hôm nay là chương 6 có tựa đề Adversarial Search and Game. tìm kiếm đối kháng và trò chơi. Được rồi, hãy cùng bóc tách vấn đề này. AI thì rõ ràng là không có cảm xúc, không biết sợ hãi. Vậy làm thế nào những dòng cốt vô chi lại có thể lừa phỉnh và đánh bại những bộ óc thiên tài nhất của nhân loại?
+Ừ, đó thực sự là một quá trình tiến hóa vô cùng thú vị.
+Nhưng mà trước khi chúng ta đi sâu vào thuật toán, tôi luôn thắc mắc điều này. Tại sao các nhà khoa học máy tính lại ám ảnh với việc dạy AI chơi game đến vậy? Ý tôi là cờ vua hay cờ vây thì có liên quan gì đến việc chế tạo trí tuệ nhân tạo cho thế giới thực?
+À thì có một lý Lý do rất thực dụng đằng sau sự ám ảnh đó. Thế giới thực của chúng ta nói thẳng ra là một mớ bòng bong, có quá nhiều biến số, tự thời tiết cảm xúc con người cho đến những thông tin bị che giấu,
+kiểu như mọi thứ đều khó lường.
+Đúng rồi, nếu bạn muốn thưởng nghiệm một trí tuệ nhân tạo mới sinh ra trong cái thế giới đó, nó sẽ bị nhiễu loạn ngay lập tức. Nhưng một trò chơi cơ bàn thì lại là một vũ trụ thu nhỏ hoàn hảo.
+Vũ trụ thu nhỏ?
+Đúng, loạt chơi cực kỳ nghiêm ngặt, ầm, không có yếu tố may rủi như đổ xúc sóc hay rút bài. Mọi thông tin đều đều phơi bày rõ ràng trên bàn cờ. Số lượng trạng thái dù khổng lồ đến đâu thì về mặt toán học nó vẫn là một con số hữu hạn.
+A hiểu.
+Thế nên đối với các nhà nghiên cứu, bàn cờ chính là một chiếc đĩa petry trong phòng thí nghiệm. Nó tạo ra một môi trùng thuần khiếp nhất để đo lường khả năng tư duy chiến lược. Thử nghĩ mà xem, nếu một AI không thể lập luận logic trong một thế giới có luật lệ rõ ràng như cờ vua,
+thì làm sao chúng ta dám giao cho nó việc điều khiển xe tự lái trên một ngã tư hỗn loạn, đúng không?
+Chính xác là như vậy. Làm sao dám cho nó quản lý lưới điện quốc gia được?
+Hiểu rồi. Rồi, giống như việc chúng ta phải học cách giữ thăng bằng chín chiếc xe đạp của bánh phụ trước khi thực sự lao ra đường cao tốc vậy. Vậy thì để đánh bại đối thủ, trước tiên AI phải nhìn trò chơi không phải là những mảnh gỗ hay viên đá mà là
+mà là một mạng lưới các khả năng toán học.
+Đúng. Vậy những nhà khoa học máy tính thế hệ đầu tiên đã dạy AI xây dựng thế giới quan đó như thế nào?
+Nền tảng đầu tiên, thứ định hình toàn bộ tư duy đối kháng của AI chính là một thuật toán có tên là Minimx. Nó xoay quanh một khái niệm cốt lõi gọi là cây trò chơi tức là game truy.
+Cây trò chơi nghe có vẻ tượng hình nhỉ.
+Ờ cốt lõi của nó dựa trên kịch bản có hai người chơi thường được gọi tắt là Max và Min. Max đại diện cho AI luôn tìm cách tối đao hóa điểm số của mình. Ngược lại Min đại diện cho đối thủ và từ góc nhìn của AI, Min luôn tìm mọi cách để dìm điểm số của Max xuống mức tối thiểu.
+Khoan đã, tôi hiểu ý tưởng vẽ ra các viễn cảnh. Giống như khi mình cãi nhau với ai đó, mình hay lầm nhẩm trong đầu là ờ nếu mình nói câu này họ sẽ vặn lại thế kia, rồi mình sẽ chốt hạ bằng câu này cho họ cạn lời luôn. H, đúng một sự so sánh rất thực tế.
+Nhưng mà đó chỉ là vài bước thôi. Máy tính nó vẽ cái cây giả định này như thế nào? Nó tính đến thận đâu?
+Hãy lấy ví dụ đơn giản nhất là cho thích thắc thâu đi. Cho cơ caro 3 x 3 ấy. Từ một bàn cơ trống, Max có chín lựa chọn để đánh dấu X.
+Ừ.
+Từ mỗi một lựa chọn trong số chín lựa chọn đó, cái cây sẽ trẻ ra tám nhánh tượng trưng cho tám lựa chọn đánh dấu Âu của Min. Rồi từ mỗi nhánh của Min lại chẻ ra bảy nhánh cho Max. Cứ liên tục rẽ nhánh như vậy. cho đến khi ván cờ kết thúc.
+Wow! Vậy là nó rẽ nhánh cho đến nước đi cuối cùng luôn.
+Đúng vậy. Những điểm kết thúc này được gọi là các nút lá. Tại đây, máy tính sẽ gán một giá trị kiểu như cộng 1 nếu mắc thắng, trừ 1 nếu min thắng và nếu hỏa.
+Và sau đó thì sao?
+Lúc này phép màu thực sự mới bắt đầu. Thuật toán sẽ làm một việc gọi là tính ngược giá trị từ đáy cây lên trên đỉnh. Nó tự nhủ là ở ở lừa tiếp theo của Min chắc chắn min sẽ chọn nhánh mang lại giá trị -1 để hại mình. Vậy nên ở lượt hiện tại mình phải né nhánh đó ra và chọn nhánh dẫn đến cộng 1.
+À tôi hiểu rồi. Nguyên ly tối thượng của Minimix là một sự bi quan tuyệt đối. Nó luôn giả định đối thủ là một kẻ hoàn hảo, không bao giờ mắc sai lầm và luôn chọn đòn hiểm độc nhất để dáng vào mình.
+Chính xác.
+Đây là một lối tư duy rất thú vị và thực ra tôi thấy nó cực kỳ phổ biến trong đời thực, đặc biệt là trong lĩnh vực an ninh mạng. Khi xây dựng hàng rào bảo vệ, các kỹ sư không mong đợi hacker sẽ lóng ngóng mắc lỗi đâu. Họ phải giả Hacker sẽ tìm ra con đường tàn phá n** nề nhất, từ đó mới tìm cách bít lỗ hỏng.
+Một ví dụ rất hay, nó chính là tư duy phòng thủ tối đa.
+Nhưng mà chờ một chút, quay lại với cái cây trò chơi đó, nếu thuật toán bắt buộc phải duyệt qua tất cả mọi ngóc ngách của tương lai cho đến khi ván cờ kết thúc thì với tích tắc tâu có vẻ dễ vì chỉ có chín ô. Nhưng cờ vua thì sao? Trong cuốn sách có nói hệ số rẽ nhánh trung bình của cờ vua là khoảng 35.
+Đúng, trung bình mỗi lượt có 35 lựa chọn.
+Và một ván cửa dài trung bình 80 nước. Nếu tôi không lầm, điều đó có nghĩa là 35 nhân lên 80 lần. Cái cây đó sẽ phình to đến mức nào? Máy tính làm sao chứa nổi khối dữ liệu đó?
+Điều thú vị ở đây là nó không thể chứa nổi. Con số 35 lũy thừa 80 thực sự là một con quái vật toán học. Giới chuyên môn gọi đó là hiện tượng bùng nổ tổ hợp.
+Khủng khiếp đến vậy sao?
+Để dễ hình dung nhá, số lượng trạng thái có thể xảy ra trên một bàn cờ vua còn nhiều hơn tổng số nguyên tử tồn tại trong toàn bộ vũ trụ có thể quan sát được.
+Trời đạ thật á. Nhiều hơn cả số nguyên tử trong vũ trụ.
+Đúng vậy. Thuật toán Minimx là hoàn hảo về mặt lý thuyết. Nếu một cỗ máy có vô hạn thời gian và vô hạn bộ nhớ, nó sẽ dùng Minimx để tính toán mọi khả năng và không bao giờ biết thua là gì.
+Nhưng thực tế thì
+dùng Mini Max thuần túy để giải quyết cờ vua, mặt trời sẽ nguội lạnh và phình to nuốt chưởng trái đất trước khi nó tính xong nước đi đầu tiên.
+Ôi trời.
+Do đó, bài toán đặt ra cho ngành AI không phải là làm sao để tính toán mọi thứ mà là làm sao để biết cách phớt lờ một cách có chiến thuật.
+Đây mới là phần thực sự thú vị. Nghĩa là AI phải học cách trở nên lười biếng nhưng là sự lười biếng của một thiên tai. Kiểu như chỉ nhìn lướt qua là biết đâu là ngõ cụt và không thèm bận tâm đến nó nữa.
+Chuẩn luôn. Và sự lười biếng thiên tài đó mang tên là cắt tỉa Alpha Beta. Bản chất của thuật toán này là giúp Minimx toán học hóa cái trực giác loại trừ của con người.
+Nó hoạt động như thế nào?
+Nó theo dõi hai giá trị. Ansa là giá trị tốt nhất hiện tại mà Marx nắm chắt trong tay dọc theo con đường đang đi. Còn beta là giá trị tốt nhất dành cho min.
+Ừ. Nghe vẫn hơi trừu tượng.
+Cách nó hoạt động khá logic thế này. Nếu bạn là Marx đang khám phá một nhánh nước đi Và bạn nhận ra đối thủ tức là Min có một đòn phản công ở nhánh đó khiến kết quả tồi tệ hơn cả con đường an toàn mà bạn đã tìm thấy ở nhánh trước.
+Thì sao?
+Thì bạn lập tức cắt đứt toàn bộ phần còn lại của nhánh đang xét. Bạn không cần phải xem xét hàng tỷ viễn cảnh tồi tệ đằng sau đòn phản công đó nữa. Vì bạn biết chắc chắn Min sẽ dùng đòn đó để trừng phạt bạn nên bạn đơn giản là sẽ không bao giờ chọn nhánh đón ngay từ đầu.
+À bằng cách chặt bỏ những nhánh vô dụng này. Cắt tỉa Alpha Beta giúp tiết kiệm được tài nguyên.
+Đúng. Nó có thể giúp giảm tới một nửa số lượng nước đi phải tính toán.
+Cách giải thích này khiến tôi tin tưởng ngay đến việc chúng ta đi mua sắm. Giả sử tôi có ngân sách đúng 50 đô la để mua một chiếc áo khoác. Tôi rẽ vào một lối đi trong trung tâm thương mại, lật nhãn giá của chiếc áo đầu tiên lên và thấy con số 1000 đô.
+Bạn sẽ quay xe luôn đúng không?
+Đúng. Phản xạ tự nhiên là tôi sẽ quay lưng bước ra khỏi toàn bộ lối đi đó ngay lập tức. Tôi không cần phải tiến sâu vào trong để xem những chiếc áo phía sau màu gì, đính bao nhiêu cây cúc hay được làm bằng lụa gì. Cái lối đi đó đã bị cắt tỉa ngay lập tức khỏi bộ não để tiết kiệm năng lượng.
+Một sự so sánh rất hoàn hảo cho thuật bán nuôi.
+Nhưng thừa chuyên gia dù cắt đi một nửa 35 lũy thừa 40 vẫn là một con số khổng lồ. Chắc chắn chỉ cắt tỉa thôi là chưa đủ để siêu máy tính deep blue của IBM đánh bại kiện tướng cờ vua Gary Casparov vào năm 1997 chứ.
+Ừ, bạn nói đúng. Alpha Beta chỉ là một nửa công thúc thôi. Nửa còn lại dựa trên di sản của Cloud Shannon, một trong những ông tổ của lý thuyết thông tin.
+Cloud Shannon đã đề xuất điều gì?
+Năm 1950, ông ấy đề xuất hai chiến lược Type A và Type B. Và mấu chốt là thay vì cố nhìn đến tận đáy của ván cờ, AI chỉ nên nhìn sâu một số bước nhất định thôi. Ví dụ như tám hoặc 10 nước đi rồi dừng lạc.
+Dừng lại giữa chừng thì làm sao biết thắng hay thua.
+Tại điểm dừng đó, AI sẽ sử dụng một hàm đánh giá Huristics để chấm điểm tình trạng bàn cờ hiện tại.
+Hàm đánh giá này dựa trên cái gì?
+Nó là sự đúc kết từ hàng trăm năm tri thức cờ vũ của con người. Nó dạy cho máy tính rằng ờ tượng thì trị giá ba điểm, xe thì 5 điểm, hậu thì 9 điểm, kiểm soát vùng trung tâm thì được cộng điểm, phòng thủ vua hở sườn thì bị trừ điểm. Đại loại vậy.
+Vậy blue đã kết hợp cả hai thứ này.
+Đúng. Deep blue là một tuyệt tác kỹ thuật. Nó dùng phần cứng khổng lồ để tính quán 100 triệu vị trí mỗi giây. Dùng cắt tẻ Alpha Beta để chặt bỏ các nước đi ngớ ngẩn và dùng hàm đánh giá chứa đầy kinh nghiệm của các đại kiện tướng để dự bán ai đang nắm lợi thế.
+Việc Kasparov gục ngã trước cõ máy này thực sự đã dáng một đòn mạnh vào niềm kiêu hãnh của nhân loại. Bởi vì cờ vua từng được coi là đỉnh cao tuyệt đối của trí tuệ con người.
+Đó là một cột mốc lịch sử không thể phai mờ.
+Nhưng điều này dẫn đến một sự mâu tuấn lớn trong lịch sử AI mà tôi muốn chúng ta món sẻ. Nếu chúng ta đã tạo ra được công thức chiến thắng, tức là đưa cho AI một thanh mã tấu Alpha Beta để chặt đứt các lựa chọn tồi tệ, kết hợp với một thang điểm để đánh giá quân cờ và công thức đó đã phá đảo hoàn toàn cờ vua. Vậy tại sao giới khoa học lúc đó lại trùn bước và cho rằng phải mất cả thế kỷ nữa AI mới động đến được cờ vây? Ý tôi là cờ nào cũng là cờ trên bàn thôi. Tại sao không ném chính thanh mã tấu đó sang bàn cờ vây?
+Ờ Bởi vì cờ vây không phải là một cái hồ lớn hơn cờ vùa. Nó là một đại dương khác biệt hoàn toàn về mặt vật lý học. Thanh mã tấu Alpha Beta gãy vụn trước cờ vây vì hai nguyên nhân chí mạng.
+Nguyên nhân đầu tiên là gì?
+Thứ nhất là độ rộng của cái cây trò chơi. Hệ số rẽ nhánh của cờ vua là 35 nhưng trên bàn cờ vây 19 x 19 con số đó vọt lên tới 361 ở nước đi đầu tiên.
+361 gấp 10 lần cửa vua.
+Đúng vậy. Sự bùng nổ tổ hợp này quá khủng khiếp khiến phương pháp cắt tỉa không thể tiến đủ. sâu để mang lại bất kỳ ý nghĩa nào. Nhưng nguyên nhân thứ hai mới thực sự là đòn kết liễu.
+Nó là gì?
+Hàm đánh giá của Shannon hoàn toàn vô dụng với cờ vầy.
+Vô dụng. Tại sao? Không phải chúng ta cũng có thể gán điểm cho các viên đá sao?
+Không hề. Trong cờ vua, các quân cờ có hệ thống phân cấp rõ ràng, hậu mạnh hơn tốt. Nhưng trong cờ vây, tất cả các viên đá đen và trắng đều có giá trị tuyệt đối bằng nhau.
+À, một viên đá xuống bàn đều giống hệt viên khác.
+Chính xác. Sức mạnh của chúng không nằm ở bản thân viên đá. mà nằng ở vị trí tương đối và hình khối chúng tạo ra trên toàn bộ mặt bàn. Một biến đá xuống góc bàn có vẻ hoàn toàn vô nghĩa ở hiện tại, nhưng 50 nước đi sau, nó bất ngờ trở thành con mắt sống cứu cả một vùng quân rộng lớn.
+Thật sự là quá hách não.
+Bàn cờ vây biến động liên tục, tính toàn triệt của nó khiến việc gán điểm số cộng 3 hay5 cho một thế trận giữa trường là điều bất khả thi với tư duy tuyến tính. Cờ vây đòi hỏi trực giác, thứ mà người ta tin rằng máy móc không bao giờ có được.
+Vậy nếu máy tính không thể đến điểm tướng viên đá cũng không thể chặt cành vì cái cây quá rậm rạp. Rốt cuộc các nhà khoa học đã làm cách nào để tìm ra lối thoát? Lần này không thể lời biếng có chiến thuật nữa rồi. Họ đã vứt bỏ hoàn toàn lối tư duy truyền thống. Họ chuyển sang một phương pháp mang tên Montecalo Tre Search gọi tắt là MCTS.
+Montecalo có liên quan gì đến sòng bạc Montecalo không?
+Có. Đấy, thuật toán này dựa trên lý thuyết xác suất ngẫu nhiên. Thay vì cố gắng vẽ ra một cái cây khổng lồ và đánh giá tĩnh từng vị trí, MCTS sử dụng một cơ chế gọi là mô phỏng hay playouts.
+Mô phỏng như thế nào? Khi đứng trước một quyết định, máy tính sẽ đóng vai cả hai người chơi và từ điểm đó nó chơi hết vắn cờ một cách ngẫu nhiên cho đến khi phân định thắng tua.
+Khoan khoan đã, chơi ngẫu nhiên. Chẳng lẽ cỗ máy thông minh nhất thế giới lại giải quyết bài toán phức tạp nhất thế giới bằng cách nhắm mắt đi bừa rồi tính kết quả.
+Nó không chỉ làm việc này một lần mà là hàng trúc ngăn lần cho một nước đi tiềm năng. Bằng cách thống kê số trận thắng, thua, hòa, từ hàng vạn ván đấu ảo đó, nó tính ra được tỉ lệ phần trăm chiến thắng. Thức đo sắc suất động này đã giải quyết bài toán hà đánh giá mà cờ vây đặt ra.
+Nhưng mà nghe nó vẫn giống trò thử vận may hơn là một tư duy thiên tài. Nếu chỉ đi ngẫu nhiên thì làm sao nó tìm ra được những chiến thuật tinh vi?
+Đó là một sự phản biện rất sắc bén. Sự thật là nó không ngẫu nhiên một kiếp mù quáng. Cốt lõi của MCTS là quản lý sự ngẫu nhiên đó thông qua một bài toán cân bằng vĩ đại giữa khám phá exploration và khai thác exploitation.
+Khám phá và khai thác.
+Sự cân bằng này được điều khiển bởi một công thức toán học tên là UCB1. Chúng ta không cần đi sâu vào phương trình nhưng logic của nó rất gần gũi với quyết định của con người.
+Nghe hấp dẫn đấy, hãy cho tôi một ví dụ.
+Hãy tưởng tượng bạn đang ở một thành phố mới và muốn đi ăn tối. Bạn có thể chọn quay lại nhà hàng tối qua mà bạn biết chắc chắn là rất ngon.
+Đó là khai thác đúng không? Sử dụng thông tin đã biết để tối đa hóa lợi ích.
+Chuẩn luôn. Hoặc bạn có thể liều lĩnh bước vào một quán ăn lục sụp chưa từng thử nghiệm ở góc phố. Có thể nó rất tệ nhưng cũng có thể nó ẩn chứa món ăn ngon nhất đời bạn.
+Và đó là khám phá.
+MCTS liên tục thực hiện màn rằng co này. Nó phân bổ nhiều mua phỏng hơn cho những nước đi có vẻ dẫn đến chiến thắng. Nhưng thuật toán UCB1 luôn buộc nó phải định kỳ thử nghiệm những nước đi ít được chú ý hơn để đảm bảo không bỏ sót một viên ngọc quý nào.
+A, việc này làm tôi nhớ lại chính nước đi 37 của Alphago mà chúng ta đã nói ở phần đầu. Lý do con người bật cười là vì nước đi đó đi ngược lại mọn nguyên tắc truyền thống mà các cao thủ truyền tay nhau qua hàng thế kỷ.
+Đúng thế.
+Hàng ngàn năm nay, con người đánh giá nước cờ dựa trên kinh nghiệm, văn hóa và những định kiến về cái gì là đẹp, cái gì là là chuẩn mực. Nhưng MCTS của Alpha thì không có cái tôi. Nó không quan tâm nước đi đó trông có thanh lịch hay không.
+Nếu chúng ta liên kết điều này với bức tranh toàn cảnh, AI chỉ thực hiện hàng vạn phép thử trong tâm trí và công thức xác suất lạnh lùng nói với nó rằng ở nước đi kỳ quặc này mang lại 65% cơ hội chiến thắng, trong khi nước đi truyền thống chỉ mang lại 50%.
+Kinh ngạc thật. Bằng cách đánh giá qua xác suất thay vì đĩnh kiến, AI đã nhìn thấy một chân lý mà loài người hoàn toàn mù tịt.
+Đó chính là điểm bùng nổ của trí tuệ nhân tạo hiện đại. Alpha Cô đã chỉ ra rằng đôi khi kinh nghiệm của con người lại chính là trẩn nhà kìm hãn sơ phát triển,
+thực sự là một cái tát vào sự kiêu ngạo của chúng ta.
+Tuy nhiên, Alpha vẫn mang trong mình một vết tích của loài người. Để biết cách chơi ở những ván mô phòng đầu tiên, nó vẫn phải học từ cơ sở dữ liệu hàng trăm ngàn ván cởi lịch sử do con người chơi. Nghĩa là nó khởi đầu bằng cách bắt chớp chúng ta.
+Ờ, nó vẫn cần sách giáo khoa của loài người.
+Ừ, các nhà nghiên cứu tại Deep Mind đã tự hỏi: "Điều gì sẽ xảy ra nếu chúng ta loại bỏ hoàn toàn con người khỏi phương trình?"
+Loại bỏ hoàn toàn á?
+Đúng. Nếu chúng ta không cho AI xem bất kỳ một ván cửa nào, không dạy nó một chiến thuật nào, chỉ ném cho nó luượt chơi cơ bản nhất và nói tự học đi. Câu hỏi đó nghe giợn tóc gái thật. Rút phích cắm dữ liệu lịch sử, một bảng trắng hoàn toàn. Theo như nguồn tài liệu, phiên bản đó chính là Alpha Zero ra mắt năm 2018 phải không?
+Đúng vậy. Nó bắt đầu với tư cách là một tabula rasa, một tâm chỉ trống rỗng và phương pháp nó sử dụng là tự chơi hay self play. Nó tự phân thân ra làm hai, đánh với chính mình hàng triệu ván cờ, liên tục cập nhật xác. và chiến thuật qua mỗi lần thua.
+Và kết quả thì sao?
+Chỉ trong vòng vài ngày, nó tự tái khám phá lại toàn bộ tri thức cờ bàn mà nhân loại mất hàng thiên niên kỳ mới tích lũy được. Rồi nó vượt qua tất cả, đè bẹp cả Alpha Go và nhà vô địch cờ vua máy tính Stockfish.
+Vài ngày thay cho hàng ngàn năm,
+khi các đại kiện tướng nhìn Alpha Zero chơi, họ mô tả nó giống như một sinh vật ngoài hành tinh, hy sinh các quân cờ một cách điên dổ nhưng đầy tím hữu cơ. Kiện tướng Keji đã phải thốt lên rằng nó giống như một vị thần.
+Vậy Tất cả những điều này có ý nghĩa gì? Ý tôi là khi chúng ta bước lùi lại và nhìn vào toàn bộ bức tranh này, tôi vẫn có một sự trăn trở.
+Bạn trăn trở điều gì?
+Máy tính trở thành vị thần cờ bàn thì rất thú vị trên mặt báo. Nhưng ở ngoài đời thức, chúng ta đâu có giải quyết các vấn đề sinh tử của nhân loại bằng cách chơi cờ với chúng. Việc hàng ngàn nhà khoa học ưu tú và hàng tỷ đô la được đổ vào Minimx, Alpha Beta hay Monte Carlo Trearch rốt cuộc thì mang lại ý nghĩa gì cho cuộc sống của những người không bao giờ đụng đến màn cờ vây?
+Điều này đã ra một câu hỏi quan trọng và cũng là cốt lõi để khép lại chủ đề này. Các thuật toán này chưa bao giờ thực sự được sinh ra chỉ để giải trí. Như chúng ta đã nói ở đầu cuộc trò chuyện, ban cơ chỉ là phong tập ZM cho các hệ thống ra quyết định phức tạp.
+Phòng tập ZM cho AI.
+Khi một AI học cách cân bằng giữa khám phá và khai thác trong thuật toán Monte Carlo, đó chính xác là kỹ năng nó dùng để mô phỏng và dự đoán sự hỗn loạn của thị trường tài chính. Nơi đó cũng có hàng triệu tác nhân mua bán đan sen như một trò chơi đối kháng khổng lồ. À ra là vậy.
+Tư duy giả định đối thủ để tìm đường đi tối ưu chính là cốt lõi của các phần mềm quản lý logistic toàn cầu hay hệ thống an ninh mạng quốc gia. Quan trọng nhất, sự đột phá của Alpha Zero, khả năng học từ con số 0 đang được ứng dụng để mô phỏng sự gập cấu trúc của protein trong y học như hệ thống Alpha chẳng hạn.
+Tức là nó dùng tư duy bán cờ để chữa bệnh.
+Bằng cách không dựa dẫm vào những giả định lệ sửu của con người, AI có thể khám phá ra các phương thuốc mới hoặc vật liệu mới mà các nhà khoa học đã bỏ lỡ. Chỉ vì chúng ta bị kẹ trong những lối tư duy. truyền thống
+thực sự mở mang tầm mắt. Vậy là qua hành trình bóc tách chương sáu này, chúng ta đã chứng kiến ba nước thang tiến hóa kinh ngạc của trí tuệ nhân tạo.
+Ba nước thang rất rõ ràng.
+Nước thang đầu tiên là Minimx, sức mạnh tính toán thô bạo, vạch ra mọi tương lai để tránh những đòn hiểm độc của đối thủ. Khi sự thô bạo đó va phải giới hạn vô tận của vũ trụ, AI tiến lên nước thang thứ hai là cắt tỉa Alpha Beta, học được nghệ thuật phớt lờ những thứ vô nghĩa để tập trung năng lượng.
+Và cuối cùng là trước sự hỗn loạn sâu thảm của cờ vây.
+AI bước lên nước thang. của Monte Carlo Research và tự học Alpha Zero dùng xác suất thay vì định kiến để chạm tới những chân lý hoàn toàn mới mẻ. Đối với những người luôn khao khát học hỏi, bài học ở đây vượt xa khỏi những dòng code. Trong một thế giới quá tải thông tin, có lẽ đôi khi cách tốt nhất không phải là cố gắng phân tích mọi thứ
+mà là biết dứt khoát bỏ qua những nhánh vô ích.
+Đúng vậy. Và luôn giữ được sự dũng cảm để thử nghiệm những nước đi mới lạ thay vì bám víu vào kinh nghiệm cụ. Và trước khi chúng ta chia tay, tôi muốn để lại một câu hỏi. Chúng ta đã thấy AI chỉ mất vài ngày để tự học và lật đổ hàng ngàn năm kinh nghiệm cơ bàn của nhân loại bằng cách vứt bỏ hoàn toàn định kiến của con người.
+Một sự thật khá đáng sợ.
+Vậy khi các hệ thống này bắt đầu áp dụng lối tư duy tờ giấy trắng đó vào việc giải quyết các cuộc khủng hoảng thực sự như biến đổi khí hậu, khủng hoảng kinh tế hay y học, Li AI có sắp sửa vạch trần cho chúng ta thấy rằng những cách tiếp cận mà nhân loại đinh ninh là đúng đắn suốt nhiều thế kỷ qua, hóa ra lại là một sai lầm to lớn, y như nước đi 37 trước khi ván cờ ngã ngũ hay không
+đó. thực sự là một câu hỏi đáng để suy ngẫm.
+Cảm ơn mọi người đã đồng hành cùng chúng tôi và hẹn gặp lại trong cuộc hành trình khám phá tiếp theo.
