@@ -14,6 +14,7 @@
   * [Chapter 08 First-order Logic](chapters/chapter_08_first_order_logic.md)
   * [Chapter 09 Inference in First-order Logic](chapters/chapter_09_inference_in_first_order_logic.md)
   * [Chapter 10 Knowledge Representation](chapters/chapter_10_knowledge_representation.md)
+  * [Logic bổ sung (Ch 7–10)](chapters/logic_bo_sung.md)
   * [Chapter 11 Automated Planning](chapters/chapter_11_automated_planning.md)
   * [Chapter 12 Quantifying uncertainty](chapters/chapter_12_quantifying_uncertainty.md)
   * [Chapter 13 Probalilistic Reasoning](chapters/chapter_13_probalilistic_reasoning.md)
