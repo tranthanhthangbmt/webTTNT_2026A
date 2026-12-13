@@ -752,14 +752,14 @@
 
       // Chuyển slide tiếp theo
       if (currentSlideIndex < TOTAL_SLIDES) {
-        showSlide(currentSlideIndex + 1);
+        showSlide(currentSlideIndex + 1, true);
       }
     }
 
     closeVideoBtn.addEventListener('click', closeVideo);
 
     /* ================= LOGIC CHÍNH ================= */
-    async function showSlide(index) {
+    async function showSlide(index, autoPlay = true) {
       // Validate index
       if (index < 1) index = 1;
       if (index > TOTAL_SLIDES) index = TOTAL_SLIDES;
@@ -788,13 +788,20 @@
         // Tuyệt đối không await việc tải Ảnh ở đây, vì khi tắt màn hình, 
         // trình duyệt (đặc biệt iOS/Android) sẽ ngưng tải Image khiến Audio không bao giờ được play.
         slideAudio.src = `${AUDIO_PREFIX}${index}${AUD_EXT}`;
-        
-        slideAudio.play().then(() => {
-          startAutoScrollIfNeeded();
-        }).catch(err => {
-          console.log("Autoplay blocked or waiting for interaction", err);
-          playPauseBtn.innerHTML = '▶️'; 
-        });
+        progressBar.style.width = '0%';
+        currentTimeEl.textContent = '00:00';
+        totalDurationEl.textContent = '00:00';
+
+        if (autoPlay) {
+          slideAudio.play().then(() => {
+            startAutoScrollIfNeeded();
+          }).catch(err => {
+            console.log("Autoplay blocked or waiting for interaction", err);
+            playPauseBtn.innerHTML = '▶️';
+          });
+        } else {
+          playPauseBtn.innerHTML = '▶️';
+        }
 
         // 2. Tải ảnh chạy ngầm, xong lúc nào thì hiển thị lúc đó
         resourceManager.loadImage(index).then(() => {
@@ -815,7 +822,7 @@
       } catch (error) {
         console.error(error);
         showLoading(true, "Mạng không ổn định. Đang thử lại...");
-        setTimeout(() => showSlide(index), 3000);
+        setTimeout(() => showSlide(index, autoPlay), 3000);
       }
     }
 
@@ -874,7 +881,7 @@
       } else {
         // Normal flow
         if (currentSlideIndex < TOTAL_SLIDES) {
-          showSlide(currentSlideIndex + 1);
+          showSlide(currentSlideIndex + 1, true);
         }
       }
     });
@@ -906,11 +913,13 @@
     });
 
     prevBtn.addEventListener('click', () => {
-      if (currentSlideIndex > 1) showSlide(currentSlideIndex - 1);
+      const shouldPlay = !slideAudio.paused && !slideAudio.ended;
+      if (currentSlideIndex > 1) showSlide(currentSlideIndex - 1, shouldPlay);
     });
 
     nextBtn.addEventListener('click', () => {
-      if (currentSlideIndex < TOTAL_SLIDES) showSlide(currentSlideIndex + 1);
+      const shouldPlay = !slideAudio.paused && !slideAudio.ended;
+      if (currentSlideIndex < TOTAL_SLIDES) showSlide(currentSlideIndex + 1, shouldPlay);
     });
 
     autoscrollBtn.addEventListener('click', () => {
@@ -1027,15 +1036,17 @@
       // Khởi tạo Media Session Action Handlers
       if ('mediaSession' in navigator) {
         navigator.mediaSession.setActionHandler('previoustrack', () => {
-          if (currentSlideIndex > 1) showSlide(currentSlideIndex - 1);
+          const shouldPlay = !slideAudio.paused && !slideAudio.ended;
+          if (currentSlideIndex > 1) showSlide(currentSlideIndex - 1, shouldPlay);
         });
         navigator.mediaSession.setActionHandler('nexttrack', () => {
-          if (currentSlideIndex < TOTAL_SLIDES) showSlide(currentSlideIndex + 1);
+          const shouldPlay = !slideAudio.paused && !slideAudio.ended;
+          if (currentSlideIndex < TOTAL_SLIDES) showSlide(currentSlideIndex + 1, shouldPlay);
         });
       }
       
-      // Bắt đầu
-      showSlide(currentSlideIndex);
+      // Khởi tạo slide đầu tiên ở trạng thái tạm dừng (không tự động phát)
+      showSlide(currentSlideIndex, false);
     });
   </script>
 </body>

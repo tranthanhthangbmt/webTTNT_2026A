@@ -397,7 +397,7 @@ So khớp hình ảnh/đối tượng: tính năng, đường nét, vùng, v.v.
 #### **Video**
 
 <div class="pdf-container" style="margin-bottom: 20px;">
-  <iframe src="video/Chapter27/index.html" width="100%" height="100%"></iframe>
+  <iframe src="video/Chapter27/index.html" width="100%" height="100%" loading="lazy" allowfullscreen allow="fullscreen"></iframe>
 </div>
 
 #### **Trắc nghiệm**

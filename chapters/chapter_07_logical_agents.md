@@ -21,7 +21,7 @@
 #### **Video**
 
 <div class="pdf-container" style="margin-bottom: 20px;">
-  <iframe src="video/Chapter07/index.html" width="100%" height="100%"></iframe>
+  <iframe src="video/Chapter07/index.html" width="100%" height="100%" loading="lazy" allowfullscreen allow="fullscreen"></iframe>
 </div>
 
 #### **Video Podcast**
