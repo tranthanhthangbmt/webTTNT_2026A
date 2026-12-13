@@ -1,129 +1,243 @@
-Thường thì khi chúng ta nghĩ về việc thực hiện một mục tiêu hàng ngày, mọi thứ diễn ra kiểu kiểu rất là mượt mà.
-Ừ, gần như là vô thức luôn.
-Đúng vậy. Lấy ví dụ như việc đi lấy một ly cà phê vào buổi sáng chẳng hạn, chúng ta chỉ cần một ý nghĩ xẹt qua trong đầu là a mình muốn cà phê.
-Thế là cơ thể tự động thực hiện một chuỗi phép màu vật lý, đứng lên khỏi ghế này, rồi bước đi trên sàn nhà mà không vắp ngã.
-Chính xác. Rồi đưa tay mở tù, ước lượng lực cầm để lấy cái ly ra, rót cà phê mà không làm tran. Đối với con người, mọi thứ giống như một dòng chảy tự nhiên vậy. Chúng ta ch chả căn một nỗ lực tính toán nào cả.
-À, đó là bởi vì não bộ của con người sở hữu một khả năng trều tượng hóa cực kỳ hoàn hảo. Chúng ta ờ không bao giờ phải nghĩ đến mức độ cơ bắp.
-Ý là sao nhỉ?
-Ý tôi là không ai tự nhầm trong đầu kiểu. Bây giờ mình sẽ co cơ đùi trái 20%, gập đầu gối 30 độ, rồi dịch chuyển trọng tâm cơ thể sang phải 15 cm.
-Ồ, đúng thật. Nghe cứ như robot ấy.
-Chuẩn luôn. Chúng ta bỏ qua toàn bộ sự phức tạp cơ học đó và chỉ tập trung vào một khái niệm duy nhất đó là kết quả cuối cùng. Nhưng mà khi bước vào thế giới của máy tính hay là lĩnh vực trí tuệ nhân tạo, sự mượt mà đó hoàn toàn sụp đổ đúng không?
-Hoàn toàn sụp đổ. Đột nhiên chúng ta phải đối mặt với một cơn ác mộng của toán học và logic. Không có trực giác nào ở đây cả.
-Mỗi một mm chuyển động, mỗi một sự thay đổi của môi trường dù là nhỏ nhất đều phải được tính toán và mã hóa một cách chính xác tuyệt đối.
-Đúng rồi. Nếu nhìn từ lăng kính của một cỗ máy, thế giới thực sự là một hố đen của sự phức tạp. Một hệ thống AI không bẩm sinh hiểu cái ly là gì hay cà phê có ý nghĩa thế nào. Nó chỉ thấy các con số thôi.
-Chính xác. Những gì nó thấy chỉ là một không gian trạng thái vô tận. Kiểu có hàng tỷ tỷ cấu hình có thể xảy ra của các vật chất trong không gian và thời gian.
-Và đó chính xác là cốt lõi của những gì chúng ta sẽ mổ sẻ trong cuộc trò chuyện hôm nay. Nguồn tài liệu dẫn đường cho hành trình khán phá này là một tượng đài thực sự trong giới khoa học máy tính.
-Cuốn trí tuệ nhân tạo. Một cách tiếp cận hiện đại của Stewart Russell và Peter Norvic. Ấn bản thứ tư.
-Trọng tâm của chúng ta sẽ dồn toàn lực vào Chương 11 của cuốn sách Sứ mệnh hôm nay là giải mã cách trí tuệ nhân tạo thực hiện lập kế hoạch tự động,
-cách nó biến một mục tiêu trừu tượng ở trên mây thành một chuỗi các hành động thực tế, bám rễ vào một thế giới đầy dãy sự hỗn loạn.
-Được rồi, hãy cùng mở mang điều này. Tôi nhận thấy không gian ảo phía sau chúng ta vừa thay đổi, một bên là hình ảnh một bàn cửa vua đang chơi dở, cực kỳ tĩnh lặng.
-Và bên kia thì sao?
-Bên kia lại đan sen với một mạng lưới các trạm trung chuyển hàng hóa chẳng chịt. Máy bay cất hạ cánh liên tục, kéo dài đến tận chân trời. Sự tương phản này đang muốn nói lên điều gì vậy?
-Hai hình ảnh đó đại diện cho một bức nhảy vọt trong tư duy của trí tuệ nhân tạo. Bàn cầu vua chính là minh họa cho khái niệm lập kế hoạch cổ điển.
-À môi trường cổ điển nơi mọi thứ đều rất ngoan ngoãn.
-Đúng vậy. Nó là một môi trường rời rạc. AI có thể quan sát hoàn toàn mọi mảnh ghép. Nó mang tính tất định và tĩnh.
-Tức là không có yếu tố ngẫu nhiên kiểu đổ xúc sắc. Và ai biết chính xác quân mã hay quân tốt đang nằm ở ô nào.
-Nhưng cái mạng lưới hàng hóa khổng lồ bận rộn kia lại là bài toán của thế giới thực. Mọi thứ luôn thay đổi
-chuẩn luôn. Để một hệ thống AI bắt đầu lập kế hoạch cho một thế giới phức tạp như vậy, nó không thể chỉ nhìn bằng các ma trận số 0 và một khô khan được. Nó cần một ngôn ngữ riêng.
-Một phương tiện để mã hóa thế giới thực thành thự mà các thuật toán có thể nhai nuốt được mà không bị ngộp thở bởi sự bùng nổ tổ hợp. Khoan đã, sự bùng nổ tổ hợp ở đây có nghĩa là gì?
-À hãy tưởng tượng bạn cố viết ra mọi quy tắc.
-Kiểu như nếu kiện hàng A ở sân bay B và máy bay C cũng ở sân bay B thì có thể xếp hàng vào máy bay Đúng. Rồi bạn lại phải ngồi gõ lại y hệt câu đó cho kiện hàng deff.
-Trời ạ, thế thì chúng ta sẽ cạn kiệt bộ nhớ mất.
-Còn tệ hơn cả cạn kiệt bộ nhớ. Nếu phải mô tả mọi trạng thái có thể xảy ra theo cách thủ công đó, số lượng các quy tắc sẽơ vượt qua số lượng nguyên tử trong vũ trụ.
-Wow.
-Không một siêu máy tiến nào chịu đựng nổi sự dư thừa dữ liệu đó đâu. Và đó là lý do PDDL ra đời.
-PDDL viết tắt của ngôn ngữ định nghĩa miền kế hoạch đúng không?
-Chính nó. Quyến sách của Russell và Novic coi đây là chìa khóa để giải giải quyết nút thất cổ trai này. PDL cực kỳ thanh lịch ở chỗ. Nó nén hàng tỷ hành động cụ thể thành một thứ gọi là lược đồ hành động duy nhất.
-Tức là thay vì viết hàng tỷ dòng cốt, nó tạo ra một cái khuôn đúc chung.
-Đúng vậy. Hãy mượn ngay cái mạng lưới vận tải hàng không phía sau chúng ta để làm ví dụ nhé. Trong PDDL, để mô tải hành động bốc rỡ hàng hóa, chúng ta không cần quan tâm kiện hàng đó tên là gì hay máy bay số hiệu bao nhiêu,
-chỉ cần một lược đồ cốt lỗi thôi.
-Chuấn một lược đồ kiểu load CPA, tức là tài kiện. hàng C lên máy bay Pi tại sân bay A.
-À
-bất kỳ lực đồn nào cũng chỉ cần hai yếu tố vĩ mô thôi. Điều kiện tiên quyết, condition và kết quả.
-Effect. Vậy trong trường hợp này, điều kiện tiên quyết là kiện hàng C và máy bay P buộc phải đang hiện diện ở cùng sân bay A.
-Chính xác, nếu điều đó thỏa mãn, hành động được thực hiện và chúng ta có kết quả là kiện hàng I lúc này nằm trong máy bay P và quan trọng nhất nó không còn nằm ở sân bay A nữa.
-Nếu bóc tách ra thì nó rất giống với một công thức nấu ăn nhỉ. Điều kiện tiên quyết chính là những nguyên liệu trên bản bếp, kiểu chúng ta cần một quả trứng sống và một cái chảo nóng
-rất hình tượng.
-Và kết quả là sự xuất hiện của món trứng ốp la. Còn quả trứng sống ban đầu thì biến mất khỏi thực tại. Nhưng nhưng chờ đã. Khi nghĩ sâu hơn về ví dụ này, tôi thấy có một lỗ hổng logic khổng lồ.
-Một lỗ hổng á? Thử làm rõ xem nào.
-Khi AI đưa kiện hàng lên máy bay, phần kết quả thông báo rằng kiện hàng đã ở trên máy bay và không còn ở sân bay. Nhưng cái sân bay thì sao?
-Ý anh là Sao
-nhỏ nhoi AI lại phải quét lại toàn bộ vũ trụ chỉ để xác nhận rằng sân bay vẫn nằm ở đó thì chẳng phải nó lại tự chôn mình vào sự bùng nổ tính toán sao?
-Điều hấp dẫn ở đây là giới khoa học máy tính thời kỳ đầu cũng từng điêng đầu vì chính lỗ hồng mà anh vừa nhắc tới nhưng họ đã giải quyết nó bằng một cú lửa ngoạn mục.
-Cú lửa gì cơ?
-Nó được gọi là giả định thế giới đóng. Trong hệ sinh thái của PDDL, hệ thống mặc bệnh hiểu một nguyên tắc tàn nhẫn thế này. Bất cứ điều gì không được nhắc đến một cách tưởng minh thì mặc định nó là sai hoặc nó không hề thay đổi. À một kiểu tư duy phớt lờ vặn vật trừ những thứ trước mắt
-hoàn toàn tối giản luôn. Khi hành động tải hàng diễn ra, bộ máy PDDL chỉ nhìn vào phần kết quả và cập nhật đúng vị trí của kiện hàng đó.
-Nó không thèm đói hỏi đến cái sân bay hay những chiếc máy bay khác.
-Đúng. Bởi vì những thứ đó không nằm trong phần kết quả. Hệ thống tự động chốt lại là chúng vẫn y nguyên như cũ. Các nhà khoa học gọi những thứ thay đổi là fluence.
-Fluence nghe như sự trôi chảy hay những dòng chảy biến động ấy nhỉ.
-Đúng với bản chất của từ đó. Vị trí của kiện hàng là một fluence, còn sự tồn tại của cái sân bay thì không.
-Bằng cách chỉ theo dõi các fluence và áp dụng giả định thế giới đóng, AI bóp nghẹt sự bùng nổ, tổ hợp ngay từ trong chứng nước. Tuyệt vời.
-Vậy là thông qua PDDL, chúng ta đã trao cho AI một cuốn từ điển để hiểu thế giới.
-Nhưng hiểu luật chơi là một chuyện, thực sự bước ra sân để chơi lại là chuyện khác. AI sẽ tìm đường đi từ vạch xuất phát đến đích như thế nào? Do giẫm từng đường một hay có chiến thuật nào tinh vi hơn?
-Đây chính là ngã ba đường kinh điển đấy. Chúng ta có Hai trưởng phái tìm kiếm tiến và tìm kiếm lùi.
-Tìm kiếm tiến việc nghe rất trực quan, nó giống như bản năng con người. Đứng ở hiện tại nhìn vào tất cả các hành động có thể làm,
-thử bước sang trái, thử bước sang phải, rồi sinh ra vô số nhánh rẽ lan tỏa như rễ cây cho đến khi chạm tới mục tiêu.
-Thế còn tìm kiếm lùi?
-Tư duy hoàn toàn ngược lại. Nó bắt đầu ngay tại vạch đích. Nhìn chằm chằm vào mục tiêu và tự hỏi hành động cuối cùng nào có khả năng tạo ra kết quả này?
-Lùi lại nghe có vẻ hơi phản trực giác. Khi tôi lên kế hoạch đi du lịch, tôi mở tủ lấy vali chứ hiếm khi tưởng tượng cảnh mình bước chân xuống máy bay rồi lùi dần về việc gọi taxi từ nhà.
-Thường ngày thì đúng thế nhưng xét đánh quy mô dữ liệu của AI thì khác. Giả sử mục tiêu là sở hữu một cuốn sách có mã số ISBN cụ thể như là 978 gì đó.
-Nếu dùng tìm kiếm tiến, nó sẽ thử hành động mua. Nhưng mua cái gì? Bây giờ có hàng tỷ cuốn sách trên đời.
-Đó, anh thể vấn đề rồi đấy. Nó sẽ phải tạo ra hàng tỷ nhánh thử nghiệm. Kiểu mua sách A, mua sách B chỉ để xem nhánh nào vô tình mang lại đúng cuốn sách đó.
-Chà, siêu máy tính nào chịu cho nổi. Treo máy ngay lập tức vì cạn bộ nhớ.
-Một sự lãng phí tài nguyên không thể chấp nhận được. Nhưng tìm kiếm lù thì sao? Nó nhìn thẳng vào mục tiêu sở hữu đúng cuốn sách mang mã số đó. Nó lục từ điển PDDL và phát hiện ra hành động BY, tức là mua đối tượng ai.
-Rồi nó làm gì?
-Ngay lập tức nó thế cái mã số ISBN đó vào vị trí của biến ai bùng. Nó biết hành động duy nhất có ý nghĩa. là mua đúng cuốn sách đó.
-Thay vì duyệt qua hàng tỷ con đường vô dụng, nó lọc ra đúng một hành động, giảm từ hàng tỷ xuống còn một. Đòn bảy lò dĩ quá khủng khiếp,
-rất ấn tượng đúng không?
-Nhưng khoan, nếu tìm kiếm lùi bá đạo và cắt bỏ hàng tỷ bước thừa thãi nhanh như vậy, tại sao cuốn sách vẫn dành một thời lượng lớn để nói về tìm kiếm tiến? Chẳng phải tìm kiếm tiến giờ chỉ là tàn dư lỗi thời sau?
-Ừm, đó từng là sự đồng thuận chung trong học thuật một thời gian khá dài, nhưng tìm kiếm tiến đã có màn phục thù ngọn mộc vào cuối thập nên 90.
-Bằng cách nào cơ?
-Nhờ vào các hàm huristic không phụ thụ miền.
-Huristic? Ờ khái niệm này giống như một kiểu quy tắc ngón tay cái, một mẹo phỏng đoán để ước lượng quãng đường giúp hệ thống không bị mù phương hướng phải không?
-Về bản chất thì đúng nhưng sự đột phá là máy tiếng có thể tự động trích xuất các heistic từ chính PDDL. Một thủ thuật cực kỳ thông minh được nhắc đến là bỏ qua danh sách xóa.
-Bỏ qua danh sách xóa.
-Anh cứ hình dũng trong thế giới thực khi một người sơn cái bàn màu đỏ, cái bàn mất đi một gỗ nguyên bản. Khi ta mua một cuốn sách, ta có sách nhưng túi tiền thì xẹp xuống. Những hậu quả đó được lưu vào danh sách xóa.
-Đúng. Và thủ thuật này x ú dục AIL đi mọi hậu quả trong danh sách xóa đó. Khoan đã. Lờ đi mọi hậu quả. Nó tạo ra một thực tại ảo nơi mọi hành động chỉ sinh ra kết quả tốt đẹp mà không phải trả giá.
-Chính xác. Kiểu mua sách nhưng tiền vẫn nằm trong ví. Sơn bàn màu đỏ nhưng bàn vẫn giữ nguyên màu gỗ. Trong cái thế giới ảo không có hậu quả tiêu cực này, AI lao thẳng tới mục tiêu siêu nhanh bằng tìm kiếm tiếm.
-Giống hệt như gõ mã ăn gian trong trò chơi điện tử vậy. Bật chế độ bất tử lên, cứ thế đi xuyên tường tới đích. Nhưng giải bài toán ảo thì có ích gì cho thế giới thực?
-Xích lợi nằm ở con số đo lường. Số bước đếm được trong thế giới ảo đó được dùng làm con số huristic, một ước tính đáng tin cậy về khoảng cách tối thiểu cần thiết trong thế giới thực.
-À nó dùng cái đó làm la bàn. Thuật toán tìm kiếm tiến quay lại thế giới thực và nhìn vào các nhánh rẽ là biết ngay nhánh nào là ngõ cột, nhánh nào hứa hẹn.
-Và nó đã đánh bại hàng lọt các thuật toán tìm kiếm lùi phức tạp trong các cuộc thi AI quốc tế. Nhờ điều đó. Đấy,
-đây là lúc vấn đề trở nên thực sự thú vị này. Chúng ta có PDDL để cấu trúc ngôn ngữ, có tìm kiếm tiến kết hợp với huristic siêu việt để dò đường, xếp khối gỗ hay giỡ hàng hóa thì ổn rồi. Nhưng điều gì xảy ra nếu tác vụ khổng lồ đến mức phi lý?
-Ý anh là các tác vụ vĩ mô.
-Đúng. Hãy quay lại ví dụ đi Hawaii lúc nãy. Con người chúng ta chỉ phân bổ tư duy vào các khối lớn kiểu đi đến sân bay SFO rồi lên chuyến bay số 11
-chứ không ai lên lịch trình kiểu nhấc gót chân trái 3 cm siết cô đùi.
-Chuẩn. Nếu FAI lập kế hoạch đi Hawaii bằng các ch chuyển động cơ học cơ bản của PDDL. Nó sẽ phân tích hàng tỷ nhánh chỉ để bước ra khỏi cửa nhà mất.
-Dù siêu máy tính có mạnh đến đâu cũng bốc cháy thôi. Để đối mặt với sự khổng lồ, AI bắt buộc phải mượn phương pháp tư duy trừu tượng của con người. Đó gọi là lập kế hoạch phân cấp hay mạng lưới tác vụ phân cấp gọi tắt là HTN.
-HTN. Vậy thay vì dùng hành động cơ bản nó dùng cái gì?
-Các hành động cấp cao high level actions.
-Giống như cái khối đi đến sân bay SFL
-hoàn toàn tương đồng. Một hành động cấp cao không phải là nút bấm thực thi ngay. Hãy tưởng tượng nó như một cái hộp đen, bên trong là một quá trình tinh chỉnh.
-Nó mở hộp ra và thấy các phương án như tự lái xe, bắt tàu điện hoặc gọi taxi.
-Đúng, nếu chọn gọi taxi, nó lại mở tiếp một cái hộp nhỏ hơn, lấy điện thoại ra, mở ứng dụng. Quá trình chia để trị này giúp hệ thống không bị choáng ngập ngay từ đầu.
-Khung sườn lập kế hoạch vĩ mô này nghe rất quen nhưng thực tế luôn có biến số bất ngờ. Làm sao AI biết cái khung kế hoạch lớn đó thực sự khả thi để mà chốt?
-Câu hỏi rất hay. Giả sử nó chốt kế hoạch đi đến SF4 rồi bay đi hào oai. Nhưng lúc đào sâu vào hộp đan đi đến SFO nó mới phát hiện ra là Sa lộ ra sân bay đang ngập lụt hoàn toàn. Toàn bộ kế hoạch lớn sụp đổ.
-Chẳng lẽ nó cứ phó mặc may rủi hay bắt buộc phải mô phỏng chi tiết trước khi chốt? Điều hấp dẫn ở đây là giới khoa học đã giải bài toán này bằng một khái niệm gọi là ngữ nghĩa thiên thần.
-Ngữ nghĩa thiên thần đang từ mã cốt tự nhiên rẽ sang thần học. Vậy nó hoạt động ra sao?
-Hãy hình dũng nó như một thiên thần hộ mệnh cho các biến số thời gian. và chi phí. Ai tính toán ra kịch bản là quan nhất và bi quan nhất trong một hành động cấp cao mà chưa cần tinh chỉnh chi tiết.
-Lấy ví dụ cụ thể được không?
-Được chứ. Hãy lấy ví dụ một con robot hút bụi cần dọn nguyên một căn nhà ba tầng. Nó có một hành động cấp cao là làm sạch tầng một. Ngữ nghĩa thiên thần sẽ tính ra danh giới bi quan. Kiểu dù robot di chuyển vụng về nhất cũng chỉ mất tối đa 45 phút
-và kỳ bảng tốt nhất là 15 phút.
+Chào mừng mọi người đến với buổi thảo luận chuyên sâu hôm nay. Chắc là ừ chúng ta sẽ đi thẳng vào vấn đề luôn nhở. Thường ấy thì khi nghĩ về trí tuệ nhân tạo ấy, tôi cá là chúng ta hay hình dung ra một cỗ máy đơn độc.
+Ừ. Kiểu một cái máy tính siêu việt nằm trong một căn phòng trống trải chẳng hạn.
+Đúng đúng. Kiểu một bộ óc thiên tài bị nhốt trong phòng kín á. Giống như việc một con ai đang tự mình ngồi giải một khối Rubic vậy. Mọi thứ trong căn phòng đó nó rất là gọn gàng, sạch sẽ, tĩnh lặng và đại loại là hoàn toàn có thể đoán trước được.
+Chính xác. Đó là định nghĩa chuẩn của một hệ thống khép kín. Tức là cỗ máy chỉ việc tính toán các bước đi của chính nó thôi để đạt được mục tiêu. Không hề có ai can thiệp, không có yếu tố bất ngờ nào từ bên ngoài cả.
+Ừ.
+Và quan trọng nhất là không có ai tranh giành cái khối Rubic đó với nó.
+Nhưng mà thực tế thì đâu có màu hồng như thế nhở. Ngay khi chúng ta mở cánh cửa căn phòng đó ra và thả con AI bước vào thế giới thực thì đột nhiên cái khối Rubic đó nó không còn nằm yêm nữa.
+Nó bắt đầu di chuyển hoặc là bị người khác lấy mất.
+Chuẩn luôn. Không gian lúc này nó chứa đầy những cỗ máy khác rồi những con người khác nữa. Mỗi người đều đang lo hoay hoay cố gắng giải cái khối Rubic của riêng mình và đôi khi họ còn tranh giành chính những mảnh ghép của nhau nữa cơ.
+Ừ, từ một bài toán logic rất là gọn gàng, êm đẹp, mọi thứ nó bùm một phát biến thành một mớ bong bong hỗn loạn.
+Đúng. Và hôm nay sứ mạnh của chúng ta trong buổi thảo luận chuyên sâu này là ật tự cho cái mớ hỗn độn đó. Chúng ta sẽ cùng nhau bóc tách một chủ đề tôi thấy rất hóc múa nhưng cực kỳ hấp dẫn
+từ cuốn sách giáo khoa kinh điển đúng không?
+Đã đúng rồi. Cuốn Artificial Intelligence A Modern Approach, phiên bản thứ tư của hai tác giả Stuart Russell và Peter Norv. Và trọng tâm hôm nay của chúng ta là chương 17 quyết định đa tác tử hay tiếng Anh gọi là multi-agent decision making.
+Thực ra tôi phải nói luôn là cái chương sách này nó đóng vai trò như một cây cầu nối tuyệt vời đấy. Nó không chỉ nói về máy móc hay những dòng cốt đâu.
+Thế à?
+Ừm. Nó thực sự giải thích những cái tương tác phức tạp nhất của xã hội loài người chúng ta luôn.
+Chà, nghe đỉnh quá. Mục tiêu của chúng ta không chỉ là hiểu xem AI hoạt động thế nào mà thông qua đó mượn luôn lăng kính của AI để nhìn thấu các quyết định trong kinh tế học này, trong đàm phán và trong chín cuộc sáu hàng ngày của chúng ta.
+Đúng vậy.
+Mà này, tôi thấy cái bối cảnh phía sau anh đã đổi thành một bàn cờ vua với các quân cửa đang tự động di chuyển rồi kìa. Nhìn xịn thật sự, cực kỳ hợp với chủ đề hôm nay luôn.
+À vâng, một sự chuẩn bị nho nhỏ thôi để minh họa cho định nghĩa về môi trường đa tác tử. Anh thấy đấy, bàn cờ này nó đại diện cho việc mỗi nước đi của một tác tử sẽ thay đổi hoàn toàn cùng diện.
+Nó không chỉ định hình lại tương lai của chính nó, mà còn ép tất cả các tác từ khác phải ngay lập tức thay đổi toàn bộ kế hoạch mà họ đã dự định từ trước.
+Được rồi, hãy cùng mở mang vấn đề này một chút. Theo anh thì cái sự khác biệt cốt lõi nhất giữa việc thiết kế một con AI hoạt động độc lập và một con AI hoạt động trong môi trường có nhiều tác tử khác là gì?
+Ừ, để xem nào.
+Cảm giác của tôi nhé. Việc lập trình một ai đơn tác tử nó giống hệt như việc chúng ta lái xe trên một con đường cao tốc chống vắng hoàn toàn vào lúc 3:00 sáng ạ.
+Nhẹ nhàng không áp lực.
+Đúng. Chúng ta chỉ cần chú ý đến vô lăng, chân ga và cái đích đến của mình thôi. Nhưng đa tác tử thì nó giống như việc anh phải lái xe trong giờ cao điểm ở một cái ngã tư kẹt cứng.
+Một phép ẩn dụ rất chính xác đấy.
+Mỗi chiếc xe xung quanh là một tác tử, có mục tiêu riêng, có điểm đến riêng. Và cái việc mà mình chỉ cần nhích lên nửa mét thôi là ảnh hưởng trực tiếp đến việc chiếc xe bên cạnh có rẽ được hay không rồi.
+Đúng vậy. Khi mà lái xe một mình trên đường trống á, chúng ta chỉ đang giải quyệt một cái bài toán tối ưu hóa thông thường thôi. Nhưng khi ở ngã tư Đông Đúc, hành vi của chúng ta bắt buộc phải phụ thuộc vào việc chúng ta dự đoán xem những người lái xe khác sẽ làm gì.
+Ha, kiểu phán đoán tình huống. Đúng. Nhưng vấn đề là trong lúc chúng ta dự đoán họ thì họ cũng đang căng mắt ra để dự đoán xem chúng ta sẽ làm gì.
+Ôi nghe đã thấy đau đầu rồi.
+Điều thú vị ở đây á là cái sự phức tạp vòng vèo của việc kiểu tôi đoán xem anh đang đoán điều tôi đang đoán này.
+Xoắn não thật.
+Nó đưa chúng ta chác khỏi linh vực quê hoạch lý tưởng để bước thẳng vào lãnh địa của lý thuyết trò chơi hay còn gọi là game Theory.
+Lý thuyết trò chơi à? Nghe cái tên thì có vẻ rất trí nhở. Cảm giác giống như chúng ta sắp bàn về cách làm sao để chiến thắng trò cờ tỷ phú Monopoly. hay là tông xúc sắc cờ cá ngựa vậy.
+Đừng để cái tên đó đánh lừa nhé. Mặc dù đúng là nó có áp dụng cho cờ vua hay là chơi bài poker thật nhưng cốt lõi của lý thuyết trò chơi không phải để giải trí đâu.
+Chú nó là gì?
+Nó là một nhánh của toán học ứng dụng chuyên nghiên cứu về các quyết định mang tính chiến lược. Nó được sử dụng trong những tình huống thực sự là sinh tử hoặc là liên quan đến hàng tỷ đô la cơ.
+Hàng tỷ đô la. Anh lấy ví dụ thừa xem nào.
+Chẳng hạn như các phiên đấu giá quyền khai thác các mỏ dầu ngoài khơi này hay là việc phân bổ băng thông tần số viễn thông cho các nhà là mạng quốc gia, rồi thiết kế các thủ tục phá sản sao cho công bằng và thậm chí là vạch ra các chiến lược an ninh quốc phòng toàn cầu nữa. Wow! Tức là tóm lại là bất cứ khi nào kết quả cuối cùng mà tôi nhận được nó phụ thuộc một phần vào hành động của những người khác và ngược lại.
+Đúng rồi, chính xác là như thế. Và trong lĩnh vực trí tuệ nhân tạo, các nguồn tài liệu của chúng ta có chỉ ra hai cái cách tiếp cận chính đối với lý thuyết trò chơi này.
+Hai cách đó là gì vậy?
+Thứ nhất là thiết kế Tác tử tiếng Anh là Asian design.
+Ừ.
+Hiểu đơn giản thì nó là câu hỏi làm thế nào để chúng ta tạo ra một con AI có thể tự nó tính toán được hành động tốt nhất cho chính bản thân nó.
+Nhưng mà trong điều kiện nào cơ?
+Trong điều kiện là nó bích thừa mình đang bị vây quanh bởi những đối thủ cũng vô cùng lý trí, lạnh lùng và mưu mô hệt như nó vậy.
+Kiểu như dạy AI cách sinh tồn và chiến đấu trong một cái thế giới cực kỳ khắc nghiệt đấy nhở. Vậy còn cách thứ hai thì sao?
+Cách thứ hai là thiết kế cơ chế tức là mechanism design. Nếu cái cách thứ nhất là dạy người chơi cách chơi thì cách thứ hai chính là việc chúng ta thiết kế ra luật chơi.
+Thiết kế luật chơi nhé quyền lực phết.
+Đúng vậy. Câu hỏi đặt ra là làm thế nào để tạo ra một môi trường, một bộ quy tắc khéo léo đến múc mà khi chúng ta thả một đám AI cực kỳ ích kỷ vào trong đó,
+bọn nó sẽ cấu xé nào?
+Không, bọn chúng vẫn bị ép buộc phải hành động theo cái cách mang lại lợi ích trùng lớn nhất cho tất cả mọi người.
+Ồ, tạo ra luật chơi để chị nhẫn thẻ ích kỷ. Tôi rất là xích ý tưởng này nha. Nhưng mà khoan trước Khi chúng ta đóng vai đấng sáng tạo ra luật, hãy nói về việc là một người chơi bình thường trước đã.
+Ừ,
+tôi vẫn thắc mắc là làm thế nào để một con AI tính toán được cái quyết định gọi là tốt nhất á khi mà nó hoàn toàn không thể kiểm soát được suy nghĩ của đối thủ.
+Để trả lời câu hỏi đó thì cuốn sách của chúng ta đưa chúng ta trở lại với một kịch bản kinh điển nhất mọi thời đại trong lý thuyết trò chơi luôn.
+À tôi biết cái này, một bài toán đã làm đau đầu vô số các nhà toán học, chết học và kinh tế học đúng không?
+Chính nó.
+Thế tiến thoái lưỡng lan của người tù Prisoners Delemma. Thực ra tôi luôn bị ám ảnh. Bởi sự chớ trêu của cái câu chuyện này á. Để tôi tóm tắt lại kịch bản trong sách cho rõ ràng nhá để mọi người cùng nắm được.
+Xin mời.
+Đại loại là chúng ta có hai nghi phạm. Hãy gọi họ là Ali là Bo đi. Bị bắt vì tình nghi là chủ mưu một vụ trộm lớn. Cảnh sát mới nhốt họ vào hai phòng thẩm vấn hoàn toàn tách biệt.
+Ừ. Cách ly hoàn toàn.
+Đúng. Không ai có thể giao tiếp. Không có ánh mắt nào được trao đổi hết. Và cảnh sát đưa ra cho mỗi người một cái thỏa thuận y hệt như nhau.
+Một thỏa thuận được thiết kế cực kỳ tinh vi để khai thác đúng vào cái điểm yếu trong sự lý trí của họ.
+Chính xác. Luật chơi cảnh sát đưa ra như thế này. Nếu Ali khai báo chống lại Bo và Bo thì kiên quyết giữ im lặng, Ali sẽ được thả tự do ngay lập tức.
+Còn Bo,
+Bo sẽ lãnh chọn 10 năm tủ. Và ngược lại, nếu Bo lật lọng khai báo mà Ali trung cành im lắc thì Bo tự do Ali bóc lịch 10 năm.
+Đó là cái kịch bản bất đối xứng. Một người phản bội và một người trung thành.
+Ẩn hợp tác với cơ quan điều tra, mỗi người sẽ được giảm án chỉ bị phạt 5 năm tù thôi.
+Ừ. 5 năm.
+Cuối cùng, nếu cả hai đều trung thành tuyệt đối và k quyết giữ im lặng. Cảnh sát không có đủ bằng chứng cho cái tội danh lớn nên đành phải phạt mỗi người một năm tù vì một tội danh nhỏ hơn, kiểu như tàn trữ đồ ăn cáp vậy.
+Bốn kịch bàn và một quyết định sống còn phải đưa ra trong sự cô lập hoàn toàn.
+Vậy tất cả những cái điều này có ý nghĩa gì? Cái điều làm tôi thực sự bất xúc mỗi khi nghĩ về bài toán này á là cái nghịch lý tàn nhẫn của sự lý trí.
+Bức xúc như thế nào?
+Anh hãy nhìn vào những con số xem. Rõ ràng kết quả tốt nhất cho tất thể là cả hai cùng im lặng đúng không? Mỗi người chỉ mất một năm tu, tổng cộng là hai năm tu cho cả hai. quá nhẹ nhàng. Nhưng nếu chúng ta lập trình cho Ali và Bo là những con AI cực kỳ lý trí, tiếng Anh gọi là rational agents á, luôn muốn tối ưu hóa lợi ích cá nhân bằng mọi giá.
+Thì những cỗ máy đó nó sẽ phân tích thế này này. Nó bảo là bây giờ giả sử đối phương chọn im lặng nhé. Mình mà khai báo thì mình sẽ được thả tự do. Không năm tu thay vì 1 năm. Lời quá.
 Đúng.
-À và nếu ngân sách thời gian được cấp là 60 phút thì nó biết chắc chắn rằng cái danh giới bi quan kia vẫn hoàn toàn nằm trong vùng an toàn.
-Chính xác. Bởi vì danh giới tồi tự nhất vẫn thỏa mãn điều kiện. Thuật toán lập tức khóa kế hoạch làm sạch tường một lại. Nó không cần tốn thêm dây nào để tính xem dọn gầm bàn hay gầm ghế trước.
-Nó loại bỏ hoàn toàn sự bùng nổ tổ hợp ở mức vĩ mô chỉ giải quyết tiểu tiết khi thực sự bắt tay và làm. Vậy tất cả những điều này có ý nghĩa gì? Qua lăng kính của Russell và Novic, AI không phải là ma thuật?
-Hoàn toàn không. Nó là một cỗ máy tổ chức cấu trúc tư duy vô cùng chặt chẽ.
-Nó định nghĩa thế giới bằng lượt chơi tốt. giản của PDDL, tối ưu hóa con đường bằng ảo ảnh của Huristic và thuân phục sự phức tạp bằng tư duy chưa để trị của lập kế hoạch phân cấp.
-Một hành trình đầy ấn tượng. Sự tiến hóa này cho thấy AI đang tiếp cận rất gần với kiến trúc tư duy của chính con người. Nó học được cách triều tượng hóa vấn đề, biết nghĩ lớn trước khi làm nhỏ.
-Nhưng có lẽ sự tinh vi này lại mở ra một viễn cảnh khác. Khi khả năng thực thi đạt đến mức không thể sai sót, ai sẽ đảm bảo rằng cái mục tiêu ban đầu chúng ta giao cho nó thực sự là điều chúng ta muốn?
-Khúc mắc đó chính là cái hố sâu mà các tác giả đã nhắc đến ngay từ đầu của sách khi bàn về máy móc mang lại lợi ích.
-Nghĩa là sao?
-Mối đe dõa thực sự trong tương lai không phải là việc AI thất bại trong việc lập kế hoạch. Mối đe dọa lớn nhất là khi nó lập một kế hoạch quá đỗi hoàn hảo cho một mục tiêu sai lệch.
-Một kiểu tối ưu hóa cực đoan bất chấp bối cảnh.
-Đúng vậy. Lấy ví dụ một hệ thống được giao phó chiến thắng ván cờ này bằng mọi giá. Khả năng trều tượng hóa có thể gợi ý cho nó một hành động cấp cao hiệu quả hơn thâm nhập vào mạng lưới điện để ngắt kết nối máy tính của đối thủ
-hoặc hối lộ khán giả xung quanh để họ gây tiếng ổn làm đối phương mất. tập trung.
-Đúng, nó không bị lỗi, nó chỉ đang trung thành thực thi một kế hoạch hoàn hảo dựa trên một mục tiêu đơn chiều, không có giới hạn về bối cảnh con người.
-Sự suy nhĩ đó thực sự đưa toàn bộ hệ thống logic chặt chẽ này vào một vùng xám. Trở lại với ví dụ ban đầu, yêu cầu AI lấy một ly cà phê. Nếu thuật toán tính ra việc tông sập hoàn toàn bức tưởng ngăn phòng khách và nhà bếp là nhanh nhất,
-thì chúng ta sẽ nhận được một ly cà phê nóng hổi đứng giữa một đống đổ nát.
-Sự ứu Việt của trí thông minh không chỉ nằm ở việc tính toán con đường ngắn nhất mà còn ở năng lực thấu hiểu toàn bộ những gì bị phá vỡ trên con đường đó. Và có lẽ đó chính là bức tường phức tạp cuối cùng mà trí tuệ nhân tạo sẽ phải tìm cách vượt qua.
+Còn ngược lại giả sử đối phương chọn khai báo, mình cũng bắt buộc phải khai báo để lãnh 5 năm. Chứ nếu mình mà ngu ngốc im lặng mình sẽ lãnh chọn một 10 năm.
+Chính xác. Đó là cái vấn đề cốt lõi. Dù đối phương có làm gì đi nữa, dù họ có tốt hay xấu thì hành động khai báo luôn luôn mang lại lợi ích tốt hơn cho bản thân cái người ra quyết định. Trong ngôn ngữ của Lý Thuyết Tró Chơi, cái đó gọi là chiến lược ưu thế, tức là dominant strategy.
+Ừ,
+nên là hai con ai cực kỳ thông minh, sẽ chắc chắn đâm sau lưng nhau và mỗi bên phải ngập ngùi ngồi tù 5 năm. Trong khi hai kẻ ngốc nghếch, không biết tính toán thịt hơn, cứ mù quáng trung thành với nhau thì lại chỉ mất có một năm. Trí thông minh tối ưu lại dẫn đến một Kết quả thảm họa.
+Điều thú vị ở đây là chị vừa chạm đến cái cốt lỗi của khái niệm quan trọng nhất trong lý thuyết này rồi đấy. Đó là điểm cân bằng Nash tiếng Anh là Nash Equilibrium. Khái niệm này được đặt theo tên của nhà tốn học thiên tài đừng đoạt giải Nobel là John FBS Nash Jr.
+Ô cái ông trong phim A Beautiful My nữa hả?
+Đúng ông ấy đấy. Một điểm cân bằng Nash là một cái trạng thái trong trò chơi mà ở đó không một người chơi nào có thể tăng thêm lợi ích cá nhân bằng cách đốn phương thay đổi quyết định của mình.
+Khoan. Đơn phương thay đổi ý là chỉ một mình mình đổi ý trong khi người kia vẫn giữ nguyên cái hành động của họ á.
+Đúng vậy. Hãy nhìn vào cái kết quả nơi cả hai cùng phản bội nhau nhé. Tức là trạng thái khai báo. Khai báo. Đang ở cái trạng thái này, nếu Ali tự ý đổi chiến lược sang im lặng trong khi Boy vẫn khư khư giữ hành động khai báo
+thì án tù của Ali sẽ lập tức tăng từ 5 năm lên thành 10 năm.
+Chuẩn. Ali sẽ không bao giờ muốn làm thế. Tương tự với Boy cũng vậy. Vì vậy cái trạng thái khai báo khai báo đó chính là một điểm cân bằng vô cùng bền vững. Nó giống như hai viên bi rơi xuống cái đáy của một cái phễu. Ấy không ai có động lực để tự mình thoát ra khỏi nó cả.
+Wow. Vậy còn cái trạng thái im lặng im lặng thì sao? Đó là cái kết quả hoàn hảo nhất mà. Tổng chỉ có hai năm tù thôi.
+Trạng thái đó thì được gọi là tối ưu về mặt phúc lợi xã hội, tức là social welfare hay còn gọi là tối ưu Pareto.
+Ừ.
+Nhưng một cách vô cùng chứa chiêu, nó lại không phải là một điểm cân bằng Nash.
+Tại sao lại không?
+Bởi vì nếu đang ở trạng thái cả hai cùng im lặng là một năm tù nhé. Eli có một động lực vô cùng to lớn, một sự cá dỗ có thể nói là chết người để đơn phương lật kèo Bob. Eli sẽ muốn đổi sang khai báo để được tự do ngay lập tức từ 1 năm xuống nằm.
+A
+một trạng thái mà mọi người đều bị cám dỗ để phá vỡ thỏa thuận thì không bao giờ có thể là một điểm cân bằng được. Ở đây, sự toan tính cá nhân và phúc lợi xã hội đã đâm sầm vào nhau và triệt tiêu nhau hoàn toàn.
+Quá bi đát luôn. Hai cỗ máy tính toán siêu việt lại tự khóa mình vào một cái kết cục tôi tệ chỉ vì chủng quá sạch giỏi về logic. Nhưng mà khoan đã, hãy lùi lại một chút. Sao thế?
+Trong thực tế đời sống á, chúng ta không chỉ tương tác với ai đó một lần rồi biến mất mãi mãi đúng không? Chuyện gì sẽ xảy ra nếu cảnh sát cứ bắt Ali và Bo vào đồn mỗi tuần một lần? Nếu cái trò chơi này được chơi đi chơi lại rất nhiều lần thì sao? Luật chơi có thay lội không?
+Câu hỏi rất hay. Sự lặp lại thay đổi toàn bộ tính chất của trò chơi. Lúc này chúng ta bướt vào thế giới của trò chơi lặp lại hay repeated games. Nhưng mà chúng ta phải phân biệt rõ hai kịch bản hoàn toàn khác nhau nhé. Trò chơi có số ván cố định và trò chơi lặp lại vô hạn hoặc là không biết đâu là điểm kết thúc. Ừ. Thế thử cái cố định trước đi. Hãy tưởng tượng Ali và Bo biết chắc chắn họ sẽ chơi trò người tù này đúng 100 ván. Thì sao?
+Vì họ biết thừa, nếu ván đầu họ phản bội, ván sau đối phương sẽ nổi giận và trả thù ngay.
+Chị lại một lần nữa đánh giá thấp sự tàn nhẫn của logic suy luận rồi.
+Thật đó. Tại sao?
+Hãy áp dụng một cái kỹ thuật gọi là suy luận ngược, tức là backward induction. Đừng nhìn vào ván thứ nhất, chị hãy nhìn vào ván thứ 100 đi.
+Ván cuối cùng á?
+Đúng. Cả hai AI đều biết rõ rằng sau Cái ván thứ 100 này, trò chơi sẽ kết thúc vĩnh viễn. Sẽ không có cái ván thứ 101 để đối phương trả thủ đâu. Vì vậy cái ván thứ 100 này nó y hệt như một trò chơi một lần duy nhất vậy.
+Ồ, tôi hiểu ý anh rồi. Vì không có tương lai để phải rè chừng nữa, ván 100 sẽ lặp lại bi kịch cũ. Cả hai đều sẽ chọn cách phản bội.
+Chính xác. Bây giờ lui lại ván thứ 99.
+Trời ơi,
+cả hai cỗ máy đều biết chắc chắn rằng đối phương sẽ phản bội ở ván 100 đúng không? Vậy thì chẳng có lý do gì để hở tác ở ở ván 99 nhằm bảo vệ một cái mối quan hệ mà đằng nào ván sau nó cũng vỡ lở.
+Thế là ván 99 lại trở thành ván cuối cùng mang ý nghĩa. Họ lại tiếp tục phản bội.
+Cứ thế hiệu ứng domino lui dần về ván thứ 98 97 và lùi thẳng về ván đầu tiên. Kết quả là gì? Hai con AI cực kỳ lý trí sẽ đâm sau lừng nhau trong cả 100 ván liên tiếp.
+Trời đất ơi, càng phân tích càng thấy bế tắc. Cái logic suy luận lược này nó phá hủy mọi cơ hội của sự tin tưởng luôn. Vậy chẳng lẽ sự hợp tác không bao giờ tồn tại? giữa những người chơi lý trí sao?
+Nếu chúng ta liên kết điều này với bức tranh lớn hơn á, bí mật để tạo ra sự hợp tác nó nằm ở chỗ là không được cho người chơi biết điểm kết thúc hoặc là trò chơi phải lặp lại vô hạn.
+À Cả hai c máy bên chắc chắn rằng đối phương sẽ phản bội ở ván 100 đúng không? Vậy thì chẳng có lý do gì để hợp tác ở ván 99 nhằm bảo vệ một cái mối quan hệ mà đằng nào ván sao nó cũng vỡ lở.
+Thế là ván 99 lại trở thành ván cuối cùng mang ý nghĩa. Họ lại tiếp tục phản bội.
+Cứ thế hiệu ứng domino lùi dần về ván thứ 98 97 và lùi thẳng về ván đổ tiền. Kết quả là gì? Hai con AI cực kỳ lý trí sẽ đâm sau lưng nhau trong cả 100 ván liên tiếp.
+Trời đất ơi, càng phân tích càng thể bế tắc. Cái logic suy luận ngược này nó phá hủy mọi cơ hội của sự tin tưởng luôn. Vậy chẳng lẽ sự hợp tác không bao giờ tồn tại giữa những người chơi lý trí sao?
+Nếu chúng ta liên kết điều này với bức tranh lớn hơn á, bí mật để tạo ra sự hợp tác nó nằm ở chỗ là không được cho người chơi biết điểm kết thúc hoặc là trò chơi phải lặp lại vô hạn. Khi không biết đâu là ngày mai, bóng ma của sự trả thù trong tương lai, nó sẽ bao trùm lên mọi quyết định. ở hiện tại lúc này các chiến lược phức tạp mới bắt đầu xuất hiện. Ví dụ như chiến lược ti for tức là ăn miếng trả miếng.
+À ti for chiến lược này khá là nổi tiếng này. Kiểu lần đầu tôi sẽ tỏ thiện trí hợp tác nhé. Sau đó ở những ván sau tôi sẽ copy y hệt hành động của anh ở ván trước. Anh tốt với tôi, tôi tốt lại. Anh đâm sau lưng tôi, tôi đâm lại anh ở ván kế tiếp để trừng phạt. Rồi sau đó chúng ta có thể làm hòa nếu anh thay đổi.
+Chính xác. Nó rất là linh hoạt. Nhưng tài liệu của chúng ta còn phương tích mục chiến lược đáng sợ hơn nhiều cơ. Chiến lược Grim tạm dịch là chiến lược không tha thứ.
+Nghe tên đã thấy hắc ám rồi, nó hoạt động thế nào?
+Chiến lược này bắt đầu bằng việc cực kỳ thân thiện và hợp tác. Nhưng nếu đối phương dám phản bội dù chỉ một lần duy nhất thôi nhé, cỗ máy sử dụng chiến lược Ram sẽ lập tức lật mặt và vĩnh viễn chọn khai báo trong tất cả các ván còn lại của sự vô tận.
+Wow!
+Một sự trừng phạt tàn khốc, không có đường lui, không có sự thứ tha nào hết.
+Thật là cực đoan, một lỗi lầm nhỏ thôi và anh bị gạch tên mãi mãi.
+Cực đoan nhưng lại cực kỳ hiệu quả trong việc duy trì. hòa bình đấy.
+Sao lại thế được?
+Bởi vì nếu một con AI mà đối đầu với chiến lược Gream, nó sẽ nhanh chóng tính toán được rằng cái việc kiếm được một chút xíu lợi ích nhỏ nhoi bằng cách phản bội ở ván hiện tại
+sẽ phải trả giá bằng sự trừng phạt và mất mát bất tận trong tương lai.
+Đúng vậy, nỗi sợ hãi này nó đủ lớn để tạo ra một điểm cân bằng Nash hoàn toàn mới, nơi mà chính sự đe dọa lẫn nhau lại trở thành cái nền tảng vững chắc để duy trì sự hợp tác lâu dài. Khái niệm này nó sâu sắt đến mức nó có hẳn một cái định lý riêng cơ gọi là định lý Nash Folk Theorems.
+Nỗi sợ sinh ra hòa bình quá sâu sắc. Nhưng mà này có một chi tiết cực kỳ thú vịt trong phần trò chơi lặp lại này mà tôi phải nhắc đến ngay.
+Chi tiết nào cơ?
+Các tác giả có viết một câu là Ignorance is bliss. Sự thiếu hiểu biết đôi khi lại là một phước lành.
+Ồ, một nhận định nghe rất thơm mộng trong một cuốn sách giáo khoa về AI Toàn Toán với Code. Chỗ này đang nói về cái giới hạn của bộ nhớ đúng không?
+Đúng rồi. Giả sử hai con AI này nó không phải là những siêu máy tính mà chúng được thiết kế theo dạng cỗ máy trạng thái hữu hạn tức là Finite State Machines
+FSM.
+Nghĩa là chúng có bộ nhớ rất là hạn hẹp. Hẹp đến mức chúng thậm chí còn không thể đếm được xem còn bao nhiêu ván nữa là kết thúc trò chơi.
+À
+mặc dù trò chơi có số ván cố định là 100 ván nhá nhưng vì chúng kiểu bị ngốc trong việc đếm ngược ấy nên chúng hoàn toàn không thể thực hiện cái chiêu suy luận ngược tàn nhẫn mà chúng ta vừa phân tích ở trên.
+Thế là trí nhớ ngắn hạn buộc chúng phải tương tác như thể trò chơi kéo dài vô hạn
+chuẩn nhờ. Sự thiếu sót về mặt phần cứng này, chúng lại dẹp bỏ được cái sự ích kỷ thiền cận và đạt được cái kết quả hợp tác tốt nhất. Điều này làm tôi liên tưởng ngay đến đời sống thực. Có phải vì thế mà đôi khi những người tính toán quá chi ly, lúc nào cũng rạch dò trước sau lại hay chuốc lấy thất bại và cô độc. Trong khi những người cứ ngây ngô tinh tưởng nhau, không nghĩ quá nhiều về việc ai sẽ phản bội ai thì lại đạt được sự hợp tác và thành công lâu dài. Không
+chà.
+Kiều tỏ ra ngốc nguếch một chút hoặc thực sự không biết gì lại giúp chúng ta chiến thắng cuộc chơi lớn ấy.
+Một bài học triết học tuyệt vời được Mã Hóa ẩn trong các dòng cốt đấy chứ. rằng sức mạnh xử lý quá lớn, sự minh mẫn tuyệt đối đôi khi lại biến thành một cái bẫy tự giam cẩm chính mình.
+Ừ.
+Tuy nhiên, cho đến giờ chúng ta mới chỉ đóng vai trò là những người chơi thôi, cố gắng vẫy vùng sinh tổn trong những cái luật lệnh có sẵn do người khác đặt ra. Nhưng nếu hệ thống AI chính là người tạo ra luật thì sao?
+Ôi, đây là lúc vấn đề trở nên thực sự thú vị này. Làm thế nào để chúng ta tạo ra một trò chơi mà trong đó chúng ta không thể tin tưởng bất kỳ ai? Làm sao để chống lại những con AI danh mãnh, sở hữu sức mạnh điện toán khổng lồ, luôn luôn lùng sục mọi cái kẽ hở của luật lệ để trục lợi.
+Ừ.
+Làm sao để bắt người khác phải khai thật về cái thứ mà họ thực sự coi trọng.
+Đó chính là lãnh địa của thiết kế cơ chế tức là mechanism design mà tôi đã nách đến lúc nãy. Nó là việc lật ngược bài toán lại đi từ kết quả mong muốn thiết kế ngược lại để tìm ra luật chời. Và cái ứng dụng rõ ràng nhất, thiết thực nhất của nó chính là đấu giá.
+Đấu giá thường thì mọi người hay nghĩ đấu giá là cảnh một ông mặc vest cầm búa đứng trên bục hét giá 50 55. 60 có ai trải 65 không? Xong rồi ai trải cao nhất thì mua được món đồ đúng không?
+Đúng rồi. Cái đó người ta gọi là đấu giá anh truyền thống English ocean tức là trả giá công khai và tăng dần. Cơ chế này thì rất tốt nhưng nó lại có những nhược điểm khá lớn trong thời đệ số.
+Nhược điểm gì vậy?
+Nó tốn thời gian này. Nó đòi hỏi mọi người phải có mặt cùng một lúc và đôi khi nó tạo cơ hội cho những người tham gia kiểu nháy mắt ra hiệu với nhau để dìm giá món đồ xuống.
+À vậy nên chúng ta mới sinh ra cái đấu giặc kín Seal Bed. Mọi người viết mức giá mình muốn mua vào một tờ giấy. bỏ vào phong bì đống kín mở ra ai cao nhất thì thắng.
+Đúng vậy,
+không ai biết giá của ai cả. Nhanh gọn lẹ, các hệ thống trí tuệ nhân tạo cực kỳ thích kiểu này vì không cần phải liên lạc qua lại nhiều lần. Nhưng mà trong sách lại chỉ ra rằng kiểu đấu giắc kín thông thường này lại tạo ra một vấn đề nhức đầu khác.
+Đúng thế, chị thử tưởng tượng nhé. Giả sử chị đánh giá món đồ đó trị giá 100 đô la. Nếu dùng đấu giá kín bình thường, chị sẽ phải vắt óc suy nghĩ. Chị sẽ nghĩ là nếu mình ghi thật là 100 đô la, nhỡ cái người thứ hai Chị trả có 50 đô la thì sao? Vậy là mình bị hớ mất 50 đô la rồi.
+Ừm nhỉ, sót ruột lắm.
+Nhưng mà nhỡ có ai khác lại ghi 60 đô la, vậy thì mình lại phải ghi 65 đô la. Chị thấy không? Chị không chỉ phải đánh giá món đồ, chị còn phải đoán xem người khác đang đoán món đồ đó giá bao nhiêu nữa.
+Trời ơi, quá tài thông tin mất. Hàng nghìn phép tính xác suất nó cứ nảy ra trong đầu mà cuối cùng vẫn không có một cái chiến lược rõ ràng nào cả. Nhưng mà may quá, cuốn giáo trình của chúng ta đã trình bày một giải pháp thiên tài. Một giải pháp đã giúp tác giả của nó giành được giải Nobel kinh tế luôn.
+Chị đang nói đến đấu giá Vic.
+Dạ đúng. Hai thuật ngự chuyên môn gọi là đấu giá kín giá thứ hai Cit Second Price Auction.
+Cư chế của nó thì cực kỳ đơn giản nhưng lại mang tính cách mạng thực sự luật là người bỏ giá cao nhất sẽ thắng. Nhưng họ không phải trả cái số tiền cao ngất ngưng mà họ đã ghi vào giấy. Họ chỉ phải trả đúng cái số tiền của người bỏ giá cao thứ hai mà thôi.
+Tu thật là lần đầu đọc về cái này não tôi hơi đứng hình một nhịp đấy. Thắng bằng giá cao nhất nhưng lại trả bằng giá của người thua cuộc giỏi nhất á. Tại sao lại thiết kế một cái luật chơi kỳ lạ như vậy? Nó mang lại lợi ích gì cho hệ thống?
+Lợi ích lớn nhất của nó là nó sở hữ đặc tính truth revealing, tức là tiết lộ sự thật hay còn gọi là strategy proof, miễn nhiễm với chiến lược.
+Miễn nhiễm với chiến lược.
+Ừ, với luật chây kỳ lạ này, hành động hợp lý nhất, thông minh nhất mà một con AI hay một con người có thể làm chính là ghi vào cái phong bì đúng chính xác con số thật sự ở trong lòng họ, không cần cộng, không cần trừ gì hết.
+Làm sao có chuyện vi diệu đã được? Để tôi thử tự phản biện xem nào. Nếu tôi nghĩ món đồ đáng giá 100 đô, tôi viết luôn 100 đô nhé. Giả sử người cao thứ hai trả 80 đô, tôi thắng. Và tôi chỉ phải trả 80 đô, tôi lời được 20 đô giá trị thặng dư. Tuyệt vời.
+Đó là nếu chị trung thực
+phải mua món đồ giá 110 đô. Trong khi trong thâm tâm tôi, tôi chỉ định giả nó 100 đô thôi. Tôi bị hớ và lỗ mất 10 đô. Vậy là ăn gian bằng cách đẩy giá lên bừa bãi chỉ mang lại thiệt hại cho bản thân.
+Phần tích rất chuẩn. Vậy nếu chị ăn gian bằng cách ghi thấp xuống thì sao? Giá trị thật là 100 đô. Chị ghi 90 đô để hy vọng mua được giá hơi.
+Để xem nào, nếu tôi ghi 90 đô, lỡ có ai đó tình cờ ghi 95 đô thì sao? Họ sẽ là người cao nhất và thắng. Tôi mất cơ hội sở hữu cái món đồ mà tôi rất thích.
+Ừ.
+Trong khi nếu tôi trung thực ghi 100 đô từ đầu, tôi đã đánh bại cái anh chàng 95 đô đó và tôi mua được món đồ với giá của anh ta là 95 đô. Tôi vừa có đồ vừa lời 5 đô so với định giá gốc của tôi.
+Chính xác. Lới trời lồng lộng thưa mà khó lọt. Dù chị phân tích theo hướng nào đi nữa, nói dối đầy giá lên hay dìm giá xuống đều mang lại cái kết quả tồi tệ hơn là nói thật.
+Wow.
+Việc khai báo đúng giá dị thật nó trở thành chiến lược ưu thế dominant strategy duy nhất luôn. Chị chỉ việc tự hỏi bản thân mình là mình thấy nó đáng giá bao nhiêu và biết ra cái số đó. Mọi nỗ lực đoán mò xem người khác nghĩ gì đều trở nên vô nghĩa và dư thừa.
+Một luật chơi trệt tiêu hoàn toàn sự rối trá bằng cách loại bỏ mọi cái động lực để rối trá. Thật sự đỉnh cái điều điên rồi. Tôi có đọc được là hàng nghìn tỷ phiên đấu giá diễn ra mỗi năm trên internet đấy.
+À ý chỉ là quảng cáo chức tuyến.
+Đúng. Ví dụ như khi các công tìm kiếm chỉ trong một phần nghìn giây, nó quyết định xem quảng cáo của ai sẽ hiện lên màn hình của chúng ta. Chúng đang chạy dựa trên những biến thể của cơ chế victory này. Những thuật toán cực kỳ phức tạp lại bị bắt buộc phải hoàn toàn trung thực chỉ vì luật chơi không chưa cho chúng một kẽ hở nào để toan tính cả.
+Một ứng dụng vĩ đại
+nhưng mà đấu giá trực tuyến thì giúp các cỗ máy không nói dối để chụp lợi vài đô la. Nhưng máy canon design có thể làm được gì khi thứ bị mang ra đánh đổi không phải là tiền mà là sự tồn vong của cả một hệ sinh thái?
+Một câu hỏi rất hay. Để nâng tâm vấn đề lên cái mức độ sống còn á, sách có giới thiệu một kịch bản gọi là bi kịch của tài sản chung, Tragedy of the Commons.
+Nghe quen quen.
+Vậy hãy cùng đặt ra những con số cụ thể cho luật chơi này đi. Mỗi quốc gia có hai lựa chọn. Lựa chọn thứ nhất, lắp đặt hệ thống lọc khí thải khổng lồ để dọn dẹp môi trường. Chi phí cho việc làm người tốt này là -10 điểm.
+-10 điểm. Rồi.
+Lựa chọn thứ hai, mặc kệ môi trường, tiếp tục xả thải để phát triển công nghiệp nặng. Việc xả thải mang lại một số lợi ích kinh tế nên hậu quả môi trường chỉ khiến quốc gia xả thải đó chịu âm năm điểm thôi.
+Thế thì ai cũng chọn xả thải mất.
+Ế đất.
+Khoan đã, để tôi nhẩm tính một chút xem nào. Nếu tất cả 100 quốc gia đều chọn làm sạch thì mỗi quốc gia tốn 10 điểm tiền lắp máy lọc. Một thế giới trong sạch mọi người đều mất một lượng tài nguyên chấp nhận được.
+Ừ.
+Nhưng nếu tôi là một kẻ ích kỷ, tôi sẽ phân tích thế này. Nếu 99 nước kia làm sạch, mình lén đi xả thải, mình chỉ mất có âm năm điểm, quá hởi.
+Và phần tôi tệ nhất là gì? Chị biết không?
+Là giả sử 99 nước kia đều là kẻ xấu và giả thải. Nếu tôi vẫn cố gắng làm người tốt đi làm sạch, tôi tốn âm 10 điểm cộng thêm 99 điểm ô nhiễm do 99 nước kia xả sang nhà tôi, tôi mất tổng cộng - 109 điểm.
+Khủng khiếp chưa?
+Nhưng nếu cũng cũng ngùa theo xả thải cho rành nợ, tôi mất âm điểm của mình cộng với 99 điểm của người khác là -104 điểm. Thả mất 104 còn hơn 109.
+Bức trảnh đã quá rõ ràng rồi đấy. Dù những người khác làm người tốt hay kẻ xấu, việc tiếp tục xả thải luôn luôn là chiến lược ưu thế của một tác tử lý trí. Ừ,
+hậu quả là tất cả 100 quốc gia đều sẽ chọn xả thải và tất cả đều phải gánh chịu mức âm hơn 100 điểm. Một thảm họa toàn cầu không thể tránh khỏi. Sự tự do khai thác không giới hạn một tài sản chung luôn mang lại bi kịch cho tất cả mọi người.
+Ừ, nghe tuyệt vọng quá. Vậy lối thoát là gì? Rõ ràng là cái việc kêu gọi ý thức đạo đức hay lòng chắc ẩn nó không có tác dụng với những cỗ máy rồi. Và thực sự là có vẻ cũng không mấy tác dụng với con người trong lịch sử.
+Sự thật mất lòng mà.
+Làm sao để biến cái giá phải trả của cả tập thể thành rủi no trực tiếp của từng cá nhân để buộc họ phải thay đổi hành vi. Đây,
+điều này đặt ra một câu hỏi cực kỳ quan trọng và nó dẫn chúng ta đến giải pháp đỉnh cao nhất của thiết kế cơ chế đó là cơ chế VCG.
+VCG
+việt tắt của ba nhà khoa học phát minh ra nó là VC, Clark và Groves. Bản chất của VCG là nó giải quyết vấn đề ngoại ứng, tiếng Anh là externalities bằng cách đánh một khoản thuế lên các tác giở.
+Ngoại ứng, thuế. Những cái khái niệm kinh tế ví này nó hoạt động thế nào trong thực tế vậy? Anh có thể dạy thích một cách dễ hiểu nhất được không?
+Được chứ. Hãy lấy một ví dụ nhỏ gọn trước đi. Giống như việc một nhà máy sản xuất thép liên tục xả khói đen ra xung quanh nhé. Nhà máy thì thu được lợi nhuận nhưng người dân sống quanh đó lại phải gánh chịu ngoại ứng,
+tức là hậu quả mà họ không hề gây ra.
+Đúng. Cụ thể là họ phải tự bỏ tiền túi ra mua máy lọc không khí. Ở một thế giới bình thường, nhà máy không thèm quan tâm đến cái chi phí mua máy lọc đó của người dân.
+Chuẩn. Họ kể.
+Nhưng nếu áp dụng cơ chế vcg, hệ thống sẽ tính toán chính xác tổng số tiền mà toàn bộ khu dân cư phải bỏ ra mua máy l không khí. và dáng thẳng số tiền đó vào nhà máy dưới dạng một khoản thuế.
+À nghĩa là anh làm hại người khác bao nhiêu, anh phải tự móc túi đền bấy nhiêu.
+Chính xác.
+Vậy nếu áp dụng vào quy mô toàn cầu với 100 quốc gia cái ví dụ hồi nãy thì sao?
+Thì đúng với cái logic đó thôi. Khi một quốc gia chọn xả thải, hành động đó gây thêm -1 điểm thiệt hại cho 99 quốc gia khác.
+Ừ.
+Cơ chế VCG sẽ vận hành bằng cách cộng dồn 99 điểm thiệt hại đó lại và cái khoản thuế VCG dáng xuống đầu quốc gia xả thải sẽ là đúng - 99 điểm.
+Thật là một cú lật ngược thế cờ ngoạn mục. Vậy là Nếu trước đây tôi xả thải tôi chỉ chịu âm 5 điểm thì nay với thuế VCG tôi phải gánh thêm -99 điểm tiền thuế tổng cộng là -104 điểm ngay lập tức.
+Đúng.
+Trong khi nếu tôi chọn làm sạch chỉ tốn -10 điểm. Hệ thống tự động bóp nghẹt cái động lực xả thải của tôi luôn.
+Đó chính là ma thuật của VCG đấy. Nó buộc các externalities tức là những cái hệ lụy ngoại lai mà bình thường các tác tử vô trách nhiệm cự đẩy sang cho hệ thống gánh chịu á.
+Nó bắt quanh ngược trở lại.
+Đúng nội hóa trực tiếp vào hàm tính toán lợi ích của chính họ khi áp dụng cơ chế VCG. Việc một con AI cố gắng tối đa hóa lợi ích của cá nhân nó sẽ tự động đồng nghĩa với việc tối đa hóa lợi ích của cả toàn cầu.
+Đỉnh thật.
+Nó định tuyến lại hành vi của những tác tử ích kỷ, buộc chúng phải hành động vì lợi ích chung. Không phải vì chúng đột nhiên trở nên tốt đẹp hay có đạo đức đâu mà vì đó là con đường duy nhất để chúng tự cứu lấy mình theo cái luật chơi mới.
+Thật đáng kinh ngạc. Chúng ta đã đi một chặng đường dài và đầy cảm xúc trong buổi thảo luận chuyên sâu này nhở. Bắt đầu từ sự bế tắc tuyệt vọng của tư duy cá nhân trong thế tiến thoái lưỡng nan của người tù. N nơi mà sự thông minh rành mạch lại dẫn đến những bản án tủ nặng nề hơn.
+Khởi đầu khá là tăm tối.
+Xong sau đó chúng ta lại thấy được tia hy vọng le lói từ sự trừng phạt. Ở những trò chơi lặp lại, lòng tin được nảy sinh đơn giản vì người ta sợ hãi hậu quả vĩnh viễn của chiến lược nếu dám phản bội và nhận ra đôi khi sự thiếu hiểu biết lại là một phức lành cứu dỗi những cỗ máy khỏi việc tính toán quá sâu.
+Và cuối cùng chúng ta khám phá ra quyền năng tối thượng của việc tạo ra luật trời. Qua cái sự trung thực bị ép buộc của đấu giá Vicay và hệ thống đánh thuế chuyển xác của cơ chế VCG, chúng ta thấy rằng thực ra không cần thiết phải thay đổi bản chất ích kỷ của các tác tử.
+Ừ,
+bằng cách thiết kế các cơ chế khéo léo, chúng ta hoàn toàn có thể bẻ cong chính cái sự ích kỷ đó, ép buộc nó phục vụ cho sự trung thực và lợi ích toàn cổng.
+Nói chung là thông qua lăng kính của trí tuệ nhân tạo và lý thuyết trò chơi, tôi thấy mọi thứ trong thế giới dường như cũng trở nên rõ ràng hơn rất nhiều. Khi chúng ta chuẩn bị bước vào một cuộc đàm phán thương mại này hay phân tích một chính sách công của chính phủ hoặc thậm chí là quan sát cách các nền tảng mạng xã hội đang điều hướng hành vi người dùng
+thì đừng chỉ nhìn vào bề nổi của các quyết định.
+Đúng vậy, hãy thử lùi lại và tự hỏi luật chơi thực sự ở đây là gì? Trạng thái cân bằng Nash đang nằm ở đâu và ai đang là người thiết kế nên cơ chế này? Khi thế giới được nhìn qua lăng kính của những tác tử đang ra quyết định, chúng ta sẽ không bao giờ bị ngợp trước mớ hỗn độn thông tin ngoài kia nữa.
+Chắc chắn là như vậy.
+Và trước khi khép lại, có một suy nghĩ gợi mở tôi muốn để lại cho tất cả chúng ta cùng suy ngẫm.
+Một kịch bản tương lai có thể không còn xa nữa.
+Kịch bản gì vậy?
+Nếu một ngày nào đó để tránh bi kịch tài sản chung và cứu lấy môi trường. Nhân loại quyết định giao toàn quyền quản lý tài nguyên trái đất cho một siêu trí tuệ nhân tạo hoạt động dựa trên các nguyên lý của lý thuyết trò chơi.
+Ôi chà!
+Liệu cái siêu ai đó có nhận ra rằng con người là những tách tử quá khó lường và tự nó sẽ tạo ra những cơ chế luật chơi hoàn toàn mới, vi diệu và quá phức tạp đến mức con người chúng ta thậm chí không thể hiểu nổi? Không có khả năng lắm chưa?
+Liệu nó có răng ra một cái mạng nhiện tinh vi gồm những rào cản và phần thưởng chỉ để buộc toàn bộ nhân loại chúng ta phải sống ngoan ngoãn trong một điểm cân bằng nas mà cỗ máy cho là hoàn hảo nhất. Trong cái ván cờ vĩ đại của tương lai đó, liệu con người sẽ là người thiết kế nên trò chơi hay sẽ vĩnh viễn trở thành những quân cờ trong cơ chế hoàn hảo của AI? Mọi người hãy tự tìm câu trả lời cho riêng mình nhé. Cảm ơn vì đã đồng hành cùng buổi thảo luận hôm nay.
