@@ -1,0 +1,227 @@
+Hãy thử hình dụng một kịch bản thế này nhé. Một cộm máy trẩn đoán ư hoa đưa ra kết lộn chính xác đến 99% về một cà gãy sương phức tạp.
+Nhưng... Để không điểm kỳ lạ đây là cô máy đó chưa từng nhìn thấy một chức sừng gái thực sự nào cả.
+Ừ, nó không hề mổ sẻ cơ thể người, cũng không có bất kỳ dữ liệu hình ảnh chức tiếp nào luôn.
+Chính sắc! Thứ duy nhất mà nó nhìn thấy chỉ là những chức bóng mờ ảo trên tấm phim X-QAN, kểu như những vùng sáng tối không gió giảng và vài 3 triệu trứng rời giạt được đi chấp lại thôi.
+Nhưng từ những bóng vô hình đó, nó lại tự học được cách phát hoạ lại sự phận biên trong.
+Thì cô hỏi đặt ra là "Lam thế nào một hệ thống, sinh ra từ lo diết mà hoạch"
+Bốn dĩ chỉ quen với thế giới trắng đen dạc giỏi của số không và số 1, lại có thể học được cách đưa ra quyết định, từ những thứ mờ ảo và đầy sự không chắc chắn như vậy.
+Cái lý lý rất thú vị. Khiểu như, tâm lý thông thường của chúng ta luôn muốn thế giới vận hành giống hết một phương trình bán học vậy.
+Nhận về kết quả tuyệt đối. Đúng rồi. Nhưng mà thể giới thực lại không hẹn anh nắp như thế.
+Nó giống như việc chúng ta cố gắng định vị giữa những vùng nước đột ngầu.
+Để giải những biến sổ Ấn, giữ liệu nhiễu và những mình gép thông tin bị khuét.
+Và để máy móc có thể định hướng trong vùng nước độc này, giới khoảng máy tính không thể chỉ dùng cái tư duy lôi.
+có diễn nhiệm phân thông thường được, họ phải viện đến một thứ vũ khí khác, linh hoạt hơn rất nhiều.
+Trần Luân. Và đó cũng chính là lý do chúng ta có cuộc thảo luận chuyên sâu ngày hôm nay.
+Trong tâm của của phân tích sẽ soài quanh một trong những tài liệu được coi là nền tảng nhất của ngành chi tuệ nhân tạp.
+Quân sách giáo hoa kinh diễn, artificial intelligence, a modern approach.
+Đúng vậy. Bạn thứ tư của Stuart, Russell và Peter Novich.
+Cụ thể thì chúng ta sẽ bóp tắc trường 21 phần về học các mô hình sắc xuất.
+Một tiêu của chúng ta là... và giải má cái khai niệm gọi là học thống kê.
+Hiểu cách AI học các tham số, và đặc biệt là bóc chân cơ chế hoạt động của thật toán AM một phương pháp cực kỳ viziệu đại.
+để dễ quyết những dự liệu tàn hình. Để thế lập bộ bối cảnh cho không dân này thì hãy tưởng tượng năng sau lưng chúng ta lúc này không phải là một bức tường, mà là một mặn lươi khẩm lồ.
+Kêu một mặn lưỡi với hàng chiệu điểm sáng mưa áo đan sen vào nhau, giống như các tròm sao trên bầu trởi đề mê hả?
+Chính sắc, đó chính là hình ảnh tượng chương cho mặng beaers.
+Một điểm. và các đường nối giữa trúng biểu thí xác xuất mà sự kiện này ảnh hưởng đến sự kiện kia.
+Nhận vụ của AI là phải tìm ra quý lật chi phối toàn bộ cái vũ chủ dữ liệu không lâu đó.
+Nè, có về tróng ngợp đấy. Nhưng mà trước khi nếm mấy mốc vào sự hỗn lặn của đời thực, thì chúng ta cần xem cách nó vận hành cho một môi trường phòng thí nghiệm hoàn hảo đã.
+Ah, ý là tình huống dưới hiệu hàng trình Complete Data đúng không?
+Nơi mà mọi thông tin đều được bày sẵn trên bản và không có bất kỳ thứ gì bị rấu đi.
+Đúng rồi. L điều hành trình nghĩa là mọi biến số trong mô hình xác sốt của chúng ta đều của thể đủ quan sát chức tiếp.
+Không có vùng tối. Trong cái bối cảnh lý tưởng này chúng ta tiếp cận một khái điểm cốt lỗi gọi là...
+học cũng kê, statistical learning. Vậy hiểu mỗi cách ngắn gọn để học thống kê thực chất là gì?
+Nó là quá trình sử dụng dữ liệu quan sát được. Thứ mà ngôn ngựa thống kê gọi là bảo vệ.
+Để đánh giá và dự đoán các giả thiết. Giả thuyết ở đây là những lý thuyết phải cách thiệt dưới vận hành đúng không?
+Đúng thế. Nghe qua thì có vẻ như đây chỉ là một bài toán quy nặp thông thường thôi.
+Sách xáo khoa có đưa ra một ví dụ rất kinh điện về một chức tối, chiến kẹo vị an đào và kẹo vị tranh.
+Nếu viên kẹo được bọc trong các lớp vỏ của mầu sắc khác nhau.
+Fai! Nếu mọi thứ đều hiền hiện rõ ràng, tức là mỗi lần giúp một viên kẹo ra, chúng ta đều biết vỏ nó mầu gì và nếm thử xem nó có vị gì.
+Thì công việc của AI lúc này Về mệt bản chất thì đúng là như vậy.
+Quá trình học tham số Parameter Learn' đến, trong trường hợp dưới liệu hoàn trình này, sử dụng một phương pháp gọi là.
+Tối ra hoá khả năng. Mặc sĩ mồm "likely hood estimation" hay gọi tắt là MLE, đúng không?
+Trường luôn, thuật ngữ ngay thì có vẻ phức tạp, nhưng cơ chế thực thi của nó lại đúng hệ tốt.
+Nhiều điều vừa được mẹ cập, nó chỉ việc đến tình xuất xuất hiện thôi.
+Nghiều là, nếu rút tự tối giám 10 viên kéo, mở ra thấy 7 viên anh đau và 3 viên trang, thì ai sẽ tự động chia tỷ lắm.
+và thiết lập 1 tham sót sắc xuất là 70% cho kẹo anh đau.
+Chính sắc là như thế. Đợi đã. Nếu có chế thực sự chỉ là tính tỷ lệ phần chăm thô sơ như vậy.
+Thì cái mua hình "NaiVB" hay còn gọi là "B" ngay thơ mà các kỳ sự ai anh hay nhắc đến, nó có phải là một sự lối biếm mà mà tóng học không?
+- I là sao? - Thì tay liệu nói rằng nó giả định. tất cả các thục tiến đều độc lập với nhau, phất lợo hoàn toàn mũi liên hệ cháo dựa các sự kiện trong đời thực.
+Kêu cứ đến một cách mù quán như vậy thì làm sao lại chỉ tuổi được.
+Ah, đó là mùi. Ngoại sửa nhầm ngựa rất phổ biến khi đánh giá thấp tính ngây thơ của này vì bây đấy.
+Đúng là nó bỏ qua các mơ con hệ nhân quả đăng cháo phức tạo.
+Hãy lấy vô vô vê việc lọc. Nếu một email có chứa từ viagra và từ miễn phí, thì naivbase sẽ tính sắc xuất xuất hiện của 2 từ nay một cách hoàn toàn độc lập vô.
+Dù trên thực tế thì những từ môi trài chiều này thường hay đi thành cộng với nhau đúng không?
+Chuyện, nhưng sự giả định ngay thơ đó lại mang đến... Vậy là một phép mầu về mặt hiệu năng tối yêu hóa đấy.
+Phép mầu hiệu năng, hãy dải thiết rõ hơn về điều này đi.
+Tại sao cái sự sai số đó lại được chấp nhận? Bởi vì nó giúp phụ.
+phá vỡ cái hoại là lời nguyên của chiều dữ liệu. Nếu không giả định độc lập, với "n" là thuật tính biến đổi, máy tính sẽ phải tính toán một mặn lưới liên kết với 2 mũ "n" ở tham số.
+Đúng, đó là một sự bùng nổ tổ hợp có thể đánh sập bất kỳ siêu máy tính nào khi nờ đủ lớn.
+Nhưng, nhờ có này... Bài toán khổng lồ bị cắt vụng thành những phép tán nhỏ lẻ.
+Và môi hình lúc này chỉ cần đến đúng hai nờ cộng một thăm số thôi.
+Hai nờ cộng một, thay vì hai muốn nờ. Một sự thánh lệ khủ kìa.
+Phải, như thế mà nó chạy với tốc độ chấp nhóng và độ chính xác trong thực tế lại cao đến mức đáng ngãng nhiên, đặc biệt là trong các bài tóng phân loại văn bản quy môn.
+Thế thì có vẻ như nếu cứ ném một bộ dưới liệu thật lớn vào để cho Maximum Lally Hoốt, Thống K và Đếm Tận xuất, thì mấy móc sẽ dễ dàng trở thành một hệ thống nhận thức của mình.
+Huan hảo rồi, không cần để những thột toán xứ lượn vức tạp làm gì.
+Đó chính xác là lúc cái ảo tưởng về giữ liệu bắt đầu bục lộ lộ hồng chi mạng của nó.
+Từ duy chỉ dựa văn. Tình xuất sẽ xu cầu hoàn toàn khi đối mặt với cạm bế dữ dựa nhỏ.
+Cạm bế dữ liệu nhỏ. Hãy thu hẹp tầm nhìn lại một chút. Giả sử, chức tối kéo đó rất khổng lồ.
+Nhưng mà... một người với thò tay vào và mối chỉ dút gián đúng một viên kẹo duy nhất và suy xeo thay, viên đó lại có vị an đảo ờ thì mấy tính sẽ lấy số viên an đảo quan sát được làm
+Chưa cho tổng số viên đã dút là một, tỉ lệ một chiếm một, tức là 100%.
+Đúng rồi. Vậy là một cộ mái suy lượng thô thiển sẽ giống dạc tuyên bố rằng, toàn bộ một lượng cực đoàn và hoàn toàn phí thực tế, đúng không?
+Không một chí tự sắc bán nào lại thay đổi toàn bộ tế. Thế giới quan của mình chỉ sau một hiện tụng duy nhất cả.
+Chắc chắn rồi. Sự bốc đồng đó đoài hỏi một cách tiếp cận khôn quan hơn từ giới nghiên cứu.
+Và đó là lúc học tham số kiểu base. Bên sẻ. và promettur lo niên xuất hiện.
+Vậy các tiếp cận kiểu base này, giải quyết vấn đề bốc đồng của máy tính như thế nào?
+Ông mặc hoàn toàn kết lượng cho cái tập dữ liệu vừa quan sát được.
+Từ dì bây bắt... Đầu quá trình học bằng một thứ gọi là "Nhềm tin ban đầu"
+2 thật ngữ là "hypothesis prior" "Nhềm tin ban đầu" Tức là trước khi thỏe tay giút bất kỳ Vên kèo nào, cố máy đã được trang bị sẵn một bộ quý tắc ngầm định về thực tải.
+Kểu như nó tự nhiù là các tuy ciao thương thường được sản xuất ở nhà máy sẽ có tỷ lệ chủ năng.
+15-15-15 hoặc cùng lắm là 70-30. Chứ rất hiếm khi có một tối nào chứa 100% chỉ một loại kéo.
+Ah, hiểu rồi. Và để biểu diễn quá nâng. Này, người ta dùng một công cục tuyệt đẹp gọi là "finh phối B" ta.
+Bì ta, phần phối B ta nghe có vẻ đậm chất hợp thuật đấy.
+Phần tích cơ chế hoạt động của nó đi. Làm sao để một đường công toán học lại có thể kìm hãm được sự cực đoàn của AI?
+Tì hãy hình dùng phân phối beta như một đường công linh hoạt.
+đại diện trong mất độ chắc chắn của cộm máy. Phân phối này được điều khiển bởi hai siêu tham số, có thể hiểu nôm nâ như những số đếm ảo vậy.
+"Sô đếm ảo". Dạ, sử mấy tiếng tự luộc bản thân, rằng trước khi bất đầu bài toán, nó đã từ nhìn thấy 2 viên kẹo an đào và 2 viên kẹo tranh trong quá khứ rồi.
+Cái chính là cái nghiệm tin ban đầu, tạo ra một đường công cần bằng.
+Tức là nó tự tạo ra một cái mỏ nèo cho chính nó, vậy khi thực sự giúp được viên kẹo anh đào đầu tiên từ trong tuy.
+Thay vì nhẹ vọt lên khẳng định xác xuất 100% như lực trước, thì nó sẽ cộng thêm viên mới này vào mỏ néo ảo kia.
+Chuyện xác, nhờ có mỏ néo ảo đó, xác xuất không bị đầy lửa.
+Đừng có bé ta lúc này chỉ hơi nhô cao lên một chút, kêu từ từ dịch chuyển chọn tâm về phía kêu an đạo thôi.
+Quá hay. Và điều khiến phân phối bé ta... Trở nên, viziệu trong giới qua học, chính là cái tính chất "Consuit Get Prior" của nó.
+Quân đã, cũng từ "Consuit Get Prior" này mang ý nghĩa gì trong thực tế vận hệ.
+tại sao nó lại quan trọng? Nó có nghĩa là một cập đôi toán học hoàn hảo, tức là khi chúng ta bơm dự liệu mới vào để cập nhận ním tin ban đầu.
+Hình dắng Tấn học của phân phối không bị biến dạng thành một câu chút phức tảp hay là phing to ra.
+Thì nó thành cái gì? Nó vẫn giữ mên bản rất là một phân phối beta, chỉ thấy đổi vị trí đình và độ dốc của đường cơm.
+Cứ chế này đảm bảo mấy tính có thể cập nhật thông tin hàng chậu lần mà không làm tràn bộ nhớ hay tiêu tốn thêm tải quyền tình tóa nào cả.
+Nó tạo ra một quái trình hông hỏi. chân chú, liên tục và từ chối mọi cái luận vội vả.
+Sự thận trong này thực sự rất giống với cách tư duy trưởng thành của con người vận hành đấy.
+Nhưng mà này, tất cả những gì chúng ta... Vừa ban, dù là đếm tình xuất ngây thơ, hay là dùng đường công beta điểm tính, thì đều dựa trên một tiên đề cố lỗi.
+Tiên đề gì? Đó là phải cầm được viên kiệu trên tay. và biết chắc nó có vị gì.
+Đã đến lúc chúng ta phải hất đồ cái bàn tệ dưới liệu hoàn trình này rồi.
+Đời thực đâu có giọn sẵn mọi thứ ra như vậy? Đúng vậy. Chúng ta phải đối mặt với những kẻ giấu mặt.
+Thao tốn giữ liệu các biến ẩn, hay còn gọi là "Layton Variables".
+Mước vào thế giới của biến ẩn, chính là lúc chí tuệ nhân tạo thực sự phải hoạt động trong vùng nước đục ngầu.
+Lương luôn có những mạnh hép thông tin bị khuyết hoàn toàn khỏi bất kỳ bộ dữ liệu quan sát nào, quên sách có để cập đến một ví dụ về hộ sơ ý tế, có hàng đống dữ liệu hiển thị rất gió giá.
+Bình nhân có hút hốt không, huyết áp bao nhiêu, chế độ ăn uống thế nào, và họ có triệu chiến tức ngực hay không.
+Mọi thứ điều được đò lượng cạnh thận. Nhưng thứ cốt lỗi nhất gây ra các chữ chính này, canh bệnh tim lại là một biến Ấn, canh bệnh không phải là một con số có thể đó trực tiết bằng máy móc thông thường.
+Nó là một thực thể vô hình, chỉ có thể được suy lượng thông qua những hệ quả mà nó để lại.
+Và khi đứng chốt một thứ vô hình như vậy, các kĩ sư hệ thống, thường đứng chốt một cảm giác.
+Cám giộ vất bỏ quét cái biến ẩn đó đi chứ gì? Chính ra!
+Đời đá, suy nghĩ đó hoàn toàn có lý mà, tại sao không cắt bỏ can bệnh ra khỏi bản đô luôn?
+Cứ tạo một đơn thẳng nối trực tiếp tử yếu tố hút thuốc đến chữ trứng tức ngực.
+Nếu bỏ qua các bước chung dàn vô hình đó, mô hình mặn lưới chẳng phải sẽ y thành phần hơn, nhạy nhan hơn.
+và mấy tính sẽ chạy nhang hơn 6. Lâu dịch đó thuật nghe thì có vẻ rất hợp lý.
+Nhưng muồn tại liệu đã đưa ra một con số cuộng thể để chứng hình tại sao việc loại bỏ bến Ấn lại là một tháng.
+Hảm hoạch về mặt tính toán đấy? Thảm hoạch như thế nào?
+Xe một mạng lưới chẳng đoán bệnh tim đơn giản nhé. Có 3 ứa tố dủi do đầu vào và 3 chiệu chứng đầu ra.
+Nếu chứ... Chúng ta giữ lại cân bệnh làm nút chúng tâm.
+Tức là đóng vây trò là một biến ẩn liên kết tất cả lại với nhau.
+Thì mạng lưới này chỉ cần cấu chút đúng 788 tham số để vận hành trọng.
+78 tham số cho xấu biến quan sát. Cũng gọi gàng đấy. Nhưng những ái nào thích đứa quán đó đi để F-mô hình chỉ làm việc với những gì quan sát được, "Cái này là một kinh khổng sẽ xảy ra."
+"Chuyện gì?" Vì thiếu đi một nguyên nhân chung, đứng giữa làm trọng tài, tất cả các trựa chứng vệ yêu tố rủi do bắt đầu mất phương hướng và tự động tạo ra những muối liên kích.
+chẳng chỉ truy giấm vào nhau. Đột nhiên, chữ trứng A lại phải phụ thuộc trực tiếp vào chữ trứng B, một cách rất khiến cưỡng.
+Mạng lưới buồn nổ về độ phức tạp. Và đó... Tới hỏi tới 700 linh 8 tham số để giải thích cùng một lượng thông tin đó.
+Quần đã, từ 700 linh 7th 8, tăng gần gấp 10 lần sức mạnh tính toán, Chỉnh.
+để cố gắng bù đáp cho một thứ bị lược bỏ. Đúng vậy. Thế thì biến gần, trong AI lúc này đống vai trò ý hịt như trồng lực trong vật lý rồi.
+Không ai nhìn thấy trồng lực. Nhưng nếu khăn khăn phủ nhận sự tồn tại của nó, dưới qua học sẽ phải tạo ra hàng ngàn phương trình xây lật vô lý chỉ để dễ thích tại sao quả táo rơi khỏi cạnh cây thầy vị bây lên nhau.
+Phép Ấn dụ về chọn lực đó phá hoạ xuất sắc bản dất vẫn đây đây.
+Việc dũng cảm công nhận và đưa một thứ vô hình và mô hình.
+Thực chức lại làm cho thế giới trở nên đơn giản. Thân lịch và tiết kiểm juj liệu hướng ruyện hơn rất nhiều.
+Tuy nhiên, thừa nhận bến ẩn là một chuyện, làm sao để học được nó lại là một câu chuyện hoàn toàn khác.
+Việc đưa một bến ẩn vào hệ thống. tạo ra một nghịp lý tiến thoái lưỡng nàn, một bài toán con gà và quả trứng kinh điển trong thống kê học.
+Bài toán con gà quả trứng. Làm sao mấy móc có thể tính toán các đặc tính của Ken Bà.
+"Đi không có tham số sắc xuất, thì không thể đoán được viến ẩn đang tổn tại ở trang thái nào."
+và không biết trạng thái của bín ẩn ra sao thì lấy đâu ra giữ liệu để mở đếm để mở tính ra tham số sắc xuất.
+Cố máy bị khóa chặt trong một vòng lập không lối thói. Và để phá vỡ kế bế tắc đó, thuật toán EM.
+Expectation, maximization, hay kỳ vọng và tối đa hoá đã da đời.
+Nó được xem là trái tim cuối cùng. và việc học mua hình xác xuất với dữ liệu thiếu hút.
+Nó hoạt động như thế nào? Thay vì có gắng tìm kiếm một phương trình giải quyết triệt đề cho một bước, Em tiếp cận vấn đề bằng một chiến lực rất con người.
+Đó là nó bắt đầu bằng sự giả vơ. Mày tính giả vơ. Một câu máy được lập trình bằng toán học lại đi tự lừa giối chính mình sao?
+Nó giả vơ một cách cực kỳ có... Thông qua 2 bước lập đi lập lại, bước đầu tiên là "E Step Expectation" tức là kỳ vọng.
+Trong bước này, cô máy sẽ tạo ra một bộ thăm số hắn tìm.
+và tự thuyết phục bán thân, ràng những tham số biệt đặt này là sự thật tuyệt đối.
+Nghe điên rộ thật. Dùng cái chân lý tự phong đó, nó quay lại nhiên.
+và mơ dữ liệu hỗn độn và đưa ra một sự phòng đái, một kỳ vọng về những biến ẩn vô hình.
+Sử có 2 tuy cạo khác nhau bị chội lẫn toàn bộ và một đống trên bản và không ai biết viên cạo nào đến từ tuy nhau.
+Cái nhắn, tuy một, hay tuy hai, chính là biến ẩn bị mất tích.
+Vậy ở bước E-stap, hệ thông sẽ tự biện ra một loạt cửa như.
+Tối đoán mòn là tui một chứa 80% cậu anh đảo, vậy nếu tui nhặt lên một viên cậu anh đảo.
+Tuyệt đoán nó có 80% khả năng thủ về tối 1. Có phải vậy không?
+Phần tích ra sắc bán, mấy móc không giám khẳng định chắc định 100% ngon gốc của viên kiểu, nó chỉ gán các giá trị sắc xuất phòng.
+và ngay khi nó hoàn thành việc gắn nhãn tưởng tượng cho toàn bộ đúng kéo, thật toán lập tức chuyển sang bước dưới 2.
+2 tối đa hoa. Tại đây, hệ thống thú thập toàn bộ những giá trị phòng đoán ở bước E.
+Cói chúng là dữ liệu thật và dùng cơ chế đếu Maximum Like LiHood.
+quen thuộc bán đầu để tính toán cầm nhật lại toàn bộ bộ lực.
+Ê nghĩa là nó lấy áo tưởng ở Bước A, biến nó thành thực tạy tạm thời, rồi lại dùng thực tạy tạm thời đó.
+để chình sửa lại những định kiến ban đầu ở bước mở. Về này ngay có vẻ cực kỳ dù do đấy.
+Dùi do sao? Thì nếu điểm xuất phát ở bước E là một sự đoán mỏ sai lệ quan toàn.
+Thì cũng có vẻ. Cái quá trình cầm nhật ở bước mờ, trọng phải sẽ cần khóa sâu thêm sai lầm đó, giẫn đến một thả họa khách đại sao.
+Về mặt trực giát thì có đảng quý hiểm, nhưng đó chính là phép mù tốn học đằng sau ý.
+Các nhà khoa học đã trứng minh được một định lý vô cùng thang lịch.
+Điện lý gì? Đó là, sau mỗi phần lập khép kýến từ "e", sang "em", rồi lại dùng thăm số của mọi người.
+Mơ làm nền tảng cho vòng e tiếp theo, độ chính xác của tòa 1 mô hình luôn luôn tăng lên, hoặc trong trường hợp tệ nhất là đứng im, chưa không bao giờ xuất giảm.
+- Wow! lập lại quá trình đó hàng ngàn lần cho đến khi kết quả không thể cây thiện được nữa, một chẳng thái tính lặng mà người ta gọi là sự hội tụ.
+Sự kết hợp dễ việc đón mỏ có cơ sở và tự đường. Cơ chế này giữ như không chỉ dừng lại ở những tuy cạo đâu.
+Tại lửa có để cập đến một ấn dụng ví mô hơn rất nhiều. Đó là phân cộng không giám sát "An Supervised Clustering".
+Cộ thể là... và hỗn hợp giao siens. Ah, việc phân loại các vì sao trong vũ chủ là mình chứng hồn hồ nhất cho sức mạnh của thật toán này đấy?
+Nó được ứng dụng thế nào? Các nhà thiên văn học thu thập đủ...
+một lượng dữ liệu khổng lô về quan phủ và độ sáng của hàng trăm ngàn tiến thể.
+Nhưng vũ chủ đô có hề dán nhãn sẵn cho chúng ta biết đâu là sau khổng lô đỏ và đâu là sau luôn chẳng.
+Không có bất kỳ dân một phân loại nào từ trước cả. Tức là bản chất thật sự của các ngôi sao là một biến ẩn, tuyệt đối.
+Đúng thế. Đứng trước một bản đồ sao dây đặt và hỗn loại như vậy.
+Cô mấy sử dụng vòng lập EM như thế nào để tào ra trật tự.
+Mày tính sẽ bắt đầu bằng việc nếm ngỗ nhiên, các cộng viên tròn vô định và không dàn dữ hiệu đó.
+Tại bước e... nó đò lùn khoảng cách và tính toán sắc xuất sẽ mỗi ngôi sao thuộc về hình tròn nào.
+Rồi tại Bất Mơ, nó dịch chuyển tâm của các hình tròn và bóp méo hình dán của Trung.
+sau cho bao trọn một cách vừa vận nhất những ngôi sao vừa được phân phối.
+Và nó cứ lập lại như vậy. Tính bán khoảng cách, dịch chuyển hình tròn, là tính bán là dịch chuyển, cuối cùng.
+một cách thân kỳ các đám mời dữ liệu vô định tự động tất rời nhau ra hình thành nên những tranh giới trỏ rệt.
+E ai tựa mình khám phá ra sự tồn tại của các khoảng ngôi.
+và sau khác nhau, mà không cần bất kỳ sự hướng dẫn nào từ con người cả.
+Tàn bộ quả trình EMG này có thể được viễn như việc của các lấy net một trực ủng nhòm khi nhìn vào bộ trái đêm.
+Vậy vận nước suoi phòng đón tiêu cử chính là "E Step" Khi hình ảnh hiện lên rõ hơn một chút, người quan sát bắt đầu chính lại từ thê đứng Tự tầy cho vững hơn, đó là M-stap.
+Sự phối hấp nhịp nhàng đó, vận tiêu cử, trình tự thế, vận tiêu cử, trình tự thế, được lập lại đủ lâu thì bất kỳ ngôi sao nào.
+và họ cũng sẽ hiện ra sáng net. Vậy nếu cứ để cho tật toán lập lại vô hạn, mọi bài toán đau sẽ được giải quyêm một cách hoàn Mỹ đúng không?
+Quá dễ là. Sự hoàn Mỹ đó lại là một áo tưởng hôm. "đi hìm khác cần phải gạt bỏ đấy"
+Thật tán "E" em cực kỳ quyền năng nhưng nó có những điểm mù chí mạng mà các nhà phát triển hiện thống luôn phải đau đầu đối phó.
+Để mù gì vậy? Đầu tiên là cái bấy cực đại cuộc bộ. Lôi cực đại, cực đại cuộc bộ.
+Nó hoạt động giống như việc ống nhóm bị lệch một tiêu sao?
+Hãy tiếp tục với Ấn Du ống nhóm của chứa. Chính chúng ta nhé, giả sử ống nhòm đang lấy net và một điểm sáng mơ mơ, bạn vận tiêu cự, chình tay liên tục và điểm sáng đó ngay cần dự dựa net con, thuật toàn báo cáo chẳng thái bỏ.
+"Nhị hội tụ hoàn hào, nhưng khi bỏ ống nhòm xuống nhìn bằng mắt thường, thứ mà hệ thống vừa dành hàng chiệu vòng lập để khoá mục tiêu, hoa ra chỉ là một cái bóng đành đường ở cách đó vầy chuẩn bị.
+chứ không phải là một vì sao ở đầu kia vũ chủ. Mấy tính bị đánh lừa về một dài pháp tuổi yêu cục bộ.
+Một kết quả trong có vẻ tốt ở vùng lân cận, nhưng lại bỏ lỡ dài pháp tuổi.
+của yêu toàn cục thực sự của toàn bộ bài toán. Quả là một sai lầm chứa chiêu, hoa net và một chức bóng đền đường thay vì một tinh tú.
+Còn điểm mù nấu khác có thể lấy... làm suốt đồ thở toán này không?
+Một vấn đề nghiêm chọn khác là hiện tượng thoái hoa cụp khi phương sai bằng không, variants equal zero.
+Nghe có vẻ toán hợp quá. Cái lạp biểu đồ bầu trời đem nhé. Khi thật toán ném các hình tròn phân cộng xuống, một vòng tròn có thể vô tình bao quen đúng một điểm dữ liệu duy nhất,
+hoặc một ngôi sao cá biện. Đừng tách rồi. Cò mỗi vòng MSTEP thật toàn cố hắng thú nhỏ hình tròn lại để bám sát ngôi sau đo nhất có thể.
+Hình tròn cơ cò rút dần, cò rút dần phương xai giảm liên tục cho đến khi chậm.
+- Chuyện gì xảy ra khi phương xai bằng không? - Núc đó, cộng dưới liệu đó, co sập lại thành một điểm kỳ dị.
+Mô hình khẳng định với độ chắc chắn 100% rằng... Cộng đó chỉ đại diện cho duy nhất người sau đó và từ chối phân loại bất kỳ thứ gì khác bảo cộng.
+Ah, phải là nó hỏng bét rồi. Đúng vậy. Phật toán bị phá vợi ý nghĩa con loại của nơi.
+và trở thành một thứ vô dụng. Đó là lý do vì sao, dù EM có thân lịch đến đâu, các kị sư hệ thống không bao giờ dào phó hoàn bọn sinh mạo của mô.
+Hồi hình cho một điểm sốt phát ri nhất. Họ phải buộc của máy khởi tạo và chạy lại từ hàng tá những điểm bắt đầu ngỗ nhiên khác nhau, nhằm thoát khỏi lực hút của những chức bóng đen đường giả tạo.
+Đúng là một hạng. Hành trình để những nút thách bất ngờ. Chúng ta đã khởi hành từ một thế giới vô trùng mang tên giữ liệu hoàn trình, nơi mà mọi thứ chỉ cần đến tình xuất giản đơn là có thể học được.
+Rồi chúng ta đập vỡ sự ngây thơ đó bằng cảm bấy giữ liệu nhỏ, trường kiến cách phân phối BTA đón vay trò như một bộ lọc điểm tính từ chối mọi cái luận bốc đồng.
+những sự diễm tính đó đã tạo nền tảng để đối mặt với những biến ẩn, những nguyên nhân vô hình thao túng thực tại.
+Bài học lớn nhất ở đây là việc dũng cảm tích hợp cái vô hình và mộng.
+Mô hình không làm tăng sự phức tạp mà thực chất lại gọt giữa đi sự giùm ra.
+F-708 tham số giối giấm xuống chỉ còn 78 thần tố thân lịch.
+và điện ca của cuộc khánh trình chính là vòng lập EEM bất tận.
+Biến sự đoán mò thành thực tạy tạm thời, rồi lấy thực tạy đó để bát công lại điện kiến ban đầu.
+Sự kết hợp giữa kỳ vọng và tối đau quá đã dũng vặt trần những trong sau Ấn dấu mà không cất bất kỳ ai phải cầm tay chỉ việc.
+Quộc mùa xe những cơ chế nên tặng này. lại bất trật khơi gợi một góc nhìn từ bức ảnh X-QAN ở ngay đầu cuộc trọ truyện của chúng ta.
+Y học, tay chính, hay toàn bộ thế giới thực này. không bao giờ là một bộ dưới liệu hoàn trình.
+Mọi quyết định chính sát nhất, đều sinh ra từ khả năng độc viện những chiếc bóng mơ ảo.
+Chắc chắn rồi. Và trước khi khép lại không dân thảo luận.
+Hôm nay có một suy lý sâu xa này rất đáng để nghe mang theo.
+Nếu những vòng lập tóng học lạnh lùng có thể lặng lại tim ra những trật tự chưa từng được hỏi tên.
+Kiểu như phần này. Điện dân giới giữa các vị sao hàng tế năm tuổi, hay bóc tách những cụp bệnh lý bí ẩn.
+Thì khi nhìn lại chính xã hội loại người, trong các lần sống kinh tế, những trào liêu văn hội.
+Hãy thối quan tương đắc trên không dạ mạng hàng ngày. Lệu có bao nhiêu biến Ấn đang thao túng hành vi của tổn bộ nhân loại, mà con người không hề hay biết.
+Đàng trạy những vòng lập EM vũ hình, tự động hoăm nhóm hàng tì cá nhân vào những cục sau hành vi, định hình dòng trầy của tương lai trong sự im lặng tuyệt đoạn.
+Một thế giới, nơi mấy móc đang hiểu rõ chúng ta, hình chính bản thân chúng ta.
+Thực sự thì đó là một hiện thực xác bến và có lẽ là biến ẩn với đại nhất của thời đại thông tin.
+Hãy để giấu hỏi về những lực đẩy vô hình đó, tiếp tục âm vàng.
+Cảm ơn sự đồng hành trong cuộc thảo luận chuyên sâu hôm nay và hạn gặp lại trong những hành trình dài mả tiếp tục.
+Để không biết đâu.

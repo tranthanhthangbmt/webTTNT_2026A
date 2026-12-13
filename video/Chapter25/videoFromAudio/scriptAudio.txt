@@ -1,0 +1,161 @@
+Quý vị tính giả, hãy thử tưởng tượng 1 cố máy, có thể làm thơ, viết email mạch lạc tỷ đầu đến cuối, và thấm chí là dịch thuật đồng thời theo thời gian thực.
+Nghe thì giống hiệt những gì chúng ta đang làm hàng ngày ở năm 2016 này nhỉ?
+Đúng thế. Những điều điên rồ là cô máy đó chưa từng dụ chỉ một ngày được dạy bất kia.
+khi một quý tắc ngự pháp nào cả. Nó không hề ngọc khái niệm chủ ngữ là gì?
+Nó cũng không biết vì ngữ ra sao. Hoàn toàn không có một dân sách từ vượng hay quý tắc chia động tư nào được.
+"Đi chẳng lập trình sẵn" - Chính sắc, đối với những hệ thống AI hiện đại mà chúng ta đang dùng, thì cái gọi là ngữ pháp truyền thống đơn giản là không tuần tại.
+Được rồi, hãy cùng mua mang nếu. chào mừng đến với cuộc khám phá truyền sâu hôm nay. Nhật vụ của chúng ta là giải má mở một tài liệu cực kia kinh điện.
+"Đó là chương 25 từ quân artifici
+"A Modern Approach" ấn bán thứ tư của Stuart Russell và Peter Norwich đúng không?
+Truyện luôn, chúng ta sẽ bóp tách xem bằng cách nào học sau Hầu hay diiploning đã tạo ra một cuộc cách mạng trong sử lý ngôn ngữ tự nhiên, hay gọi tắt là NLP đấy.
+Thực sự thì, nếu nhìn lại cách con người đã cố gắng tiếp cận ngôn ngữ trong xuất nhiều.
+Điều thập kỳ qua, đây là một cú sắp lớn. Chúng ta từng bị ám ảnh bởi việc phải dạy mấy tính y như cách chúng ta dạy một đứa trẻ tiêu học vậy.
+Thì ở như đưa cho nó một cuốn sách cuối tác ngữ pháp khô khá.
+và bắt nó học thuộc đúng không? Đúng rồi! Chúng ta từng có xây dựng những bộ quý tác lojit, cực kỳ cương nát.
+Khiều như mồi định nghĩa dạc doy, đây là tính tư nhá, kia là dành tử nhá.
+Và cách piêu cận đó đã tìm. thích bại thảm hại. Nhưng với tiếp lên ninh, nó giấm như việc chúng ta ném cô mấy đó vào một thư viện khổng lồ và nói, tự tìm ra quy lột đi.
+Vậy làm thế nào mấy móc đạt được phép mồ này? Để ai hiểu được cả một thư viện thì trước tiên nó phải hiểu được từng từ đã.
+Mà mấy tính thì anh biết đấy, nó không thể nhìn chữ mèo và thấy một con vật dễ thương kêu mèo mẹ.
+Mèo được, nói chỉ hiểu những con số thôi. Đúng vậy. Theo tài liệu thì trước kiến huyên học sâu, người ta dùng một phương pháp gọi là "mã hóa 1 hot"
+và thật long mà nói nhé. Khi đọc về cái này, tự thế nó quá là thô sơ.
+Rất thô sơ, anh thử dài thích các nấu hoạt động xem. Ví dụ chúng ta có một quỷn tự điện tiến việt đi khoảng 100.000 tư.
+Với màu hóa hoàn hộng. từ mèo sẽ bị biến thành một dây số giải đúng 100.000 vị trí.
+Nó sẽ có đúng một số một ở vị trí của chịu mèo và toàn bộ 99.000, 99.000 vị trí còn lại để bỏ lạc.
+Chỉu chết luôn, anh thấy vấn đề lớn nhất của nó nằm ở đâu.
+Nó kinh khùng, nó giống như kiểu mình xây nguyên một cái toa nhà chọn trời chỉ để cất đúng một hạt động vậy.
+Cực kỳ lãng phí bộ nhớ. Đúng là rất tốn kém về mặt điện toán, nhưng điều hấp dẫn ở đây là cái giở nhất của nó lại nằm ở mặt ngữ nghĩa cơ.
+Mạ hóa 1 hót. Nó coi mỗi tử như một hòn đảo hoàn toàn cô lập.
+Một nguyên tử đau lập luôn. Chính xác, trong không dân toán học đó, khoảng cách từ chữ, mèo, đến chữ, mèo con.
+nó cũng dài bằng đúng khoảng cách từ mèo đến cái buối, hay là biêt tông.
+Mày tính hoàn tàn mua tịt về mỗi quan hệ họa hàng giữa cách từ, không hề có một sợi dây liên kết nào.
+Chạy ra, và đó là lý do các nhà nghiên cứu nhận ra họ cần một hướng đi mới.
+Khái niệm Wut Ambadance hay còn gọi là "nhúng tự ra đời".
+Thầy vì một dễ 100 ngạn con số không và một vô chi vô giác kia, chúng ta nén kích tử đó lại thành một vách tờ dày đặc.
+Thường thì nó chỉ có khoảng 100 đến 300 chi. Và các giá trị bên trong không còn là không vào một nửa đúng không?
+Trần, nó là các số tực kiểu như không phải tám, hay là ấm không phải hay.
+Nhưng mà có một điều tôi cứ thắc mắc. làm thế nào người ta quyết định được con số nào sẽ truy vào vách tờ của từ mèo.
+Itolla, ờm, ai là người ngồi gán mới gái giá chị đó. là chẳng có ai cả?
+Thật luôn! Thật! Mô hìm nó tự học điều đó thông qua dự liệu.
+Cái này dựa trên một chết lý rất sâu sắc Nói ngon 1.000.000.1957 của nhà ngủ nữ học John R. Firth, ông ấy nói một câu rất nổi tiếng, bạn sẽ biết một tư qua những người bạn của nó.
+"Đi nghĩa của tử dự vòng ữ cảnh xung quanh nó đúng không?"
+giống như việc, giả sử tôi thấy một tử hoàn toàn xa lá, nhưng nó cưa xuất hiện trung với mấy tử như "wướng nóng".
+Cốc, thì tôi lập tục đoán nói là một loại đồ uống. Tuyệt đối chính xác, các mô hình như Work to Vet hay Glove, chúng lấy hàng tỉ văn bản, sau đó cứ đến tình xuất các.
+từ đứng cách nhau thôi. Qua vô số văn lập tình tuản, chúng tự điều trình các con số trong vét trở.
+Nên là những từ hay đi trung với nhau, sẽ bị kéo lại gần nhau trong không dân hình.
+Đừng rồi. Có một ký ví dụ trong sách, khiến tôi thực sự bị tró án ngập về sức mạnh của không dàn toán học này.
+Quý vị thính giả hãy tưởng tượng chúng ta làm toán với ngôn ngữ.
+Lấy vách tờ của từ Oslo, cộng với vách tờ của Hí Lạng, rồi chưa đi vách tờ của Athens.
+Và của máy chạy về kết quả gì? Nó không chân trường mà chạy về một vách tờ nằm gần sát nhật.
+- Chết với từ Nauy. - Wow! Nó đã tự động nằm bắt được cái khái niệm cốt lỗi về thủ đô và quốc gia, mà không cần ai lập trình sẵn cả.
+Hoặc một ví dụ khác ở một lĩnh vừa quan toàn khô khăn như khoan...
+vào vật liệu trang hạn. Khi cho AI đọc hàng triệu bài báo nghiên cứu, nó tự suy lượng ra được là "Nếu ni phê tương ứng với tính chết sát tử, PERMN Tương ứng vui.
+Nguy tính chất phản sát tự. Hoàn toàn không có sự can thiệp của có người.
+Nhưng hoàn đã tôi muốn lật lại chỗ này một chút. Câu hà phản biện nhé.
+Vậy giốt của AI có thực sự biết... "Đi đất nào y là một quốc gia không?"
+Kiểu như nó có biết ở đó rất lạnh hay người dân thiết ăn ca hồi không?
+"Đm, không hề, đó là một sự hiểu lầm rất phổ biến." không có kênh nghiệm sống, những gì nó làm chỉ là lập bản đồ sự đồng xuất hiện thống kê.
+Tức là nó chỉ biết khoảng cách tán học của Nawi tới Oslo, nó kêu sông sông với khoảng kê.
+Cái cách từ hi lạc với A Stance. Chính sắc, nó biến cái ngôn ngữ phức tạp của con người thành những điểm tạp độ hình học Vô Chi, rồi thao tác trên các tạp độ đó.
+một kỹ sảo thống kê vô tiền khoáng hậu, nhưng mà chỉ biết đấy.
+Giải quyết được từng từ đến lạ thì chứ ăn nhằm gì. Con người chúng ta đâu, con nói chuyện bằng cách ném những từ dời.
+và mặt nhau. Chúng ta nói thành câu, thành doán. Một người là một chú iliên tiếp.
+Đúng. Và khi tôi nói một câu rất giải, thì ký tử ở tiết cuối câu nhiều khi Để không bỏ lỡ những video hấp dẫn.
+Chuyết của nó lại phụ thuộc hoàn toàn vào kích từ đầu tiên.
+Các vách tự tính của những từ đối gọi quyết được tính thời gian này, về làm sao AI nhớ được đầu cô nói gì khi đọc đến cuối cầu.
+Ờm, đó là lước mặn Nô Ron hồi quý hay RNN bước dạng sáng.
+Và đặc biệt là kiến chút bộ nhớ dạng Ấn Hạn hay gọi tất là LLN.
+Điểm mũ trốt của RNN là nó có các vòng lập, nó không chỉ sử lý từ hiện tại mà còn mang theo một chẳng thái Ấn.
+Tối hành lý, chứa thông tin của các tử đi chước đúng không?
+Trần luôn. Trong tại liệu có đưa ra một cái ví dụ về dịch thuật để thấy độ phức tạp của trưỡi, cụ thể là câu, Edoardo nói với tổng.
+Mì giao rất ủng nên tôi đưa anh ấy đến bệnh viện. Để ai biết anh ấy ở đây là Mì giao chứ không phải Eduardo, nó bột phải nhớ được kênh ngưới cảnh từ tận đầu cầu.
+có bộ nhớ như SDM thì nó sẽ dịch xây bất. Và khi bước và lĩnh vực dịch máy, mọi thứ còn giối giám hơn nhiều.
+Chật tự tử thay đổi hoàn toàn. Bí dụ tiến anh là... "The Friday"
+Tức là "Tính từ rè" ở cuối, nhưng "front" lại ở đầu. Nha thì vết kia dành từ puệt ta, cái cửa lên trước tiên.
+Anh không thể dịch tương tư một theo tử tự từ trái qua phải được.
+Thế nên người ta mới đẩy ra một hình sequence to sequence.
+Từ chua xanh chua. Đúng, nó có 2 mạng oranên. Mạng thí nhất là bộ mạ hoá, nó sẽ nút chọn cả câu tiến ngang vào.
+Đọc đến cuối câu, do đến toàn bộ ngự pháp, ý nghĩa của...
+của câu đó vào một vét tư chẳng thái duy nhất. Hoàn, một vét tư duy nhất.
+Đúng vậy, một cục thông tin nế nữ cuối cầu. Sau đó, nó ném cái cục đó cho bộ dải má.
+Và bộ dải má bắt đầu nhé. Nhà ra từng từ tiếng tây bán nhá.
+Đây là lúc mọi thứ trở đến thực sự thú vị này. Nghe thì có vẻ hay, nhưng mà nến cả một câu giải ngoăng và một vét tơ duy nhất, thì...
+Chị không thấy nó rất giống trời truyền tin của trẻ con sao?
+Cái chò mà người đầu thầm vào tay người thứ hai, rồi truyền đến người thứ 10 hả?
+Chính nó, đến cuối hàng thì cái cô bàn đọc. Đầu cửa gì cũng bị méo mó, nhữ loạn hoặc là dụng mất vài chứ.
+Nếu cái câu văn quá giải, thì làm sao vách tới đợt chứa nổi?
+Phép ẩn dụ của anh cửa kỳ chính xác. Trong tóng học, người ta gọi đó là hiểu.
+Điện tượng tiêu biến đạo hàm. Đây chính là cái nút thách cổ trai lớn nhất của mô hình sequence to sequence.
+Cố nhổ nhất ý nghiệp của cả đoạn văn và một vách tự tĩnh, thì thông tin đoạn đầu chất.
+chẳn sẽ bị chôi tuổi đi mất. Rõ gián, ngay cả con người khi dịch thuật cũng đâu có nhắm mất lại, ráng hoặc thuộc lòng cả một câu giài rồi mới dịch.
+Chúng ta đọc bản gốc dịch vài chữ rồi lại lật lại nhiều.
+Nhìn màn gốc để lấy ngựa cạnh mà. Và đó chính là nguồn cầm hướng cho một khái niệm đã thay đổi mọi thứ.
+Cơ chế sự chú ý, hay attention. Cơ chế này giải phóng cái nút thát đó nhé.
+Thay vì "ep" bộ giải máa phải hoạt động dựa trên đúng một vách tình nén tóm tất.
+Attention cho VAI kiểu như nhìn thẳng lại vào bàn gốc ở đúng cái khoảng khắc nó cần.
+khi nó đang định xin ra cái tử puệt ta, tức là cái cửa trong tiếng tế ban nhá.
+Thì nó sẽ tự động tập trung sự chủ ý với sắc xuất cao nhất vào đúng cái tử đô trong câu tiếng Anh.
+Bất... Kể từ đô đó nằm ở vị trí nào đi nữa, nó không cần phải nhớ cả công nữa.
+Vì gì ở thật sự, nhưng mà theo tôi hiểu thì, dấu có attention, cấm mạng Aranène cũng ký đó.
+Vẫn mắt một cái bệnh là nó phải đọc tình tự từ trái qua phải.
+rất là duò bò. Nó phải đời sử lý xong chữ thư nhất thì mới sang được chữ thứ 2.
+Giất chậm. Và sự chậm chạp đó dẫn đến cú nổ bức bang tiếp theo vào năm 2018.
+Bài báo mang tên Attention is all unique của Vassua Ni và Cua Nga.
+Cộng sực. Khai Sing ra kiến chúc trên sformer. Chuan. Chên sformer đã làm một việc động trời.
+Nó loại bỏ hoàn toàn việc đọc chối theo thứ tự của RNN.
+Bằng cách dùng cơ chế, tự chủ ý, self-attention. Mình cầm một ký đèn pin, soy vào từng chữ một trong một canh vòng tối om.
+Mình soy từ trái qua phài, rất ký, những rất chậm và đuôi khí.
+khi soy đến quý giọng thì quên mất đầu giọng viết gì. Hình ảnh rất thực tế.
+Con Transformer nó giống như việc tạp bất ngờ bắt tung cái đèn trận lên.
+Cả trang sách sang dự dỡ. Tà nhìn thấy toàn bộ mọi từ ngữ xuất hiện cùng một lúc, sử lý sông sông.
+Nếu chúng ta kết nối điều này với bức tranh toàn cảnh, thì phép Ấn dụ của anh quá đuổi.
+Bắt đến trên lên... Tuy nhiên, tôi có một câu hỏi vận lại thế này.
+Chỉ ghi hỏi. Nếu đàn sáng dực và anh nhìn thấy mọi chữ cùng lúc, không có trái phải, không có chức sau.
+thì làm sao cộm mấy biết từ nào đứng trước, từ nào đứng sau.
+Nếu không của thứ tự, thì câu chó cả người và người cảnh chó đối với mấy tính nó giống hẹt nhau.
+Này, đợi đã, đúng thật. Nếu ta bỏ đi tính tuần tự của ai nên, thì ta mất luôn cố chút thời gian của ngôn ngữ.
+Căng nhỉ? Thế bài báo dạc quyết lỗ hồng này kêu dịch. Bằng một thứ gọi là "Position No Embedding" hay những vị trí.
+Để bố xung cho cái đen chân của anh họ đến kè một con số nhỏ xíu chỉ vị trí và mỗi tử.
+Cỳu như đánh số trang đúng không? số 1 cho từ đầu, số 2 cho từ thứ 2.
+Đúng vậy. Dù các từ đường ném vào sự lý cùng một lúc, mấy tính vẫn biết chính sắc vị trí của từng trữ trong...
+không không dân, không bao giờ sự lụng sổ. Tuyệt đình, bật đèn trần nhưng có đánh số thứ tự.
+Và việc sử lý sông sông này không chỉ tốt cho ngôn ngữ mà nó còn là một món quả vô.
+Vô giá cho phần cứng máy tính nữa. Phải góc? Giết chính xác, GPU hay GPU, cực kỳ giỏi trong việc nhân mà trận xong xong.
+trên phố bởi tận dù. Tụi đa sức mạnh phần cứng này cho phép chúng ta tăng tốc độ hình luệnh lên hàng ngăn lên.
+Và tốc độ bùng nổ này đưa chúng ta thẳng và kỳ nguyên của những người không lâu, pre-training hay tiền.
+Chúng ta không còn cần con người phải ngồi hi hục gắn nhãn từng cầu dữ liệu nữa.
+Chúng ta có ném thẳng mô hình lên internet và cho nó nuốt chọn toàn bộ văn bản nó tìm thấy.
+Nếu nào nó tự học được trên internet, nếu không ai bảo nó, đâu là đúng, đâu là sai.
+Phương pháp nổi bật nhất là môi hình ngôn ngựa bị trê. Mast language model, tiêu biểu là kín chút bird.
+Tách nó làm rất ngầu, nó lấy một cố bất kỳ, vì dụ giống sông dân lên năm phít, rồi nó có tình trè mất một chữ đi.
+Biến thánh, giống sông cái gì đó năm phít. Đúng rồi. Sông nói bắt AI đoán xem cái từ bị chê đó là gì?
+Thật là thông minh. Vì tự bản thân cái câu văn đó đã chứa sắn câu chậu lời rồi.
+Trình luôn, nó không cần ai chấm điểm. Cứ đoán sai thì nó tự điều trình, lập đi lập lại trên hẳng tì tài hiệu.
+Điều này giúp mô hình nắm bắt được, cải gọi là "biu diễn ngựa cạnh".
+Biu diễn ngựa cạnh ý chỉ là sự linh hoạt của ý nghĩa. Nhớ từ vận á.
+Đúng thế. Cùng là chữ Rose trong tiếng Anh, nếu dùng cái Word and Baddings kiểu cu. Thì nó chỉ có 1 vách tờ tính duy nhất. Nhưng với Bird, chữ.
+Tự Rose trong The River Rose 5-feet, Sông Dân Lênh sẽ có tạ độ hoàn toàn khác với A Rose Bush, một buổi hoa hồng.
+Nó hiểu được sắc thái đời tình tình hướng quụ thể. và những kết quả thực tế thì vô cùng uận 1 chúng ta có GPTI với 1 phén 5 tỉ tham số có thể tự viết văn mạc lạc và sau đó là tên.
+Nói đến từ năm, một con quái và thực sự, huấn liện trên 35 tỷ tư.
+Nói đến từ năm, tời mấy nhớ, quý vị thính giả nghe kỹ cái thông kê này nhé.
+Cuối năm 2010. Tên năm được đưa vào làm các bài kiểm tra đọc hiểu phức tạp.
+Mức trơ sở của con người bài thì đó là 89,8 điểm. Tên năm đặt bao nhiêu chiến.
+Đó thử phì phỏ ngay sau gái con người luôn và trong một số bài thi cũng thể nó còn vượt qua cả con người nữa.
+Để những điều này có ý nghĩa gì, tái khẳng định lại với quý vị.
+Đây chính là cốt lỗi của những công cụ AI quý vị đang sạch hàng ngày.
+Dới công nghệ gọi đây là khoảng khắc ImageNet của ngon ngữ học.
+Đây chính là chiến thắng tuyệt đối của phương pháp học từ dữ liệu khổng lồ trước những hệ thống do con người xây dựng bằng những quy tất thủ công nhằm chán.
+Dữ liệu đã đánh bại chuyên gia. Đường không thể tin nổi. Chúng ta đã đi từ việc cối các từ là những hoàn đảo cô lập với má hoá hoan hót, tiến đến những từ để tin khoảng cách,
+dù hiểu tính tân tự bằng. và cuối cùng là cú nổ Big Bang Mountain Transformer với khả năng tự học từ hàng tỉ văn bản.
+- Một cuộc lột sắc hoàn toàn của máy móc? - Khá mà phù nhận được sự tự.
+Khi diệu của nó, tuy nhiên, trước khi khép lại buổi thảo luận hôm nay, tôi có một ý nghĩ này muốn chia sẻ.
+Chị thế đấy, những con máy như tí năm có thể đánh bại con người trong...
+Đó là một trong bài kiểm tra đọc hiệu. Chị bằng cách tính toán xác xuất toán học của từ tiếp theo.
+Đúng. Nó không hề biết một tẹo gì với các quý tăng nữ pháp một chúng ta học ở trường.
+Vậy cô hỏi đã ra là... Lựa thứ mà chúng ta khăn khăn gọi là ngữ pháp ấy.
+Nó có thực sự tồn tại như một hệ thống quý tác tối thượng trong nó bộ con người hay không?
+Oh, một ý tưởng rất xác bán. Hay như pháp, ờ. Từng xô thầm nhất, thực chất cũng chỉ là một áo dác về mặt thống kê.
+Một áo ảnh mà bộ nạo chúng ta tự vẽ ra trong quá trình tiến hóa để kiểu...
+hợp thức hoa các thối quan lập nhê lập lại mà thôi. Nếu quả thật như vậy, thì việc chúng ta cố gắng dạy ngữ phát cho máy tính ngày từ đầu đã là một sự hiểu lầm lớn về chính cơm.
+và thử tự suy ngấm mỗi khi thấy AI hoàn thành nút câu văn cho mình.
+Cảm ơn những người đa mê học hỏi đã đồng hành cùng chúng tôi trong cuộc khám phá chuyên sâu hôm nay.
+Hẹn gặp lại trong những chủ đề thú vị tiếp theo.

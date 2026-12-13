@@ -1,0 +1,230 @@
+Tưởng tượng thế này nhé. Một chiếc xe tự lai đang laudi trên đường cao tốc với tốc độ tầm 100km/h.
+Tốc độ đó thì khá là nguy hiền nếu có vất tốc. Cảnh đấy!
+Chất chắn rồi. Và đột nhiên, camera của nó thu được một việc đen lớn các ngang mặt đường phía trước.
+Oh, một tình vốn rất tình điên. Đúng vậy. Với con người thì...
+Trong tích tắc, bộ não của chúng ta nhận ra đó chỉ là bóng giấm của một tấm biển báo dâu thông bác ngang qua đường thôi.
+Chúng ta chạy thêm đạp phanh, cư thêm mà phòng qua. Chúng ta có bối cảnh.
+Nhưng mà với chức xe thì sao? Làm thế nào cái cộ máy nặng cả tấn đó biết được việc đen kia.
+Chỉ là một cái bóng vô hại. Chứ không phải là một hỗ tự thần sâu hóa mướng.
+Đó thực sự là lần dành sinh tử và nó chứng minh một điều rất sỏ dàng.
+Đó là nhìn thể ăn sáng và thực sự hiểu được thế giới là 2 việc hoàn toàn khác biệt.
+Chọn luôn. Thống thị dát của con người thực hiện điều đó, quá mệt mà, đến mức chúng ta thường coi nó là lẽ hiển nhiên.
+Nhưng để giải cho một cố mấy làm được điều tương tự thì, lại là một trong những thử thách.
+Ví đại nhất của khoa học máy tính. Vậy nên hôm nay chúng ta sẽ bóc tách toàn bộ quá trình đó trong bồi phần tích chuyên sâu này.
+Nên tảng của chúng ta hôm nay dựa trên chương 27 về Thị Dạ.
+Rang may tính, chích từ quân sách, chỉ tuệ nhân tạng một cách tiếp cận hiện đại của Stuart Russell và Peter Norwich.
+Một quân sách ra hoa kinh diện. Vâng, chúng ta sẽ đi từ những tư tình.
+và liên sáng vật lý đầu tiên lọt vỏ ông Kính cho đến các chi tội nhân tạo chích xuất các đặt chương để thực sự hiểu một bước anh.
+Ngày rất hấp dẫn. Vậy để bắt đầu, tôi nghĩ chúng ta nên nhìn vào cách giữ liệu thực tế được thuộc.
+Rõ dàng là không phải camera nào cũng hoạt động giống nhau đúng không chí?
+Đúng vậy. Về cơ bản thì chúng ta có 2 cách để thu thập thông tin thị dát, đó là cảm biến thuộc động.
+và cảm biến chủ động. Thủ động và chủ động. Vâng. Hầu hết những thét bị chúng ta quen thuộc như là mắt người hay camera điện thoại đều là thủ động.
+Chúng hoạt động dựa trên nguyên lính ngủ. Nguồn trời anh sáng bây tưới à.
+Chính sát, chúng trời những hạt phô tông anh sáng từ mặt trời hợp bóng đen đậm vào các vết thế xuống quanh, rôi phản sạ lại và lọt vào vỗng mạc.
+Học ổng kính của chúng ta. Nghe có vẻ khá là bị động. Chắc đó là lý do tại sao ban đêm nếu không có đèn thì camera thường có như mua tịt. Ngược lại, tôi đoán
+Cảm biến chủ động sẽ tự giải quyết với nè này bằng cách tự phát ra tín hiệu.
+Anh đoán đúng rồi. Dống như cách loại dơi phát ra sống xíu âm trong đêm tối.
+Ah, để là nghe tiếng vàng định vị. Chuan, họ... ở các hệ thống ra đa, LIDAR trên ô tô tự lấy hiện nay.
+Chúng phát ra các chủm tiêu lây giờ, giá quét môi trường.
+Rồi đó thời gian tiết sáng rồi. Nói cách khác, chúng tự tạo ra ngon năng lượng để chạm vào môi trưởng xung quanh.
+Dất chú đọng. Vâng, nhưng mà dù dùng phương phát nào đi trong nửa, khi dự liệu đã đủ.
+Được hư thợp và đưa vào máy tính, hệ thống thiện giác nhân tạo đều phải đối mặt với 2 bài toán không lồ.
+Đó là những bài toán nào vậy? Đầu tiên là tài tạo, nghĩa là từ những bức ảnh.
+2 chiều phẳng lì, mấy tính phải dựng lại một mô hình không dân 3 chiều của thế giới thực.
+Và thứ 2 là nhận giả, tức là phân biệt và gọi tên sẽ vật thể đó là cây cơm.
+Còn người, hai là một chức xe đạp. Wow! Cái phần tải tạo từ ảnh hai chiều thành không dân 3 chiều nghe có vẻ đầy cảm bấy, hãy thư một phép thử từ suy thế này nhé.
+Giải sự từ từ có một bước anh chúp cảnh một con quái vết Godzilla đang gầm giú tàn phá một toàn nhà chọc trời.
+- Oh, một bộ phim thảm hoạ. - Vâng, và mọi chi tiết đều cực kỳ sắc net.
+Nhưng làm sao máy tính phân biệt được, đó là ảnh chụp một con gót ghi la đồ chơi bằng nhựa cao 10 cm đang nhìn nát một toa nhà đồ chơi.
+Với một con gót ghi la khổng lồ thực sự. đang phá hủy một toàn nhà thật ở Tokyo, đúng không?
+Chính sắc. I tôi là, nếu góc chục và anh sáng hoàn hảo, giữ liệu điều mạnh "LotVoc camera" của cả hai trường hợp, hoàn đoàn có thể giống hết.
+Phép thử, từ duy đó của anh chạm ngay và một điểm yêu chép người của quá trình tạo ảnh.
+Người ta gọi nó là sự mơ hồ với chiều sâu. Sự mơ hồ. Vâng, khi một khóa chứa, Công dân 3 chiều bị ép phẳng xuống thành một mật phản 2 chiều chúng ta đã viễn viễn đánh mất thông tin về khoảng cách.
+Một vật thể nhỏ bé 5 xác ngày trước ống kính sẽ chê khốt và tạo ra một vật.
+hình ảnh giống ý hệ một vật thể khổng lồ 5 cách xa hàng kỳ lô mết.
+Kể như mấy bước ảnh, dù khách hay chục cảnh đưa tay ra bóp tháp ai phêo hả?
+Đúng, một vi dụ hàn hào. Sự mơ hồ này. không phải là một lỗi kỹ thuật của cầm biến đâu, nó là bản chất vật lý bất biến của quan học.
+Vậy nếu dữ liệu điểm ảnh là dúng hệ nhau, thì làm sao ai không bị ảo dắt?
+Công lẽ mỗi lần thấy một mùa hình đồ trời nó lại kích hoạt thể thống báo động khẩn cấp.
+Đây là lúc AI cần được trang bị các công cộng quản lý sự mơ hồ.
+Công cộng mệnh mệnh nhất là dựa và xác xuất và... và kiến thức nền hay còn gọi là tiền nghiệm.
+Nghiện là nó phải biết trước bối cảnh. Vâng, hệ thống được huấn luyện để hiểu rằng trong thời gây thực, xác xuất tổn tại một con bảo sát lụt biến.
+Càu hẳn chẳng biết là bằng không. Dào đó, du hình ảnh có chân thực đến đâu, các giải thích duy nhất hợp lý là một món đổi trời.
+Ah, rất lùi dịch. Thêm vào đó, AI cũng phải học cách. và các phát lở những sự mơ hồ không quan trọng.
+Trẳng hạn, chiếc sẽ tự lai không cần biết vết mầu sáng mơ mơ ở phía trên trời các nó 5 kilo mết là một khu dân hay chỉ là một tấm bắt xử.
+Bởi vì nó quán xa để gây ngui hiểm. Chính xác, mấy là nó không cần đường thì sự mơ hồ đó không đáng để hệ thống lắng phí tài nguyên sử hí.
+Vậy là chất xe tự lai của chúng ta... là phải liên thục đưa ra các dự đoán có sát xuất cao nhất, nhưng tôi nghĩ.
+Để giải quyết tận gốc những ảo dát này, hệ thống cần phải hiểu hình ảnh được tạo ra như thế nào ngay từ dây phút bân đầu.
+Giất đồng tình. Chúng ta phải lui lại một chút. Vâng, quay về với những nguyên lý sơ khai nhất của Vật Lĩ Ang sáng.
+Theo tài liệu thì mua hình cơ bản nhất của mọi loại camera chính là "hộp tối" hay còn gọi là "pinh hoặc".
+1 phát mình rất lâu đời. Nó chỉ là 1 hộp kinh mít với 1 lỗi nhỏ xíu bằng đầu kinh mở mặt trước.
+Anh sáng từ bên ngoài đi suyên qua lỗi đó và ấn hình lỗi.
+lên mặt phần tạm biến ở mặt sau của cái hộp. Điều hấp dẫn ở mô hình hộp tối này là nó giải thích được toàn mộ hình học của quá trình tạo ảnh chỉ bằng một phép toán cực kỳ đơn giản.
+thì đang nói đến phương trình phối cảnh, đúng không? Vâng, nó là nên tảng 1 tả chính xác các hông dân 3 chiều biến dạng thành 2 chiều.
+Anh ấy hình dung hông dân 3 chiều có các chục ích ếp. với điểm không nằm ngay tại lỗ nhỏ.
+Rồi, lỗ nhỏ là tâm điểm. Chục z chính là khoảng cách từ camera đến và thèn ngoại đời thực.
+Trong khi đó, mặt phản cảm biến thì nằm bên trong hộng.
+Cái lỗ một khoảng khoảng khoảng têu cử, kỳ hậu là F nhỏ.
+Vậy khi anh sáng đi qua lỗ thì sao? Huy một điểm ngoài đời thực chiếu anh sáng qua lỗ, nó sẽ chạm vào mặt phẳng cám biến.
+tại tỏa độ x nhỏ. Và tỏa hợp cho chúng ta một công thức tuyệt đẹp.
+Đó là x nhỏ bằng mf nhân vơi x lớn, dùi chia cho z lớn.
+Hoàn đã để tôi lát lại công thức để một chút. Có một dâu âm phí trước.
+Điều đó có nghĩa là hình ảnh tạo ra trên cảm biến bị lụn người hoàn toàn á.
+Đúng vậy. Anh sáng đi từ... đình của vật thể, suyên cháo qua kênh lỗ thì đương nhiên sẽ đi thẳng xuống đáy của mặt phản cảm biến ở bên trong.
+Z là khoảng cách thực tế, vậy khi vật thế càng lùi ra xa, z càng lớn thì kết quả của tỏa s trên anh sẽ càng nhỏ lại.
+Đó là lý do mọi thứ trong bé dần đi khi ở xa. Nó giải thích hiện tượng có rút phối cảnh, giống như khi ta nhìn dọc thêm một đường dây xe lửa.
+2 thành thép, cứ nhỏ giải thích. và chụp lại ở được trên trời.
+Vâng, hình học phối cảnh phản ánh đúng các không dân bị biến giạng.
+Nhưng nếu hợp tối tiệt vời như vậy, anh có biết tại sao ngày nay chúng ta không dùng nó trong các camera hiểu.
+Chúng ta có vấn đề gì đó về lượng ánh sáng? Chính sát, một điểm giấu chí mạng để ảnh thu được sắc net cái lỗ phải cực kì cực kì nhỏ.
+Nhỏ đến mức mỗi điểm trên mặt phần cảm biến chỉ nhận được án sáng từ một hướng duy nhất chiều tới.
+Nếu mở to cái lỗ ra thì sao? Nếu mở to ra, án sáng từ nhiều điểm khác nhau của vật.
+thể sẽ lọt vào và đập trung vào một điểm trên cảm biến.
+Kết quả là bức ảnh sẽ bị nguyên nhẹt trong cháo lên nhau.
+Nhưng lỗ càng nhỏ thì lượt ảnh sáng lọt qua lại càng ít.
+Bước ảnh, chục ra chắc chắn sẽ tối đen như mực, hoặc là chúng ta phải phơi sáng hàng dừa đồng hồ mươi thế hình.
+Sự đánh đổi nhiệt ngã, dựa độ sắc net và độ sáng. Đúng thế.
+Và đó là lý do nhân hoại phải phát minh ra thủ kính. Thay vì bóc nghẹt anh sáng có một kỳ lố tí hon, thủ kính thủy tinh công cho phép chúng ta hướng một lượng anh sáng khổng lộ.
+Vâng, Thấu kính gom những tiền sáng đang tản ra từ một điểm, rồi dùng tính chất khúc sạch để bề con chúng.
+Và bắt tất cả hồi tụi lại đúng vào một điểm duy nhất trên cảm biến.
+Kết và là ta có một bức ảnh vừa sáng dự dỡ lại vừa sáng nét.
+Tuy nhiên, phép mầu của Thấu Kính cũng có cái giá của nó.
+Việc hội tụi anh sáng này chỉ hoạt động. động hoàn hảo ở một khoảng cách nhất định thôi.
+Hoảng cách lấy nét, đúng không? Vâng. Nếu vật thể tiến lại quá gần hoặc lùi ra quá xa khỏi khoảng cách đó, anh sáng sẽ hội tụi trước hoặc sáng.
+sau mặt phẳng cảm biến, hình ảnh lúc đó lại bị mơ. Đây chính là khái niệm chiều xô chường ảnh.
+Chỉ có một vùng không dân nhất định là nằm trong vùng nét.
+Khái niệm lấy nét này làm tôi liên tử. Tưởng đến một so sản cơ kỳ thú vị giữa cơ khí và sinh học trong sách.
+Oh, đoạn so sản với mắt người đúng không? Đúng thế. Trong một chức máy ảnh để chuyển khoảng lệnh.
+Đấy nét từ một người đứng gần, xanh ộn nối ở xa, các động cơ xêu nhỏ bên trong ống kính sẽ trượt toán bộ hệ thống thấu kính, lùi ra hoặc tiến vào.
+và tỉ dọc theo chục. Nhưng bên trong hộp sọ con người, mất chúng ta không thể nào thor ra thuật vào như kỷ ống kính camera được.
+Trường sẽ rất đáng sợ nếu chúng ta làm thế. Trách trảnh rồi.
+Và đó, tạo hóa chọn một giải pháp tinh vi hơn nhiều, đó là thay đổi hình dạng của thấu kính.
+Thủy tinh thệ trong mắt chúng ta, thực chất là một mua mềm dẻo dai.
+Và các cơ nhỏ xung ngay mắt. sẽ làm nhiệm vụ điều trình nó.
+Vâng, chúng kéo căng thị tính thể ra cho mỏng đi, hoặc thả lòng để nó phòng lên, từ đó, thay đổi độ công và tiêu điểm hội tụ.
+Một dài pháp xin học. Nhưng đáng buôn là nó có hạn sử dụng.
+Hạn sử dụng sao? Vâng. Khi chúng ta giả đi, các protein trong thủy tính thệ bắt đầu xưa cứng lại, là Đẳng bất đi tính đàn hồi.
+Dù các cơ mắt có cố gắng kéo, hay đầy thế nào? Thủy tinh thệ cũng không thể phòng lên đủ để lấy nét ở hoặc các gần nữa.
+Ah, đối chính. Cái này chính là trứng viễn thị do lãu hỏa.
+Dạy thích vì sao khi bước qua tùy trung nền, chúng ta cứ phải đưa tầm báo ra xa, hoặc đeo kinh lãu mới đọc bị trữ.
+để sinh lý hoàn toàn khớp về vật lý quan học. Thật thú vị.
+Vậy là từ hình học của lỗ kim đến độ hội tụ của Thấu Kính, chúng ta đã hiểu cách một hệ thống thu được kích thước và hình dắng.
+Nhưng thế giới thì không chỉ có một chẳng đen. Để ai nhận diện được việt đen trên đường, camera cần sự lý dữ liệu về độ sáng và mộ sắc.
+Chắc chắn rồi. Không có mộ sắc. Sắc vàng sáng thì mọi thứ chỉ là bàn vẽ kỹ thuật, về ở cấp độ nhỏ nhất, làm thế nào một điểm ảnh, tất là một pích sầu được gán cho một giá trị độ sáng củ thể.
+Ở mất độ vật lý, độ sáng của một pích sầu phụ thuộc vào 3 yêu tố độc lập, thứ nhất là cường độ anh sáng môi trường.
+Tức là nguồn sáng chữ vào vật thể đó. Đừng vậy. Dù tôi thứ 2 là góc độ của bề mặt đó so với nguồn sáng.
+Một mặt phản hướng chức tiếp. Vậy là một vợ anh sáng sẽ rất sáng, nhưng điều nó hơi nghiêng đi một chút, anh sáng sẽ trượt qua và điểm đó sẽ tối hơn.
+Vậy, ở tố cuối cùng. Cuối cùng và cũng rất quan trọng là đặc.
+Tính vật liệu của chính vật thể đó. Cũ thể là xuất phẩn chiếu hay còn gọi là "albedo".
+Cung một lượng anh sáng chiếu vào, nhưng một viên phấn chắn sẽ doy ngược lại phần lớn anh sáng.
+trong khi một cục thân đá sẽ hấp thụ gần hết. Đó là lý do thân đá luôn có mộ đận nhánh.
+Vâng. Đó là về độ sáng tối, nhưng cứ chuyện về mầu sắc thì lại mở ra một chân trời.
+khi nhắc đến mầu sắc, tôi ngay lập tức nghị đến hệ mầu rờ eb, tức là "do, sang, lá, sang dương".
+Chúng ta dùng rồi eb trong mọi người. từ màn hình định thoại đến TV.
+Tôi thường mặc định rằng vũ chủ này có tạo từ 3 mô đó. Dất nhiều người nghĩ như vậy.
+Nhưng khi đọc kỹ phần xinh học của mắt người trong tay liệu, tôi nhận ra mình.
+Vẫn mà của chúng ta có hai lọi tế bảo cầm quanh là tế bảo huyên quê và tế bảo huyên nón.
+Vâng, hai hệ thống với chức năng hoàn tuần khác nhau. Cô đến một...
+Chăm chiệu tế bào hình quê nhẹ cảm lẽ anh sáng yêu nhưng chúng không phân biệt được mổ sắc.
+Con những chính binh mổ sắc thực sự lại là 5 chiệu tế bào hình nón.
+Và mổ chốt là tế bào hình nón chỉ chia là... Bà loại nhẹ cảm với bà giải bất sống tương ứng với, đỏ, sánh lá và sánh dương.
+Đúng. Và đây là lúc mọi thứ chở nên, thực sự thú vị. Hệ RRGB mà chúng ta dùng trong mọi kém era hiện đại, thực chất chỉ là một sự chấp và, một sự bắt chức giới hạn sinh học của con người,
+chứ không phải bản chất của anh sáng ngoài vũ trúng. Trần xác, nó được gọi là nguyên lí ba màu do thò mắt dòng để xuất từ năm 1802. Ông nhận ra rằng, vì có người chỉ có ba loại cảm biến, chúng ta có bỏ lỡ.
+có thể đánh lừa nặng bộ, tái tạo lại hầu hết mọi mù sắc chỉ bằng cách chụp 3 mù cửa bản này.
+Nghiện là chúng ta đang sống trong một cái bong bóng thị dát do chính mình tạo ra.
+Nếu mỗi... và hộ nhìn vào TV sị nhất của chúng ta. Thì họ sẽ thấy hình ảnh trên TV mổ sắc cực kỳ sai lịch và tẻ nhạt.
+thì phát ra đủ thông tin để lừa đối mất 3 mộ của con người chứ không tái tạo quan phố thực sự của thế giới.
+Thật là một góng nhìn chấn động. Khám phá đó rất hay, nhưng sự kỳ dựa của hệ trọng.
+thì giác con người chưa dừng lại ở phần cứng đâu. Cách phần mềm, tức là bộ náo của chúng ta xử lý thông tin cũng là một dào cảnh lưỡng đối với AI hãy nói về khải niệm hàng tính màu sắc.
+Hẳn pính màu sắc, nha có vẻ chuyên ngành nhé. Tưởng tượng nhá, anh cầm một tờ dí trắng đứng ngoài trời nắng lúc dựa chưa.
+Anh sáng dội từ tờ dí và mắt anh là anh sáng chắn cho anh.
+Rồi, rất chói. Nhưng nếu anh mang tờ dây đó vào một căn phòng đóng kinh cừa, và bật bóng đàn sự đốt lên, lúc này anh sáng vật lý thực sự dội từ tờ dây và vọng mà của anh có mua vàng.
+"Đi chẳng khé, dự liệu phóton hoàn toàn thay đổi." Hoàn đã, nếu dự liệu ánh sáng đập vào mắt tôi đổi từ chẳng sang vàng, tại sao tôi không thấy mọi thứ trong phòng biến thành mầu vàng ánh sáng.
+Không lẽ anh nạo tôi đang tự động bụ chứ?" Chính sát là như vậy.
+Bộ nào em thầm phân tích bối cảnh xung quanh những bóng dâm, nguồn sáng, sự phản sạc của các vật khác và...
+và tự động phót lờ mù sắc của ngun sáng mua trường. Vậy là bộ não chạy một bộ lọc cân bằng chánh hoàn loàn vô thức.
+Vâng, anh nhìn tờ giới dưới ánh đèn vàng, nhưng mà... Nhận thức của anh vẫn kênh quét hàng định, đây là từ giới trắng.
+Ui, thế thì đây đúng là một cơn áp mộng đồ vị trí tuệ nhân tạo.
+Hãy đặt mình và có nhìn của thật toán. Một bước ảnh thông thương.
+Bây giờ có khoảng 12 triệu pixot, mỗi bixot có 3 con số RGB.
+Đó là một má chận khùng lồ với 36 triệu con số khúc khăn.
+Không kip thật. Nếu không cố bối cảnh. Khi AI thấy một cụng biết số mộ vàng, làm sao nó biết đó là một tờ dì chắn diễn đền vàng hay là một quả chánh diễn sang chắn?
+Về tỉnh toàn bóc tác hiệu ương ảnh sáng này phức tạp vô cùng.
+Đó chính là lý do mấy tiếng không kể cứ nhìn 100% vào dữ liệu điểm ảnh thô mà hiểu được thế giới, khối lượng dữ liệu quá lớn và dễ gây nhậm lẫn, hệ thống bắt buộc phải đơn giản hoá thôn.
+Quả trình đó gọi là chích sất đặt chương đu hương trị. Tôi lấy một ví dụ từ xin học cho dễ hiểu.
+Các loài chim bay lựa nở tốc độ cực cao. Chúng không lãng phòng.
+phí năng lượng nào để dựng lại bản đồ 3 chiều chi tiết của cả khu dừng.
+Nếu làm thế thì đâm sạm vào cây mất. Đúng vậy. Thay vào đó, chúng tính toán một đặc trưng duy nhất gọi là thời gian trước khi và trạng.
+Nếu một vật thể trong tầm nhìn phing to ra với tốc độ cực nhân, hệ thân kinh chuyên lệnh bể lái ngay lập tức.
+Nhân gọn và sống sót. Rất tối yêu. Vậy trong thị dắc mạnh.
+Bước đầu tiên của việc giảm tài dự liệu này là gì? Đó chính là việc tìm ra các đường biên, hay còn gọi là Edge.
+Giả một đường biên. Tôi có thể đoán được 2 cái. Một là sự gián đoạn vô.
+Vậy chiều sâu giống như mẹ của mặt bàn so với cái sản nhả nằm tuốt bên dưới Hai là sự thay đổi về độ phản sạ giống như giống chữ mực đàn, inn trên dây trắng
+còn gì nữa không chỉ? bài giết đốt vẫn còn 2 người nhân cốt lỗi nữa. Thứ 3 là sự thay đổi về hướng của bề mặt.
+Hãy nhìn vào một khối hộp vương. Ngay tại cạnh của nó, anh sáng chiếu và và hai mặt phản ở hai góc độ hoàn toàn khác nhau, tạo ra một dân giới sáng tối giỏ dẹp.
+Ah, đúng rồi. Và nguyên nhân thứ tư, đưa chúng ta quay lại ví dụ chức xe tự lái bàn đầu.
+là bóng giầm. Một cái bóng ín trên mặt đường phản lý sẽ tạo ra một đường biên sắc net chia cắt vùng ngập nắng và vùng bị trê khuất.
+Vậy làm thế nào một thật toán có thể tự động do tìm ra những...
+Đừng biên đó, giữa hàng chục chậu con số. Khái niệm toán học nào đứng đằng sau việc này nhỉ?
+Nó giữa vào một công cụ toán học rất nền tảng, đó là đạo hàm.
+Hay trong không dân hay chi. Đạo hạm tức là đó tốc độ thay đổi, đúng không?
+Vâng. Hãy tưởng tượng mà chạy điểm ảnh như một địa hình đôi nui.
+Trong đó, giá trị độ sáng là độ cao. Nếu anh đi ngang qua một bầu trời xanh ngắt, độ sáng không đổi, địa hình lúc đó là một mặt phản lý.
+"Hì đó đạo hàm hay độ dốc sẽ bằng không." Chuyền luôn, nhưng độ nhìn.
+Anh bước từ vùng trời sang sang một toàn nhà mô đen. Dống như anh vừa dơi xuống một vách đã thẳng đứng vậy.
+Độ giót tại đó cực kỳ lớn. Thật dễ hình dung. Thật tán chỉ cần lết qua toàn.
+Bộ Bức An, đó lộ dốc tại mọi điểm và đánh giấu những nơi có grainy điện cao vượt ngữ.
+Những vách đá đó chính là đường biên. Nghe thì hoàn hào. Nhưng trong thí giới thực.
+hình hành hiếm khi nào sạch sẽ như vậy. Cảm biến luôn có nhớ, noise.
+Đặc biệt là khi chút phíu sáng... Chắc chắn rồi, nhữ hạt là không thể chánh khỏi.
+sẽ có những chấm sáng tuổi lắm tấm ngộ nhiên xuất hiện trên cái bầu trời sân kia.
+Nếu tuật toán cứ đi tìm vách đá rất đứng, nó sẽ bị đánh lừa bởi những hạt nhỏ nhỏ xíu này và bầu cáo ra hàng chậu đường biên giả lầm trầm. Chắc chắn phải có cách sử lý trước khi dùng đạo hàm chí.
+Hoàn toàn chính xác. Để khắc phục nhiều, hệ thống và thực hiện một thao tác gọi là "làm mịnh bằng hàm gàm".
+Hạm giao xiên, nó hoạt động thế nào? Nó giống như một quả kinh hình chuông, nó lấy giá trị của một điểm ảnh, rồi phá trộn nó với các điểm ảnh xung quanh.
+Điểm ảnh. Càng xa khi mức độ pha trộn càng ít. Ah, kết quả là nó cố tình làm như e bực ảnh đi một chút.
+Đúng rồi, nó săn phận mọi gai nhọn lý ti do nhiều gây ra.
+trước khi thuật tối tìm biên đi vào hoạt động. Vìc dùng ham giao sien để làm mờ này thực chất làm tố liên tượng đến phản sạ của con người.
+Khiều như khi cố gắng nhìn vào một bức tranh giả, Cái giá quá nhiều chi tiết vụn và gây giối mắt. Chúng ta thường nhau mắt lại.
+Oh, một phép ảnh dụ rất thình tượng. Vâng, khi nhau mắt, mọi thứ mơ đi, những tỉu tiết vô nghĩa hoàn...
+và lẫn vào nhau và biến mất. Quy cùng chỉ đề lại cho bộ náo những đường nét, hình khối đồ sổ và chính yêu nhất.
+Việc AI dùng hạm giao xin thực chất chính là nó đang nhau mất lại.
+một sự xao sánh cức kỳ xinh động để hiểu cơ chế làm mơ.
+Nhưng anh biết không, có một sự thật phố phàng ở tầng sử lý này.
+Các thuật thoát tìm biên hoàn toàn mùi. Tịt, về nguyên nhân vật lý tạo ra biên.
+Ii chỉ là nó không biết cái vách đá độ dốc cao đó là mép bàn hay là cái bóng dân.
+Đúng vậy, chách nhiệm diễn giải ý nghĩa của đường biên.
+thuộc về các tầng sự lý cao hơn. Và nếu chúng ta liên kết điều này với bước tránh toàn cảnh, thì việc tìm biên chỉ là bước sơ hồi.
+Bước cao hơn ở tầng Trung Gián là phân tích kết cấu. Kết cấu, trong ngon ý hàng ngày, tôi nghĩ kết cấu là cảm giác nhám của dưới giáp hay sự trơn láng của mặt kính,
+nhưng đối với ai đó, Đang phân tích một bức ảnh phần, kết cấu là những hoa văn lập đi lập lại đúng không?
+Vâng, hãy nghĩ đến văn của ngựa văn, đúng của báo hoa mai hay bề mặt của một bức tường gạnh.
+khác với đường biên, chỉ tìm sự khác biệt liên kê. Việc nhận diện kết cấu đoài hỏi thuật toán phải nhìn bao quát cả một mằng pích xeo lớn để nhận ra quý lột.
+Nếu mài tính biết, một lý dào báo vẫn là dào báo cho dù con báo có soay mình hay trảy dễn sáng khác nhau.
+Giải pháp cho vẫn để này vô cùng thông minh. Mấy tím không thèm ghi nhớ vị.
+"Đi chí của từng đúng màu đâu" nó sử dụng một kỹ thuật gọi là "bìo đồ phân bố hướng của Gradient".
+Ngày có vẻ toán học phức tạp nhỉ? Nguyên lý của nó là gì?
+Giất chật quan thôi. Cái khi tìm được các đường biên ở bước trước, máy tính sẽ thống kê trong một uống nhất định xem, có bao nhiêu đường biên chạy dọc, bao nhiêu chạy ngàn, bao nhiêu chạy chéo.
+Chị thử lấy con ngựa văn làm việc... Với con ngựa vần, các sóc của nó đã phần là đứng thẳng.
+Khi thống kê, biểu đồ hướng sẽ có 2 đỉnh vọt lên rất cao ở chục sóc.
+Con các hướng khác thì gần như bằng không? Báo 20 có các đúng tròn nghĩa là đường biên công theo mọi hướng.
+Hì đó, biểu đồ thống kê sẽ dàn điều đạn đẳng trước không.
+để lại bị lệch về một chục nào. Sự kỳ diệu của cái biểu đồ này là nó cức kỳ ổn định.
+ổn định cho các biến đổi của mùi trường. Đúng vậy, dù anh sáng mặt trời hát từ bên trái hay phải.
+dù con ngợ văn đứng trong bóng dâm hay năng gắt, thì kế biểu đồ phân bố hướng đỏ vẫn giữ nguyên hiện dạng đặc trung.
+Nhờ thế, ai có thể tách bạch hình bóng con ngợ văn ra khỏi đồng cổ cao lực.
+Tuyệt vời, vợi lầm trường phía sau. Tuyệt vời, vợi lầm trường phía sau.
+Tuyệt vời, vợi lầm trường phía sau. Tuyệt vời, vợi lầm trường phía sau.
+Tuyệt vời, vợi lầm trường phía sau. một chua ca phép tính phức tạng.
+Vâng, tu ảnh sáng qua thấu kính đến việc tính toán đạo hàm bề mặt để lùng xuất đường biên giống môn chùng nhớ hạt và rồi thống kê hướng của chúng để lập bản.
+Cả một khối lượng tính toán không lồ này, giải thiết vì sao thị dác máy tính lạnh ngốn tại miền dữ giỏi đến thế.
+Sự đồ sộ của quá trình đó chính là kê giá để hiểu được.
+Nhưng từ những giữ hạn sinh học mà chúng ta đã mổ dẻ hôm nay, điều này đặt ra một câu hỏi quan trọng và rất đáng suy nghĩa.
+Một suy nghĩ gợi mở để kết thúc chân trình răng. Đúng vậy, trong tự nhiên, hệ thị dát không hề đồng nhất, có loài động vật chỉ có một loại thủ thể mâu sắc, nhưng loài sử hữu tới sáo loại,
+và có những loài dùng cảm biến. "Đi biến sư âm chủ động như dời, vệ điều gì sẽ sẻ ra trong tương lai khi chúng ta chế tạo ra những ai không bị trói buộc bởi việc bắt trước hệ mầu rờ B3 bà tụi thiệt của con người."
+Tưởng tượng một hệ thống AI kết hợp cảm biến laida chủ động, với các mạng thụ thể quan ngọt nhị cảm với 10 giải bức sống khác nhau.
+Wow, vâng giải từ tiêu hùng ngoại đến tận tiêu tượng. Đúng, lúc đó, mấy móc sẽ không chỉ nhìn thấy thế giới giống chúng ta.
+Chúng sẽ nhìn thấy một thực tạy phong phú, đa chiều và sâu sắc đến mất bộ nạo con người không thể nở.
+một tưởng tượng hay hình dung nổi. Một thế giới mà chúng ta thận chỉ không có đủ khái nhẹ mầu sắc để gọi tên.
+Thật sự là nổi giá gà. Viến cảnh về một thế giới vô hình đối với loài người, nhưng lại...
+Mày trong suốt như Phá Lê đối với May Móc, một dễ hạn để thách thức và hấp dẫn.
+Cảm ơn quý thính dạ đã theo dõi buổi phần tịch trên sâu ngày hôm nay, hãy để ý tưởng tuyệt vời đó đồng hành cùng mọi người.
+Hẹn lạc lại trong những trường trình tiếp theo.

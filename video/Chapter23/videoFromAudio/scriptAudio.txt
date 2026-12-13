@@ -1,0 +1,144 @@
+Đã bao giờ mọi người thắc mắc là làm thế nào một cộm ấy vô chi dát lại có thể tự học cách đỗ xe xong xong hoàn hảo chưa?
+Hay là đánh bại? một đại kiện tướng cỡ vây thế giới, mà không cần ai dạy cho nó một chiến thuật nào.
+Chà, một câu hỏi rất thú vị để mơ đầu đấy. Cho mừng đến với buổi đau sau ngày hôm nay.
+Nhật vụ... Cũng ta là bọc tác chương hay ba của quân sạch dã hòa kinh liên, artificial intelligence, a modern approach, bản thư tư.
+Cô hài tạc giả, Stuart Russell và Peter Norris. Trần luôn và cụ thể thì hôm nay chúng ta sẽ lặn thật sâu và thế giới của học tăng cường.
+Đúng, học tăng cường. Khiều như đây là cơ chứa. thì có t lỗi đằng sau sự bùng nổ của AI hiện đại.
+Nơi mà mấy móc không học qua những bộ dự liệu được nhai mơm sản đâu, mà tự học qua một quái trình rất là con người.
+và nhận phân thường. Chính sát thực sự thì đó là một sự chuyển dịch mang tính nền tảng luôn.
+Để thấy gió sự khác biệt thì chúng ta cứ nhìn lại các AI thường được hướng luyện chất đồ.
+Cái mà người ta gọi là "học có giám xa" đấy. Supervised learning.
+Ah, cái mô hình mà người ta phải giắn nhãn dữ liệu sán đúng không?
+Đúng rồi. Ví dụ, muốn ai nhận... thì đưa cho nó một chiếc bức ảnh và bảo đây là mèo nhé.
+Mùi nó chay cửa vua thì nà vào hàng chiệu vãn cỡ của các kiện tướng.
+Nhưng mà, dữ liệu của con người thì có giới hạn. Tổng số vấn cơ vua từng được ghi lại chỉ loanh quanh khoảng 100 triệu thôi.
+Trong khi Tổng số thế cơ có thể sảy ra trên bản cơ là 10 lý từa 40, con người đơn giản không được.
+và quan trọng hơn là "Nếu AI chỉ học từ con người thì nó kìa như xe viễn viễn bị giới hạn bởi trần năng lực của chúng ta".
+Thì cùng lắm nó chỉ chơi giở ngang tôi mà thôi. Đúng thế. Nhưng học tăng cường thì lại để ai và một mô trường hoàn toàn xa lạ.
+Không có nhãn gián, không có người hướng dẫn luôn. Tức là nó hoạt động như một tác nhân tự do, trong xách gọi là agent đấy, nó thực hiện một hành động rồi môi trường phản hồi lại và nó nhận được một phần thường hoạt hình.
+giống hiện như cách chúng ta học đặt xe hồi bé thôi. Đúng, đúng. Đầu của ai đưa cho mình một phương trình vật lý về chọn lực đâu.
+Cứ chờ lên xe thôi. Ngã sức đầu gối thì là hình phát. Còn giữ được thăng bằng vài dây thì là phần thưởng, cứ thế, cứ thể tự điều chính.
+Nhưng mà khi đọc tay liệu này, tôi thấy việc áp dụng nguyên lý đó cho máy tính vấp phải một dào cảnh cực.
+Cái mà sách gọi là "Fần thường thưa thất, Sparse Rewards".
+Âm, "Fần thường thưa thất" thực sự là một trong những bài toàn hốc bố nhất đấy.
+Cứ lấy ví dụ về ván cực vũa. Nó có thể đi hàng trăm nước cơ lên tục.
+Đúng. Và trong xuất có trình đó, môi trường im lặng hoàn toàn.
+Tát nhân không nhận được bất kỳ tĩnh hiệu nào cho biết.
+nước thứ 15 hay thứ 40 là thiên tài hay thảm hoạca. Tức là nó phải đợi đến tận cuối văn đấu.
+Đúng rồi, đợi đến cuối cùng mới nhận được một tí niệm hiệu duy nhất.
+Thắng thì một điểm, thuê thì không điểm, hoa thì nơi điểm.
+Wow! Thế thì hầu hết thời gian, con AI hoàn toàn mùn mơ về giá trì của những gì nó đang làm.
+Vậy nên các kỹ sư mới phải dùng một thủ thuật gọi là "Tạo hình phân thường" "Reward shaping"
+Thay vì đệ đến cuối họ giải những phân thường nhỏ dọc đường.
+Ah, cái ví dụ dạy robot đã bóng trong sách. Đoạn này hải hước thực sự.
+Bạn kể thử xem. Đại loại là, nếu chỉ thường thì bóng và lưới, còn robot sẽ chạy loăng quan mái mái.
+nhưng mà không ghi được bàn, dừa nó bỏ cuộc. Thế là người ta quyết định thường cho nó mỗi khi nó chạm được vào bóng.
+Ngày rất hợp lý, đúng không? Hợp lý chứ, nhưng ai thì đó có hiểu khái niệm bóng đá.
+Nó chỉ là một cộm mấy tối đa hoa con số. Thế là nó chạy đến xát của bóng, đứng ý mở đó và bắt đầu rung lên bình bật để tối đa hoa số lần chạm bóng trong một dây.
+- Cứ nó ăn ra một cách chánh trợ luôn ý. - Đó. Đó chính là mình chứng cho việc máy móc sẽ làm chính xác những gì hàm toán học yêu cầu.
+Chứ không phải những gì có người môn mua. Vậy nếu mình bỏ những phần thường chung ra n đi, để chánh bị hát thì sao?
+Thì hệ thống lại quay về với phần thường thưa thất. Và điều này dẫn thẳng đến một cơn ác mộng tóng học Maroso và Norvik Môn.
+Bởi tối phân bộ tín hiện, Credit Assignment Problem, - Đúng vậy. - Hoàn đã, chỗ này mình cần mổ sẻ kỹ hơn này.
+Giả sử, Cô robot đó chạy chân sân xuất 10 phút. thử hiện hàng chậu thao tác, cuối cùng, lôi bạn ghi bản và đó nhận một hình phạm.
+Làm sau thuật toán biết được nguyên nhân sosa là do nó bước hút ở phút thứ hai.
+Hay vùng chứ. Chẳng chẳng xài ở dây thuyên 50. Đúng, truy xuất ngược trong một chối dài như thế, chả khác nào mỏ kìm đấy bể.
+Hệ thống dài quyết cựu gì? là hệ số chit khấu, discount factor, thường kỳ hợp bằng chứ gái mà.
+Gà mà nghe như lại sất ngân hàng ấy nhé. Dống lại xuất nhưng hoạt động ngược lại khi ai nhận phần thường ở cuối, giá chị đó không nằm iên, nó lan chuyển ngược là các trạng thái trước đó.
+Nhưng bỗi lần lùi lại một bước thì giá chị bị nhân vệ hệ số gà mẹ.
+1 con số nhỏ hơn 1 Trần, ví dụ là không phải chiến Thế là giá trị phần thường sẽ ha hút dần khi đi ngược thời gian Đúng rồi, chẳng thái ngày trước khi ghi bản
+và nhanh nhận nhiều tí nghiệm nhất. Cách đó mưa nguất, thí ít hơn và ở tận đầu chận thì chỉ nhận 1/7 xíu thôi.
+Giống như giải một viện bánh mì vụn từ điết ngược về xuất phát, nhưng mỗi mìa...
+Một bánh mì lại nhỏ đi một chút. Một phép Ấn dũ rất hay.
+Khi AI chơi hẳn chậu ván, những hành động thực sự dẫn đến trên tháng sẽ liên tục đoạn ra cao.
+giá trị kỳ vận của chúng nhất dần lên. Theo luật số lớn của thống kê.
+Chính sát. Nhưng mà này, nãy giờ chúng ta đang mặc định là con ai được tự do trạy nhầy khám phá.
+Trong xác ấy, quá trình học được chia làm 2 nửa dạch giỏi cơ.
+Học tụi động và... Học trụi động. PASSIF LEARNING và ACTIF LEARNING.
+Nè cái tử thụi động nó cứ xây xây xây. Lâm sao học qua thử và sai mà lại thuộc động được?
+Bạn cứ tưởng tượng nó giống như một nhà phê biến nghệ thuật đi dạo trong bảo tàng, thế vì tự vẽ trang.
+Ờ. "Vê bình nghệ thuật". Trong học tụ động, tắc nhận bị khóa trật và một chính xách cố định Fix Policy, ở bất kỳ trạng thái nào, nó cũng đã có sẵn một chị thiện hành động rồi,
+tới lưới 4-3. Tắc nhận xuất phát ở một góc và có sẵn bản đồ chỉ đường đến ô phần thường cộng 1, chánh ô cảm bẫy trừ 1.
+Đúng, nó không được phép đi đường khác. Nhậm vụ của nó chỉ là đi theo đường đó và đánh giá xem mỗi ô có giá trị thực tế là bao nhiêu.
+Cái chi tiết thú vị nhất ở đây là mỗi bước đi, ai đều bị trừ một quả.
+khoảng điểm rất nhỏ, chứ không phải không bốn điểm. Chỉ phí sinh hoạt.
+Đúng, đúng. Tại sao lại là số âm nhỏ như vậy? Tại vì nó định hình toàn bộ hành vi, Thử nghĩ xem nữa.
+Cậu chì vĩ là số dương, cậu không phải không bốn trong mỗi bước thì sao?
+Thì nó sẽ trảnh bà giờ muốn đến đích, nó cứ đi lòng vòng nhặt tiền lẻ mại.
+Trần, còn nếu chì vĩ quá đất, vĩ dụ chứ. thì nó sẽ tuyệt vọng lao thẳng và cậm bấy để thúc trời cho dẫn nở.
+Đó, nên mất chưa không phải không buốn, là một đòn doanh nghệ, vừa đủ để thúc dụng tắc nhân tìm lối thoát nhang nhé.
+Giúp hàm giá trì hội tụ, nhưng mà đây giọ dàng là một điểm ngãn mà, nếu tôi đi làm mỗi ngày chỉ bằng một con đường quen thuộc, tôi có thể đánh giá rất chính xác đường đó mất bào lâu.
+nhưng bạn không biết được liệu có đường tắt nào không? Đúng. Đăng sau ngã dễ tôi chưa đi, có khi lại có quán cafê ngon hơn.
+Nếu AI cứ thủ động thì nó kẹt mãi trong vùng và đó là lúc chúng ta phải phá vỡ sinh sích chuyển sang học chủ động active learning.
+Tắc nhân được chau quyền tự quyết. Đúng thế. Và ngay lập tức, nó đâm sầm và mục.
+trong những nịch lý kinh đình nhất, khám phá và khai thác exploration versus exploitation.
+Ờ, cái này thì quen này, tui này đi ăn ở đâu. Khai thác tức là quay lại quán phở quen này.
+Tuyên thượng biết chắc là ngon rồi. Tôi đào hóa lợi ích nhận hạn.
+Còn khám phá là mọng hiểm và một quán mới mở. Có thể giở tệ tốn tiền, nhưng cũng có thể tìm ra trên ai mới.
+Này cũng rằng xe i hệt thế, nhưng nó quá tham làm thiền về khai thác, nó sẽ bám lấy một con đường an toàn mang lại lưỡi ích nhỏ.
+Và mù tịt về khó báo khủng lô ở hướng ngực lại. Nên các kỹ sư phải ép hệ thống có tỷ lệ hành động ngỗ nhiên chấp nhận dủi do triệu điểm âm để thu thập thông tin bản đồ.
+Khiến thức là tay sản dài hạn mà. Ngày rất lùi lý. Những khi ạc...
+A.I. tính toàn thì sao? Sách nhất đến mua hình ADP, Adaptive Dynamic Programming, bắt A.I. tính toán mọi sắc xuất của mọi chẳng thái.
+tưởng tượng tượng tượng tượng dễ trái có 80% đến OA, 100% trượt trên sang OB vì sản chân. Lần một má trận khổng lồ cho toàn tượng.
+Đó là giáo cả lưng nhất của ADP. Vậy nên quên sách mới giới thiệu một bữa ngoạt, Q-Learning.
+Một thật toán. Nếu tự nhóm học không cần mua hình, model free.
+Nếu là, nó không thèm lập bản đồ, hay tính tón sắc xuất trên trượt nữa, đúng không?
+Trần luôn, thay vì nhớ tàn bộ cấu chút mua trường. Nó chỉ học một hàm duy nhất là "queer function", hàm chất lượng.
+Cái tên tên tên, giống như một gái dàng hộ thạo đường Street Smarts.
+Gã không cần bàn đồ. Đúng. Gã chỉ biết một quý tất sinh tồn.
+Cui đứng ở ngã tư này mà dễ phại. thì chắc chắn có tiện bánh mì ngon.
+Hôm cần quan tâm cố chút vĩ mô của thành phố. Sự tinh dản đó được vận hành bằng chinh lạc thời gian, temporal difference.
+Chinh lạc thời gian. Tức là khi AI bước một bước, nó đối chéo phần thường thực tế nhận được với dựa đoán trước đó. Nếu thực tế tốt hơn kỳ vọng, nó tăng giá chị quý cho bước đỏ lên.
+Để hơn thì giảm xuống. Lên tục cập nhật quá hàng chậu vong lập.
+Đúng vậy, nó cảm nhận thế giới qua những giá trị kiêu và lưu nghe cảnh chính xác ở máy trứng mắt.
+Nhưng mà tại liệu của... Con bảy giới án xa hơn nữa cơ.
+Với Policies Search, tìm kiếm chính sách. Cái này mới thực sự bạo lực này.
+Nó vút luôn cả việc tính toán QVALEO đúng không? Các bạn xem hỏi hành động này đáng bao nhiêu điểm nữa.
+Chình xa. Nó kiểm soát hành vì quà cá thông số chực tiếp luôn.
+Dống như mình vận các núm trên đại radio của quay, cứ vận bở, để thống trại thương.
+xem điểm cuối cùng là bao nhiêu? Kết quả cao hơn thì dữ nguyên thông số.
+Cơ chế này thường dùng Gradient Ascent Léo dốc vì phân.
+Bạn cứ đưởng động một người léo nối bị bịt mắt, họ không phát.
+Thế đi ngờ đâu chỉ dùng chân cảm hiện độ miêng. Hướng nào dốc lên thì bước một bước với hướng đó.
+Đúng. Các thông số của AI được điều trình ý hệ những bước giỏ giảm mế.
+Nhưng khoan, nếu chỉ nhắm mắt leo lên dốc. Lỡ họ leo lên một cái đổi nhỏ xíu, rồi kẹt ở đấy thì sao?
+Điên ninh, đó là đỉnh Everest rồi. Một điểm yếu kinh điển luôn, trong tấn học gọi là cực đại cuộc bộ.
+"Local Optimum". Để chống lại việc này họ dùng ham chính sách ngỗ nhân, Stochastic Policy.
+Nghiến là đôi khi nó sẽ tự động nhảy lùi lại hoặc nhảy sang ngang.
+Đúng, để thoát khỏi quả đôi nhỏ và tim định đối thực dữ.
+Thật sự kinh nhạc khi nghĩ rằng những khái niệm này có từ rất lâu rồi.
+Quấn sách nhất đến Arthur Samuel, dùng RL-1. Dạy máy tính cho cỡ đàm từ những năm 1950.
+Trên một cộm máy chỉ có 10.000 tư bộ nhớ. Chậm hơn smartphone bây giờ hẳn chăm tỷ lần.
+Thế mà nó tự chơi. Cập nhất, rồi đến bại chính xe mô luôn.
+Và nên tảng đó phải đợi mấy chút năm, mới bùng nổi thành ĐiPRL, kết hợp mạng NERONSO và học tăng cường.
+của Deep Mine, Trời Game Atari, đúng không? Cho Breakout và gạch kết.
+Đầu vào chỉ là điểm mạnh thô. Bán đầu nó ngưỡng ngẩn lắm, nhưng qua hàng chữa linh thử, nó tự.
+dụ phát hiện ra chiến thuật đau hầm. Dồn bóng phá một cộng ở góc để bóng chú ra sau từ ngạc, tự này ăn điểm, một lỗ hồng mà con người phải bất hẳn tuần mới nghĩ ra.
+Và đình cao đau. là "Au Fago". Cờ VY vốn được coi là "Bất khả thí" về ai.
+Viện bàn cơ 19 nhân 19 quá dậu, đổi hỏi chực dáp. Vậy chực dáp của "Au Fago" là gì?
+Là sự kết hợp giữa Q-function và tìm kiếm cây Monte Carlo.
+Nói nhìn và thể cở và đánh giảng ngay sắc xuất trên thẳng, giống như một kỳ thu chuyên miệp lớn.
+Mất của bàn cơ viện. Chà, nhưng ngoại thứ nãy giờ toàn là trong môi trường số hoá, game Atari hay cửa vây, thuộc thì bấm Play again, chi phí thử xe là bằng không.
+Nhưng, SAC có chuyển sang mạng robotics, nếu dạy một cái chức thăng tự lái ngoài đề thực tì sao, đâu thể để nó dơi vợ hẳn chút cái chức thăng triệu đô chi để học.
+Trong truy dợ đập trí. Cái giá của thử sai là quá đắt. Nên kĩ sư dùng Simtureo chuyển dào từ mô phòng ra thực tế.
+Tức là cho nó học trong môi trường ảo trước. Đúng, hàng chậu.
+dở bay dơi vỡ cho mấy tính, không tốn một su. Nhưng mô phòng thì hoàn hảo.
+Con đời thực thì có gió giật, buổi bậm, howm on kim loại.
+Dạ đời thực sẽ bị sức vật lý ngay. Dống như game thủ đua sẽ ảo ra cầm vô lăng thật là luôn quen.
+Hắc phục đều đó bằng "Dormen Randomization" ngỗ nhân hoa miền.
+Là sao nhỉ? Cố tình tạo ra sự hỗn loạn, trong mô phòng họ linh tục thay đổi trong lượng, mà sát giả lập luôn gió quái gở đập vào từ mọi hướng.
+Hành hạ có nay ai trong mùi trường cực đoán nhất. Để khi ra đời thực, một cơn gió nhẹ đối với nó, chỉ như gợn sống tĩnh lặng, so với xeo báo nó từng vượt qua.
+Kết quả là những chức trực thăng tự bay lộ nhau, làm những động tác xeo tưởng mà con người không làm được, quá trình, học tăng cường thực sự đã giải phóng sức mạnh của ai, không cần con người nhùi nhé mọi người tự bộ.
+Đặc nữ nó tự tối yêu hóa thông qua từng tác. Tổng hợp lại thì...
+Thay vì viết má thủ công cho hàng triệu quý tác, chúng ta chỉ cần đặt ra môi trường và phân thượng.
+Nhưng... Có một hướng đi cực kỳ tham vọng ở quý trường tôi muốn nhắc đến.
+Inverse reinforcement learning, học tăng cường ngược. Ngược cả.
+Tức là đau ngược cái gì? Tự đầu trưng trình, mình thấy thích cái phần thường rất giễ bị hát đúng không?
+Làm sao lượng hóa được khái niệm chiều tượng như lái xe lịch sử?
+Ừ, đúng, rất khó quý gia điểm. A.I sẽ đảo luật bài toán, nó không cần có người cho điểm, nó quan sát hành vị có người, rồi tự suy lượn ngược xem hạm phần thường ẩn sau bên trong chúng ta là gì.
+"WOW, nó làm nhà tập lý khỏe hả?" Hành vi luôn, tự độc vị con người để hiểu thế nào là đúng?
+Một cấp độ thấu hiểu ý định, nhưng đây là điểm đáng suy ngậm này.
+Sao vậy? Hành vi con người đau phải lúc nào cũng hoàn hà...
+Nếu một AI tiền tiến, học ca giá trị có lỗi bằng cách quan sát những hành động đầy khiến khuyết của con người trên internet, thì hệ thông giá trị mà nó giút ra sẽ trông như thế nào.
+Một suy nghĩ thực sự sởnh cái ốc. Chắc chắn là một câu hỏi mở để tất cả chúng ta cùng suy nghĩ ấm.
+Cám ơn mọi người đã cùng đau sâu và thế giới của ai hôm nay.
+Đi tiếp dục Tomo và hẹn gặp lại trong những chủ đề tiếp theo.

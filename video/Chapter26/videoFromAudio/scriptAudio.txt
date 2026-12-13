@@ -1,0 +1,283 @@
+Ừ, thông thường thì khi chúng ta nghĩ về cái thế giới phần mềm hay là kiểu như chỉ tuệ nhân tạo chuyển thống ấy thì mọi thứ điều có một sự chính xác gần như là
+là tuyệt đối, nó giống như tóng học vậy. Mã lạnh của chúng ta hoặc là chạy chân chú, hoặc là nó báo lỗi luôn.
+Ừ, đúng rồi. Một sự giạc giỏi lý tưởng. Trời lồn. Nếu chúng ta lỡ vô tình soán nhầm một toạn văn bản, hay là hồng một câu chúc dữ liệu nó đó, thì...
+Ơ, chỉ cần một tổ hợp phím hoàn tác là mọi thứ khôi phục nguyên trạng.
+Kỳ thế giới kỹ thuật số đó nó rất giỏ giả, nhị phân và biểu nó mang lại một cảm giác thật sự rất là an tâm.
+Thực ra thì đó là một cái đặc quyền, hơi bị sá sĩ của không dân lắm.
+mà chúng ta thường có là hình nhiên. Trong một cái máy chụ vô hình ấy, chúng ta gần như kiểm soát được mọi biến số.
+Nhưng mà cái góc nhìn đó nó sẽ hoàn hình. Tân tàn suốt đồn ấy khi hệ phóng AI đó được cấp cho một cơ thể vật lý.
+Khi mà chúng ta bước chân vào thế giới của robot học, thì kể sự an tâm đó nó bóc hơi ngay lập tích.
+Viên mất hoàn toàn này. Kểu như chúng ta đang ném một bộ náo điện tử vào một bối cảnh vật lý hỗn đột, nhiều loạn và đầy rõi sự bất chắc.
+Tuyệt đứa không có một cái nút hoàn tác nào ngoài đầy thử.
+Không hề có lệnh cần trô zet. Đúng vậy. Nếu một cộng máy mà ở lỡ làm đồ một cốc nước, thì nước sẽ chàn ra sàn, và chẳng có một cái dòng lịch nào có thể thuộc.
+- Cũng hồi lại cái quy luật vật lý đó cả. - Được rồi. Hãy cùng mở mang vẫn đề này.
+Chuyến hình chỉnh khó phá hôm nay của chúng ta sẽ đi xô vào chính xác sự vả chạm đó.
+Cách mà các hệ thống AI bước ra hỏi thế giới áo vô hình để mà tương tác vật lý với thế giữa thực.
+Một sự chuyện đổi rất là thú vị. Và cái lá bàn chỉ đường cho bùi thảo luận.
+Kinh Xô này của chúng ta chính là chương 26 về robotics trong quân sách giáo hoa kinh điện Artificial Intelligence, a modern approach Đây là phim bản thứ tư của 2 tắc giả Stort Russell và Peter Norvik.
+Chí tuệ nhân tạo thông thường thì xử lý hàng terabyte dữ liệu rất là dễ dàng.
+Nhưng đối mặt với một thế giới vật lý không thể đoán trước lại là một câu chuyện hoàn toàn khác.
+Hát một chơi, một vực luôn. Vậy thì làm sao chúng... Bắt đầu chạm vào thế giới này được nhỉ?
+I tui là "cái lớp vỏ vật lý của chúng hoạt động như thế nào?"
+Mọi thứ, chắc chắn phải bắt đầu từ lớp vỏ vật lý rồi. Một AI mà không có cơ thể thì không thể nào tương tác được.
+Trong quân sách thì các tác giả chia phần cứng này thành hai nhóm quốc lỗi.
+Một là cơ cụ chấp hành, tiền anh gọi là "i phách". Để tác động lên thế giới, và hai là cảm biến, hai sensors để nhận biết thế giới.
+Thì không phải lúc nào chúng ta cũng chỉ dùng những mô tơ điện quay đúng.
+Tuy thước vào yêu cầu về lực kéo và độ chính xác thì robot có thể sử dụng hệ thống chuyển động thủy lực bằng chất lặng của app xuất cho những công việc hẳn hạng nặng.
+như cình nâng vắc đồ xeo nạn đúng không? Đúng rồi, hoặc là dùng khí nén cho những cử động mà nó cần một chút sự đàn hồi.
+Thế còn cấu tạo cơ thể của chúng thì sao? I tôi là... Khiều như con người chúng ta thì có vai này, khui ủ tay này, cổ tay này.
+Robot có giống vậy không? Ở thực gia là rất tương đồng đấy, để cử động thì chúng sử dụng các loại khắp cơ bản.
+Phổ biến nhất là khắp quay, hay còn quả là "Revolute Joint"
+nó hạt động y hệt như cái cuối trọng của chúng ta hay là cái bản lê cử ấy Ah, gặp ra, gặp vào Trường, bên cạnh đó thì thì có "Hấp Chượt, Prismatic Joint" cho phép các bộ phận chượt dọc theo nhau theo một đường thẳng.
+Anh cứ hình dung nó dống như một cái an tên đại radio lúc mình dút ra thu vào ấy.
+Oh, hình dùng ra rồi. Và ở quý những khớp đó, chắc là bàn tay của chúng.
+Ở điểm tận cùng của những cái cánh tay cơ khi đó, thì chúng ta có có bụ gấp.
+Một cái thích kịch kinh điện được quấn sách nhất đến là bộ gấp hảm xong xong.
+Parallel jaw gripper. Nó chỉ có 2 ngắm tay kim loại kẹp.
+lại với nhau để theo tác với đồ vật thôi. Chỉ có 2 ngón thôi sao?
+Vậy thì hãy thử tượng tượng một kịch bản thế này nhé. Chúng ta có một cánh tay robot công nghiệp khổng lồ.
+Đến cả tấn đi. Và cái nhiệm vụ của nó là phải vặn một chất bóng đền sợi đốt mỏng măng và đuên đền.
+Một bài toán rất kinh điện. Nếu nó chỉ dùng sức mục tiêu, Các bạn cơ bắp, tuyệt đối từ các hệ thống thủy lực mà chỉ vừa nhắc tới, thì trước bóng đèn chắc chắn sẽ vợ vụng thành hàng trăm mệnh thủy tinh trước khi mà nó kịp sáng lên.
+Làm sao cái cánh tế một tấn đỏ... Được khi nào thì nên dừng việc xếp chặt lại.
+Cảm biến nội cảm. Đúng vậy, khá liện này thực chất là mượn từ sinh học.
+Dống như cái các con người chúng ta nhắm mất lại mà vẫn biết chính xác tay mình.
+Đăng dư liên cao hay hạ xuống thấp hết. Rồi bốt cũng không thể cứ đưa tay ra một các mù quán được.
+Tức là nó phải cảm nhận được chính cơ thể mình. Chính sát nó đau lượng liên tục cái chẳng thái cơ thể mình.
+thông qua các bộ giải má chục quay được đặt ở tương khớp.
+Nghiến là nó biết chính xác cảnh tay đang gập ở cái góc bao nhiêu độ lùn.
+Hoàn toàn chính xác, nhưng mà đối với trước 4 đền mọi người.
+Các cảm biến lực và cảm biến môn mên suánh đặt ở cô tay robot mới là chiều khóa.
+Chúng không chỉ đau luận cái lúc ứng xuống đâu. mà nó đau lực theo cả sấu hương không dân, tức là 3 hướng tịnh tiến và 3 hướng xoay.
+- Wow, và nó đau với tốc độ như thế nào? - Nó đau hàng chăm lần mỗi dây. Cái cơ chế quất lỗi là...
+Khi robot vừa chạm nẹ và bềm ad thuy tinh của bóng đen, thì một lực cản cực kỳ nhỏ sẽ truyền ngược lại của tay.
+Cảm biến nhận diện lực này và hệ thống điều khiến ngay lập túc cách hoặc là điều trình rong điện vào động cơ.
+Để giữ cho lực kẹp nó luôn ở ngay dưới ngựa ngây vỡ đúng không?
+Đúng thế, nó là một vòng lập phản hồi cực kỳ tinh vi và tốt đụng cao.
+Thật đáng tinh ngạc, một cái cộm ấy sắc thép thồ cứng. mà lại có thể cảm nhận cơ thể mình một cách tinh tế đến vậy.
+Nhưng mà đó mấy chỉ là bên trong thôi. Cái đôi mắt của chúng hoạt động như thế nào để nhìn ra thế giới bên ngoài.
+ờ thì xách chia cảm biến ngoại cảm giá làm 2 phê, với cái chiếc lý hoàn tàn tránh ngực nhau, đó là cảm biến thụ động và cảm biến chủ động.
+Cảm biến thuộc động, điện hình là Cái Camera Con học thông thường ấy, thì chúng là những người quan sát thuần tưới.
+Chúng hân tuần ím lạc, chỉ mà ống kính ra và thú nhận anh sáng tốt.
+Mặt trời phản xạ lại từ đồ vật thôi. Thế còn chủ động, nghe có về mạnh mẽ hơn.
+Ngược lại, cảm biến chủ động không hề cho đội. Chúng tự phát ra năng lượng và mối trường.
+và lắng nghe cái tí niệm dội lại để đoán khỏng cách. Oh, kiểu giống như loài rơi dùng sống âm để bay cho bóng tối vậy đúng không?
+Bì sống âm chuyển rất tốt trong môi trường nước. Thiệt trên mặt lớp thì sao?
+Chuyên cạn thì chúng ta có LIDA, nó có thể coi là vũ khí tối thượng của xét tự lai hiện nay. LIDA bán ra hàng triệu tiêu lây giờ mỗi dây để lập một bản đồ 3 đêm.
+Này, cực kỳ chi tiết, ngoài ra thì radar lại dùng sống vô tuyến, nó có khả năng nhìn suyên qua cả sức mù dây đặt hay mưa lớn.
+Nghe ấn tượng thật. Chưa hết đâu, còn có cam. "Mera tra mở fly nữa, nó đã lượng chính xác thời gian một lùn anh sáng bay đến vất thể và quay về để tạo ra một bức ảnh chiều sâu."
+Nghe qua thì, cái cảm biến chủ đúng. Động như Li dai, nó giống như một cái xeo năng lược vậy, nó cho giữ liệu 3D hoàn hảo, lại không vụ thuộc và ánh sáng mặt trời.
+Vậy tại sao chúng ta không, tranh bị nó cho mọi... Tại sao vẫn phải lóc cao dùng camera thụ đậm làm gì?
+Mở vì không có bữa trưa nào miễn phí trong kỹ thoạt cả, khuyết điểm đầu tiên là năng lượng, việc lên tục tiên.
+bánh tế lây giờ hay là sống âm dăng ngày mối trường tiêu thụ một lượng bình khủng lồ.
+Nhưng mà cái giáo cánh tà lý lớn nhất, nó lại chính là hiện tượng nhớ chéo, "Indifference".
+Như chéo quá, như là... ...cỳu chúng tự làm mua lẫn nhau vậy?
+Đúng rồi, anh hãy thử tượng tượng một cái nhà khó quá ma doanh có hẳn chăm con do bốt đăng trạch tới chạy lui đi.
+Nếu tất cả điều giống LIDA thì chúng ta sẽ có hẳn tị tiêu lây giờ bay loạn sạch trong không dàng.
+Một mà chận lây giờ thực sự, giả sử robot à bánh tiêu lây giờ ra để do khoảng...
+và các tới một bức tường, nhưng mà trước khi cái tiền đó kịp dội lại, thì nó lại nhận được tiền lây giờ phát ra từ robot b đang đứng đối diện.
+Ờ, vậy là nó sẽ bị nhầm lấn dữ liệu của con khác. Hẹn thống của robot A sẽ bị đánh lừa ngay. Nó cho rằng bất tường đang ở một khoảng cách hoàn toàn sai.
+Hoặc tệ hơn là nó nghĩ rằng có một cái trướng ngại vật tăng hình cái chức mỗi mình.
+rồi phần gấp lại. Hóa ra là vậy. Đó chính là lý do vì sao mà camera thủ động vẫn cực ký quan trọng.
+Nó không hề phá gia năng lượng nên một chiệu cái camera cùng hoạt động trong một căn phòng thì cũng trải.
+- Cái này đang hưởng gì đến nhau cả. - Và tất cả những điều này có ý nghĩa gì đối với khả năng nhận biết vị trí của robot.
+I tôi là đối với con người chúng ta hiện nay muốn biết mình đang ở đâu.
+Chỉ cần móc điện thoại ra bởi GPS lên là có ngay tọn độ tại sao đối với robot, cái việc định vị hay localization lại là một bài toán học bố đến mất các tất cả.
+và phải dành hạn một phần lớn trong sách để mồ sẻ nó. Chúng không thể đơn giản là dùng GPS?
+GPS quả thực là một kỳ quan công nghệ, nhưng mà nó lại có một cái tử huyệt vật lý.
+Nó cần đường chuyên thẳng tiến hiệu từ ít nhất là 3-4 vệ tinh ngoài không dàn.
+Tức là bầu trời phải quan đẳng. Đúng vậy, nếu chúng ta mang cái cố máy đó vào trong 1 nhà máy có máy tổ.
+"Tôi, thủng dậy, hoặc là xuống một hầm mỏ, lặng dưới đáy biển, hoặc thậm chí chỉ là đi giữa những toa nhà chọc trời ở đối thị thôi."
+Thì mất sống. Đúng, GPS ngay lập tức chở nên mua loa hoặc là sống.
+xài số cực kỳ lớn khi mà bị cấp đất hồi bầu trời như vậy, robot chỉ còn cách tự ước lượng vị trí dựa trên cái truyền động của chính nó.
+Phương pháp này gọi là "Odometry". Để không biết, nó tự đến bức tranh của mình sao.
+Khiều như là "Tôi vào đi 5 mét về phía trước, rồi tôi sẽ trái rồi đi 2 mét nữa".
+Về cơ bản. Nó đêm số vòng quay của bánh xe để tính ra quan đường, nhưng mà đây là lúc thế giới vật lý lại tác một gáo nước lạnh và quý sự chính xác của toán học.
+Bánh xe bằng cao xu thì luôn luôn bị chượt một chút trên mặt sản chân, đặc biệt là khi nó tăng tốc hoặc là phang lại.
+Động cơ cũng luôn có những cái sai số cơ khí xíu nhỏ. Đúng rồi, nếu do bót đi một mết, kể sai dố có thể chỉ làm 1 mm thôi.
+Chúng ta không hình nhận ra. Nhưng hãy thử để nó đi vòng quanh một toàn nhà dài 1 km.
+Xài số nó sẽ cộng dồn lên đúng không? Chính giác, xài số cộng dồn lại sẽ khiến cái bản đồ trong đầu robot bị lịch hằng trực net so với thức tế và kết quả là "boom".
+nó đâm sâm vào tường trong khi bản thân vẫn đang đinh đinh là mình đang đi gọn gảng giữa Hành Lăng.
+Nó không bao giờ chắc chắn 100% kết tỏa độ và hướng dịch chuyện của mình đâu.
+Một sự mơ hồ thật sự rất đáng sợ. Tôi đang hình dung nó giống như mình bị bịt mắt và cố gắng đi loàn quanh trong nhà mình vậy, đi một lúc là kiểu mất hoàn toàn định hướng luôn.
+Vậy thì, quân sách đưa ra cái giải pháp nào cho cái sự cơm.
+Sách giới thiệu một tác tiếp cận sắc xuất cực kỳ thành lịch.
+Đó là bộ lọc hạt. Hay còn gọi là "Munty Color Localization".
+Bộ lọc hạt. Mhmm. Nó lỗi bỏ hoàn toàn ghi. từ dùi trắng đen kiểu như "Tôi đang ở điểm x" phải "e".
+Thế vào đó, khi vừa thức dậy mà không biết mình đang ở đâu, robot tạo ra hàng ngàn cái hạt, tức là party go rất ảo.
+Và nó giữ... giải đều khóc cái bản đồ kí thật số trong đầu nó.
+Giải ngủ nhiệm luôn. Đúng vậy, mỗi hạt đại diện trong một cái phòng đoán.
+Khiều như là, có thể tôi đang ở đây, hướng mặt về phía bác.
+"Tôi đang ở đăng kia, hướng mặt về phía tây." Ok, vậy là nó giải 2.000 bản sao của chính mình?
+Rồi sao nữa? Nó dùng chúng như thế nào? Chuyết robot bắt đầu di chuyển.
+Ví sụ yên. như đi thẳng một mết đi, thì nó ra lệnh cho tất cả các cái hạt áo đó cũng tiến lên thẳng một mết trên bản đồ áo.
+Ah, gì chuyển đúng bộ? Cùng lúc đó, nó dùng cảm biến thực.
+Như LIDA, 2 camera để quét môi trưởng thực tế. Giả sử cảm biến báo về là có một bức tường cách mặt tôi 2 mết.
+Rồi nó xo xánh đúng không? Trần, robot sẽ đối trở. Chió thông tin thực tế này với hàng ngàn cái hạt phòng đoán kia.
+Những hạt nào đang đứng trên bản đồ mà lại cách tưởng 5 mét hoặc là đang đối mặt với một khoảng không chống dũng thì sẽ bị đánh giá là phòng đoán xa.
+và bị soá mỏ ngay lập tức. Thì những hạt đoán đúng gì sao?
+Ngược lại, thì những hạt nào có vị trí khớp với giữ liệu cảm biến thực tế sẽ được dữ lại.
+Thậm chí là xinh xô nè nở thêm. Ê, tôi hiểu rồi, nó dùng ý như một cái quái trình tiến hóa chọn lọc tự nhiên vậy.
+Những cái phòng đón yêu cam, sai lệch thì bị tiêu diệt, những phòng đón phù hợp thì tuôn tài.
+Một sự tổng hợp rất chính xác. Dân dân từ chỗ hàng ngàn hạt loạn sạ phù kín bản đồ, chúng sẽ tụ lại thành một cưỡng duy nhất phát sáng, và đột nhiên, robot nhận...
+ra là "A" - "99% khả năng tôi đang đứng ở kế góc hoang lang" này.
+Rất sinh động, bên kệnh đó thì tài liệu cũng có nhất đến bộ lập cao man, một nền tảng toán học khác.
+dùng phân phối trưởng để ước lượng sai số. Nó khác về hạt như thế nào?
+Nhưng mà vì thế giới thực, có các quế đạo soay vòng làm cho mù hình tỏa học trở nên phức tạp và phí tuyến tính.
+người ta phải dùng một kỹ thuật sắp xì, gọi là tếng tinh hoá để bộ lọc cám ơn có thể sử lý được.
+Dù là cám ơn hay monty calor, thì có tội vẫn là dùng sắc xuất để chế ngựa cái sự ổn.
+Hỗn độ của thế giới vật lý. Hoàn á, nhưng tôi thấy cả Monte Carlo và Carmen đều có vẻ cần một điều kiện tiên quyết cực lớn.
+Là gì nhỉ? Robot phải có sẵn một tấm bản đồ hoàn trình trong đầu.
+Thì... Các cái hạt đó mới có cơ sở để đối chiếu chưa? Mhmm.
+Sẽ ra sao nếu chúng ta nè một con robot cứu hộ và một hù mỏ vừa mới bị sập.
+Một cái mưu trường hoàn toàn sá lạ, tối tâm và chưa từng có một cái bản thân.
+Đó chính là lúc chúng ta chạm chán cái bài toán vị đại và cũng là đau đầu nhất trong robot học hiện đại.
+Bài toán SLAM, viết tắt của Simultaneous Localization. NMAPPING tức là định vị và lập bản đô đồng thời.
+Vừa định vị vừa là bản đô. Đúng vậy. Đây chính là cái phiên bản công nghệ của bài toán con gà và quả chính kinh điện.
+Tại sao lại là con gà và quả chứng? Anh nghĩ thử xem để biết chính sắc mình đang ở đâu, tức là định vị.
+Robot cần phải xoá sánh dự liệu cảm biến với một tấm bản đồ hoàn hào.
+Nhưng để vẽ được một tấm bản đồ hoàn hảo, tức là lập bản đồ, thì robot lại phải biết chính sắc vị trí của mình để mà đặt các đường nét vào đúng tộ độ không răng.
+Trời đất. Nói phải do giấm, dùng những cái cảm biến đây nhớ của mình để vừa phát thảo có bước tường xuân quanh, lại vừa phải cố đoán xem mình đang đứng ở vị trí nào trong chính các bạn phát thảo đăng gian.
+Nếu nó đoán sai vì chỉ của mình chỉ một chút xíu thôi, thì toàn bộ bất tường nó phải tiếp theo sẽ bị lệch đi và kéa theo toàn bộ các bạn đồ bị hủy hoại hoàn toàn.
+nó không khác dị cái việc chúng ta bị bị mắt, thả vào một cái mê cung và anh phải vừa vẽ bản đồ bằng chi nhớ, lại vừa do đường bằng cảm giác của tay chân vậy.
+một áp lực tính toán thực sự khùng khiếp. "Zất tuần kém tại Nguyên May tính."
+Nhưng giả sử, giả sử bằng một cái phép mù sắc xuất nào đó, con robot nó giải quyết được slam đi.
+nó có bản đồ rồi, nó biết mình đã ngở gốc phòng. Giờ là lúc nó phải di chuyển đến phía bên kia can phòng để lấy một cái đồ vật.
+Về mat lô dịch thì kêu vẽ một đường thằng, nỗi điểm áp.
+A đến điểm B trên bản đồ là xong đúng không? Tại sao quần xác lại phải làm phức tạp hoa vấn đề, bằng cách dành hành một chương lớn về lập kế hoạch chuyển động?
+Nhưng lại một lần nữa, chúng ta phải nhớ rằng robot không phải là một điểm ảnh "pick cell vo hình trên màn hình mấy tính" nó có hình khối vật lý.
+- Ah, đúng rồi. Có thể có một kết khùng gầm rộng tới một mết, hoặc là một cái cánh tay giải vân ra xa.
+Nếu hệ thống điều khiển chỉ vẽ một cái đường thẳng lý tưởng cho cái điểm chung tâm của robot.
+Thì ngay ở khúc cô đầu tiên, phần đuôi hoặc là cánh tay của nó có thể quyết bây bộ âm chén trên bàn hoặc là kẹt cứng và mép gửa mất.
+Ah, tôi hiểu rồi. Nhớ là cái may tính bên trong nó sẽ phải linh tục làm toán.
+Kêu kiểm tra xem từng cmd khóc cảnh của robot có đang vah chạm với bất kỳ một cái chứ ngại vật nào trong không dân thực tế không.
+Nhiều thế thì cộm mẹ tính chắc bức khóa mất. Chúng phốc, nó sẽ làm hệ thống mẹ tính quá tài hoàn toàn vì khối lượng tính toán quá hồng lù.
+Đó là Lý do các nhà nghiên cứu xa. Cái thủ thuật không dàn tuyệt định gọi là không dàn cấu hình, hay configuration space, vết tất là c space.
+C space hoạt động thế nào? và chạm và chạm cho một cái hình khối phức tạp, họ làm một cái phép biến hình, họ thu nhỏ con robot, dù nó có to lớn hề hình thù, tâm dát, lục dát đi chăng nữa.
+Thành một điểm duy nhất không có cái thức vật lý trong cái không dàng cí space này.
+Nhưng đợi đã, nếu mà thu nhỏ nó thấy một cái điểm, thì chẳng phải nó sẽ được cho phép đi suyên qua mọi khé.
+và khi dân ngoài đời thật nó sẽ lại đâm sẩm và tưởng sao.
+Chắc chắn rồi, nên họ có một cái bước bù chừa cực kỳ thông minh.
+Bất cứ bao nhiêu khối lượng họ vừa lấy đi từ con robot để biến nó thành một điểm.
+thì họ đắp ngần này khu lượng nên tất cả các chiếm ngại vật xuống quanh.
+- Oh, vậy là họ làm phing to mọi thứ lên. - Đúng vậy. Họ làm phing to các bực tường.
+Cái bàn cái ghế. Bằng đúng đi hình dán của con robot quá thông minh Bây giờ thì bài toán quay trở lại chẳng thái cực kỳ đơn giản Chỉ cần tìm một con đường đi cho một cái chấm nhỏ
+Lên loại dựa những con đường cái chứng ngại vật báo u đó. Chỉ cần cái chấm đó không chạm vào vụng không dân đã bị phing to, thì khi ánh sạch ra ngoài đời thực,
+con robot thật sẽ hoàn toàn an toàn. rồi một từ dùy đảo người không dàn thật sự là đỉnh cao.
+Và để tìm đường trong cái không dàn kỳ lại đó, cái thứ là tôi thích thú nhất trong sách là tuổi toán PRM.
+Lộ trình xác xuất. Anh thấy nó thú vị ở điểm nào. Nó giống hết như việc chúng ta nhắm mắt lại, dắt một nắm các cột múc ngậu nhiên lên trên tấm bản đồ.
+Sau đó... chúng ta giả xuất lại. Cột mốc nào dơi chúng và những cái chứng ạy vật đã bị phing tối, thì gạch bỏ ngay lực tức.
+Quếc cùng, chúng ta lấy bút, nối các cột mốc an toàn. còn lại với nhau bằng những đoạn thẳng. Chỗ nào đoạn thẳng mà cách qua chứ ngại vật thì lại soá đi.
+BOOM! Thế là, mấy tiếng có ngay một mạng lưới đừng đi ngon ngoài ở những an.
+và ta chỉ việc cho thuật toán chạy tìm có đừng ngắn nhất thôi.
+Một phép ẩn dụ với những cái cột mốc rất là sinh động và lột tả hoàn hảo cái cơ chế của thuật toán PRM.
+Nhưng nếu chúng ta liên kết điều này với bức tranh tổng thầy, thì việc lập kế hoạch trên cị space chỉ là lập kế hoạch động học, kinhemát xe xe.
+Động học. Nó thiếu soát gì sao? Tức là... chúng ta mới chỉ giải quyết cái bé nổi với mặt hình học thôi, giả định rằng, giữa bót có thể dừng lại lập tức, xây chi mây độ ngay tại châu dống hết như trong trò trái định tử ấy.
+Giữa cái bản cái hoạt hoàn hảo này, và việc gì chuyển thực tế là một cái vực thẩm mang tên động lực học Dynamics.
+Động lực học. I chị là các lực tác động vật lý. Thì có quán tính, khối lưu.
+có lực lý tâm, có ma sát. Nếu một chức xe tự lấy mà làm theo cái đường hình hợp đó nó sẽ mất độ bám đường, chượt dài và vang thẳng vào vị đường ngay.
+Ah, vì nó không thể bẻ cua gắt ở... Đúng vậy, cái hoạch chỉ là lý thuyết vô trùng thôi, còn sự hỗn động của vật lý luôn co gắng để con robot chạch khỏi đường dây.
+Đó là lý do chúng ta cần đến các bộ điều khiển theo dõi quý đạo.
+và trái tim của hệ thống này chính là thật tuấn PID. PID.
+TILER PROPORTIONAL. TICKFUN INTRIGOL. Và đạo hạm Derivative.
+có để là thật toán kinh điển nhất trong ký thuật điều khiển luôn, nhưng mà nó củ thể sử lý cái sự trượt đó như thế nào nhỉ?
+Ờ, hãy coi PID như một lời tải xế đang liên tục quan sát vô lãng.
+Trựa P, Proportional, cố gắng sở lỗi bằng cách dùng lực tỉ lệ thuận với mức độ sai lệnh.
+Bạn canh chượt xa khỏi quý đạo thì bộ điều khiển canh bộ.
+Nhưng mà nếu bẻ lai quá mạnh thì xe nó sẽ bị dịch cục và lắc qua lắc lại đúng không?
+Hoàn toàn đúng, và đó chính là lúc chữ đê, dairy vật. xuyết hiện. Nó đống vay cho những một bộ giảm sóc tâm lý vậy.
+giảm sóc tâm lý? Ừ. Nó không chỉ nhìn vào việc bạn đang ở xa quý đạp bao nhiêu, mà nó còn nhìn vào cái tốt.
+độ bạn đang lao về quỷ đạo. Nếu thấy chữ P đang bé lại kéo xe về tròn quái nhanh, thì chữ Đê sẽ hãm phang lại một chút để sẽ không bị lố đa mà văn sang cái phí bên kia.
+Còn chữ ai, integral, nó chuyên xuống lý những lỗi dài dặng, bí dụ như có một lùn gió thổi ngang lên tục, cứ để xe lệch đi vài sáng tìm hết.
+Để về tìm quái yêu để thắng được luôn gió này, nên chiếc ai sẽ cộng dồn cái sai số lý tì đỏ theo thời gian.
+- Ah, bình luận lỗi. - Đúng, khi tổng sai số đủ lớn, nó sẽ giải chung.
+và gà lệch để mạnh động cơ thêm 5% nữa để chiếc tiêu luôn cái lùn gió này.
+Một sự kết hợp quả hoàn hào để sửa sai liên tục, nhưng mà tôi thấy sách còn để cập đến điều khiển mua mên suánh.
+Công puy đến Torque Control. Có vẻ như Phung Pháp này nó không thêm trở có lỗi dường mấy sửa bằng PID, mà nó dự đón luôn cả tương lai.
+Một cóng nhìn rất là sắc sảo. Phung Pháp đó dự dụng thành phần.
+"The Fit Forward" tức là điều khiển dự đoán. "Dự đoán mằng cách nào?"
+Bằng cách dùng một phân trình toán học của gọi là "Đậm lực học đảo", hệ thống sẽ tính toán trước.
+Khiểu như là, để cái "Đà" Để tay máy nặng 10 kí này, vùng lên vị trí kia trong lúng một dây, thì tôi cần chính xác bao nhiêu như tên mết lực mồm mình suấn.
+Và nó cấp đúng lực đó luôn. Đúng. nó tạo ra một lực để ban đầu gân như hoàn hảo dự trên mùi hình tọn học.
+Sau đó, nó mits để một BAD, tinh trình nước những xây lệnh rất là nhỏ còn soát lại.
+Do mùi hình thì không bao giờ... Nó giở dống thực tế 100% được.
+Tuyệt vời. Từ cơ cấu chấp hàng đến slime, see space và những thuật toán, PID để không bị tổ mở tượng.
+Nhưng mà... Đây là lúc mọi thứ thật sự thú vị. Ừ... Bởi vì...
+tất cả những mô hình tán học đồ sộ đó... bóng trở nên vô nghĩa.
+khi mà cái chứng ạy vết trước mặt robot không phải là một cái bàn vô chi vô giá.
+Ah, tôi hiểu anh định nói gì rồi. Nó không đứng iêm, nó không tên theo quý đạo tuyến tính.
+Nó biết tự xuống nghĩ và hợp. Tôi đàn nói đến con người. Làm sao mấy mốc có thể tương tác được với cái sinh vật khó đoán nhất thành tình này?
+Đi thuyết cho chơi, Game Theory. Điều thú vị ở đây là họ yêu cầu do bót coi sự tương tác này như một cho chơi.
+Trong đó, con người là những tác nhân gần như hợp lý. Gần như hợp lý là sao?
+Nhĩa là, con người có một tiêu diên và sẽ luôn hành động để đạt được một tiêu đó, dù đôi khi họ hơi búc động.
+Dù bốt bây giờ không thể chỉ giải điểm vẽ đường. Đi tính lặng nữa.
+Ví dụ như thế nào nhỉ? Ví dụ, một chiếc xe tự lai đang muốn sắm nhập và láng đường cao tốt đông đúc đi.
+Nó phải đưa ra quyết định. Tăng tốc trên vào trước và app cái tài xếp.
+khi phía xó phải phang lại, hay là giảm tốc phần những đường.
+Bất kỳ hành động nào của Zubot cũng sẽ làm thay đổi hành động của con người.
+Nhắc đến đây, tự nhiên tôi liên tưởng đến một cái mớ bỏng bong tâm lý.
+Nó giống như cái câu nói đùa, dùa đội dùa mái mái, một cái vòng lạp vô tận.
+Đúng vậy, đụng đến tâm lý là đau đầu. Cứ thử nghĩ mà xem, robot phải đoán đủ.
+Nhưng một con người sẽ làm gì, lại phụ thuộc vào việc họ nghĩ robot sẽ làm gì.
+Và rồi robot lại phải đón xem con người đang nghĩ gì, về ký việc robot sẽ làm gì.
+Một vòng lạp vô cực. Chưa kể, đây là một trò chơi thông tin không đầy đủ.
+Chắc xe tự lái đâu có khả năng ngoại cảm để biết người lái chắc xe tải phía sau đang vội trở vợ điểm.
+để hay là đang thông thả đi ngắm cảnh cuối tuần đầu. Nó hoàn toàn mua tịt với một tiêu thực sự của con người.
+Làm sao nó thỏa khỏi kế vòng lập tính toán tây liệt này?
+rất mời là robot không có gắn. và giải một vòng lập vô cực đó, thay vào đó, nó biến thời gian thực thành lợi thế của mình.
+Nó duy trì một hệ thống niềm tin xác xuất về mục tiêu của người kia và liên tục cập nhật nữ.
+nó dựa trên bằng chứng là các hành động VIMO. Hành động VIMO?
+Chị ví dụ rõ hơn được không? Ví dụ nhá. Robot là tiến hiệu xí nhan và hơi nhất nhẹ sang trái.
+Nó chờ xem phản nứng. Nếu hệ thống Lida đo được chức sẽ đăng sao không hệ giảm tốc, thậm chí người ta còn nhất gà lên một chút, thì hệ thống xác xuất lập tức cập nhật. Ah, 90%
+và dự trên cái bằng chứng đó, robot sẽ tự động lùi lại.
+Chính sắc bằng cách tham dỏ liên tục như vậy, robot từ từ hoài nhịt và dòng trải mà không cần phải đối.
+Thật là linh hoạt, một kiểu dau tiếp không lời giữa người và máy nhạc.
+Nhưng mà đó là khi chẳng chán nhau ngoài đường, còn khi chúng ta chủ động dậy robot.
+Đó là một tì sao? Sách có nhắc đến việc dự robot học thông qua trình diễn, demonstration.
+Dự học cho máy. Nghe qua thì có về dễ. Kiu cầm tay robot và dựa.
+Nhưng thực tế nó giận đến một cơn ác mộng mà trong xét gọi là bài toán tương ứng, correspondence problem.
+Một vấn đề rất tinh điên trong anh. Đây này, bàn tay con người chúng ta là một kiệt tác của tiền hóa.
+Năm ngón tay cực kỳ ling hoạt hàng chục khớp nỗi nhỏ lý ti thao tác nhật một quả chứng cực kỳ tinh tế.
+Làm sao anh có thể thu thập dữ liệu chuyển động từ các bạn tay 5 ngón đó, rồi nab và app một cái bộ gấp kim loại 2 ngón cưng nhắc phải mô phòng ỳ hệ theo.
+Phần cứng hoàn toàn khóa. Điều này đặt ra một câu hỏi rất quan trọng, về cách chúng ta thiết kế do diện tương tác.
+Vìa ảnh sạch giữ liệu trực tiếp từ cơ thể người sang cơ thể máy là bất khả.
+thì nếu như hình thể của hai bên quá khác biệt. Vậy các kỹ sư giải quyết bài toán tử ứng này kiểu gì?
+Họ phải đi đường vòng. Một cách là dùng chính cái cấu chút của robot.
+tức là "Thay vì làm mẫu bằng tay người", họ cho con người dùng cần điều khiển để điều khiển chính cái bộ góc 2 ngón đó thực hiện nhiệm vụ.
+Qua đó, máy thu thập dưới liệu trực tiếp trên cơ thể. "Nhịp vàu robot, thế còn cách khác thì sao?"
+Hoặc cao cấp hơn, họ bỏ quan lôn cái thao tác vật lý, họ xây dựng những cái dào diện dựa đen biểu tượng.
+Đúng vậy, người dùng không cần vung tay vung chân là mẫu nữa mà chỉ cần thao tác cho mần hình.
+Gép các khối lệnh như nhật vật này chuyển khu. và kia. Bằng cách dậy ở mức độ tư duy bật cao, chúng ta hoàn toàn nế được bài toán tương ứng phần cứng.
+Chà, chúng ta vừa thực hiện một chuyến hành trình thực sự mọi một...
+Hãy cùng nhìn lại một chút. Chúng ta bắt đầu từ những linh kiện cứng ngắc như cảm viến lực, đông gơ thủy lực. Chúng ta đi qua sự mơ hộ đáng sợ của bây giờ Đó là một tên tên "SL"
+Để robot không bị lạc trong thế giới nhiều loạt. Chúng ta thấy mấy tính thu nhỏ robot lại thành một điểm trong c-space để lách qua chứng ngại vật.
+Dùng PID để chống chật bánh. một chú ý công nghệ đồ sộ.
+Và cuối cùng là cái nghệ thuật đọc vị và phối hợp với những con người khó đoán.
+Nó cho thấy một bức tranh toàn càng rất sỏ ràng. Anh thấy không?
+Để thực hiện... Một hiện một hình động rót nước, mà một đứa trẻ 3 tuổi coi là bạn năng hiển nhiên, một ai dạng tắc nhân hợp lý phải gánh vác các mô hình toán học,
+động lực học và sắc xuất không. Một khối lượng tính toán đến nghe thở. Nhưng mà trước khi khép lại chuyến hành trình khám phá này, tôi muốn chúng ta để lại cho người nghe một câu nhìn hoàn toàn lịch ngược vẫn để.
+"Suyên xuất bùi thảo luận, chúng ta đã xem robot như những nhà chứ thọc vô cùng phức tạp, chúng lập bản đồ 3D trong đầu, tính toán ma sát đoán trước khi nghe con người."
+Chúng suy nghĩ rất nhiều rồi mấy hàng động. Nhưng mà Stuart Russell và Peter Norwich có nhắc đến một sự nổi loạn trong ngành robot học và thập nhiên 80.
+Đó là một cách tiếp cận mang tính cách mạng của nhà nghiên cứu Rodney Brooks được gọi là "Kin True Sub-Sumption".
+Chị có thể giải thích rõ hơn không? Brooks đưa ra một kết tuyên bố chờ chứ.
+Động thời bây giờ. Ông mới bảo, hãy vết mỏ hết những vản đồ sلام đi.
+Vết mỏ hết, PRM và C-space đi. Hãy dùng các bộ điều khiển phản sạng thuần tưới thôi.
+Tây ví dụ về một con robot sAU chân, tên là Jan Kis, đặc thiết kế để bước đi trên những điều hình mấp mô của sAU hòa.
+Con robot này không có laida, không có rada, không hềm.
+Nếu một cái chân của nó đang gặp, thì nó sẽ biết cái thế giới là gì.
+Nó hoạt động hoàn toàn dựa trên sự phản sạc cuộc bộ. Sự phản sạc đó hoạt động như thế nào?
+Cửi chế của nó cử kỳ đơn giản. Nó không vùng lên, mà đụng phải một hòn đá và bị kết lại.
+Nó không hề dừng lại để chạy thuật toán tìm đường mới đâu.
+Cái chân đó chỉ hoạt động theo một vòng lập mấy móc. Đụng vật cảnh, dù chân lại.
+Nhất cao hơn một chút và vâng ra tiếp. Và nếu vẫn kè thí sao?
+Thì nó lại dùt lại. Nhất cao hơn nữa. Nó bỏ lồn ngồn qua những tảng đá khẩm lồ, ý hệt.
+như một loài con chung vô chi giác vậy, không có bộ nào trung tâm tính toán phức tạch nào cả, chỉ có sự phản sạch bản năng ngay tức khắc với môi trường.
+Nguyên một chết lý vô cùng số phát những hành vi trong có vẹt cực kỳ thông minh và phức tạp, nhưng việc léo qua một địa hình gồ gê.
+Đôi khi nó chỉ là kết quả nổi lên từ những quý tác tương tác vô cùng lơn giản.
+với môi trường vật lý. Thật bất ngờ đúng không? Mấy móc không phải lúc nào cũng cần nhận thức một khách toàn diện thế giới để có thể tồn tại trong đó.
+Và đó chính là điểm dừng hoàn hảo. Một suy nghĩ khiêu khích.
+Cũng cũng để mọi người có thể tự nhiên ngấm. Để tạo ra những ai thành công, trong kết thê dưới phật lý hỗn độn và không có lút hoàn tác này, liệu tương lai sẽ tự nhiên.
+thuộc về những xeo máy tính từ duy khổng lộ, luôn tính toán từng millimet quĩ đạo.
+Hai chúng ta chỉ cần tạo ra những cố máy phản sạch bản năng, đoạn là dùn, vất là nhất.
+Câu chân, chôi giặt một cách hoàn hảo, giữa sự hỗn loạn giống như một bể cung trùng.
+Một câu hỏi mở rất đáng suy nghĩa. Câu trở lời có lẽ đang nằm ở những phòng thiện ngoài kia.
+Cảm ơn những người đang mấy học hỏi đã đồng hành cụ chúng tôi hôm nay và hiện hợp lại trong chuyến hành trình khám phá trí thức tiếp theo.

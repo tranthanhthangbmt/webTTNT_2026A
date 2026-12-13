@@ -1,0 +1,193 @@
+Hãy thử tượng tượng 1 kịch bản như thế này nhé 1 có siêu máy tính sở hữu khả năng sử lý 10 triệu tỉ phép tính mỗi dây 1 têu được dau cho nó thì cực kỳ đơn giản thôi
+Đó là tim chuyển đường ngắn nhất để lại một chiếc xe từ nhà để xanh bay, nhưng mà cộng máy không lô đó lại đứng im bắt động, kêu như sập nguồn và hoàn toàn tế liệt luôn.
+Nên thì có vẻ hơi phí lý nhỉ? Tại sao một thể thống mạnh như thế?
+Lại tế liệt chỉ vì một lệnh lai xe đơn giản. Chính sát, lý do là vì nó không thể tìm ra thuật toán lâu dích nào.
+để loại chữ tuyệt đối. Nhấn mạnh là "puyệt đối" nhé. Khả năng một quả thiên thạch có thể bất ngờ rơi chung chức xe trên đường đi.
+Ah, bài toàn thiên thạch. Đúng rồi. Sự bất lực chung chức.
+một dủi so gần như bằng không đó, thực ra lại chính là cái thảm hỏa quốc lỗi đã giám cầm sự phát triển của chí tuổi nhân tạo.
+Trong xuất nhiều thập kỷ liền. Này, cái đề có thể nở cười khi một hệ thống không lô, gục ngã chứ một quả tiên thạch tưởng tượng.
+Nhưng mà cái bài toàn đó, hay ngồi ngữ học thuật gọi là sự tê liệt trước khi tìm.
+đếm giủ gió bất định ạ. Nó chính là lần dành phân chia, giữa những lý thiết viễn tưởng và các hệ thống AI đang vận hành thế giới thực của chúng ta ngày nay.
+"Zất chính xác." và cho mừng mọi người đến với buổi phân tích chuyên sâu hôm nay.
+Nhận vụ của chúng ta là bóc tách một trong những tài liệu nền tảng nhất của ngành khóa học máy tính cuốn "Ordificial Intelligence"
+Một quân sách thực sự đồ sộ. Điến thế. Và chúng ta sẽ bỏ qua những tiêu đề giật gần nhau.
+Cái này là tương kiểu AI biết làm thơ hay vậy trang. Sứ mạnh hôm nay là tháo tương cộm mải này ra.
+Chúng ta sẽ đi sâu vào trường 29 về tương lai của AI. Và đặc biệt là...
+mốc tách các phụ lục toán học và ngôn ngỡ. Vì sao? Vì đó mới là nơi chứ đựng hệ điều hành thực sự của mọi quá trình từ duy.
+Thực sự thì trước khi chúng ta bàn về tướng dai hay là các thuật toán phúc tạp.
+Chúng ta buộc phải giải quyết một bài toán định nghĩa đã. Khiểu như, cấu chút của sự thông minh thực chất là gì?
+Thước đò cho sự thông minh. Đúng vậy. Lịch sự AI đã chứng kiến một dựng.
+Rằng xe rất lớn. Trong một thời gian dài, thức đò tối thượng luôn là bài kiểm tra Turing ra đời từ những năm 1950.
+Cái bài kiểm tra mà lừa giám khảo, đúng không? Đúng rồi.
+Nếu một cộm máy dau tiếp qua mặt hình bằng ngôn ngữ tự nhiên và lừa được một người thậm định rằng nó là con người, thì buông nó được coi là thương minh.
+Nhưng mà cái khái nhiệm hành sử dúng con người. Từ đó, theo tài liệu thì nó đã tạo ra những hiểu lầm cực kỳ tai hại.
+Tôi thấy trong sách có một phép so sánh rất hay khiến toàn bộ cái ảo tượng này xuất đồ hoàn toàn.
+Nhớ đoạn về ngành hàng không không? Oh có chứ, một ẩn dụ rất kinh điện.
+Khiều như, chuyến bay thương mại đầu tiên cách cánh đô phải vì các kị sư đã chế tạo thành công một cộng mộ.
+Mấy biết đập cảnh, rồi có lông vũ, trong dẫn hệ chim bộ câu đến mức lừa được những con chim bộ câu khác đấu, đúng không?
+Trần, nếu cứ câu gắn là một con chim dạ, thì có lẽ giờ chúng ta vẫn...
+Đang đi xảy ngựa. Chính xác, ngành hân không thành công khi họng ngừng bắt chức sinh học và bắt đầu nhiên cứu nguyên lý khí động học, hầm gió và lực năng.
+Pệ thì, câu hỏi Tại sao dưới ghiến cứ AI lại từng tốn hàng trục năm trời, chỉ để cố gắng tạo ra những cộm máy bắt trước cảm xúc và cách từ duy tâm lý của con người?
+Tôi nghĩ đó là một cái... "Đi bẫy của sự tự phụ, kiểu nhân loại chúng ta luôn mặc định tâm chí con người là định cao nhất của chí tuệ, Nhưng tài leo đã chỉ ra một bước ngoặt về mặt kiến chúc.
+Khí đợi... Tại động học của AI không nằm ở tâm lý học con người, mà nó nằm ở khái điểm tác nhân hợp lý.
+"Tát nhân hợp lý, rational agent" Đúng rồi. Thay vì hành sự.
+giống con người AI hiện đại theo đổi việc hành sử một cách hợp lý và điểm thú vị ở đây là sự hợp lý này được định nghĩa bằng toán học thuần tưới đó là khả năng
+Tối đa hoa giá trị kỳ vọng. Đợi đá, hãy dừng lại ở khái nhiệm này một chút.
+Tối đa hoa giá trị kỳ vọng thì nó hoạt động theo cơ chiến nào ở cấp độ thuật tóán.
+Nó đâu có... Cảm xuất liệt biết cái gì là tốt hay xấu. Nó không cần gặp xuất.
+Khái niệm này nó chuyển chí tự từ một chẳng thái chết học môn luôn, sang một phương trình tối yêu hóa.
+Cô thể là thế này. Chị đưa nghĩa một mục tiêu, sau đó gán các giá trị bằng con số cho những kết quả khác nhau.
+- Tức là số quá mục tiêu. - Đúng. Tắc nhìn ai sẽ phải đánh giá mục tiêu.
+Mọi hàng động khả thí của nó, rồi tính tóng sắc xuất xây ra của từng kết quả, và cuối cùng là nhân cái sắc xuất đó với giá trị điểm số.
+Hành động nào có tổng điểm toán học cao nhất? thì nói trọn.
+Chỉ tuệ không còn là linh hồn nữa, mà là một cộ mấy tính toán siêu việt, tàn nhẫn, luôn trọn ra nước đi có sắc xuất chiến thẳng cao nhất.
+Hoàn toàn chiến thẳng. Được rồi, cái khùng lý thuyết đón e thì có vẻ rất hoàn hào. Nhưng mà, nếu định nghĩa toán học cốt lỗi, chỉ đơn giản là nhân sắc xuất với điểm xuống.
+để tối nào hóa kỳ vọng, thì tại sao phải mất tới gần 75?
+Chải qua không biết bao nhiêu kế gọi là "mùa đông AI thê thảm"
+dưới khoa học mới thực sự tạo ra được những hệ thuật. Thống hoặc động hiệu quả như hiện nay.
+Đó là một câu chuyện dài về sự là quan thái quá. Và những năm 1950, mức độ tự tin của dưới khoa học là vô cùng lớn.
+khi các trường trình thal tác kỳ hộ vật lý như General Problems Over Zadời.
+Cái hệ thống giải quyết vấn đề chung. Đúng. Người ta cứ đinh đinh rằng chỉ cần sâu chối các lo diết kiểu.
+Nếu A sẽ ra thì B sẽ đúng là đủ sức mạ hóa toàn bộ thế giới này rồi.
+Nhưng mà thực tế thì sao? Thực tế là sự tự tin đó xúc đổ tăng tành vì họ chỉ đang thử nghiệm trong cách.
+Thế giới vì mô thôi. Thế giới vì mô. Y' ăn là những môi trường giả lập nhỏ.
+Đúng rồi. Những môi trử giả lập chỉ có vài bài chục biến số.
+Còn khi mang các chỗi lo diết tuyệt đội đó giả thế giới thường.
+Họ lâu thẳng vào một bức tưởng bé tông trong lý thuyết độ phức tạp tình toán, đó là sự bùng nổ tổ hợp.
+Chẳng lẽ thất bại của những năm 1960, chỉ đơn thuần là do kế máy.
+thì tính lúc bệ giờ nó quá yêu. Chỉ đã nghĩ đến xương mạnh phần cứng, đúng không?
+Đúng, ý tôi là, một chiếc điện thoại thông minh bình thường hiện nay thôi, cũng mạnh hơn toàn bộ hệ thăm máy tính của NASA thời gian.
+thì đưa người lên mặt trang rồi. Nếu bây giờ chúng ta mang xeo máy tính hiện đại để trạch các mô hình lo rích của kỳ đó, thì liệu chúng có vận hành trơn chú không?
+"đây là một sự hiểu làm cực kỳ cực." Kỳ phổ biến. Quấn sách có chức giấn một nhận định bất gì bất dịch thế này.
+Théo đi một lý thuyết đúng đắn thì những cộm ai tính nhanh hơn chỉ dúp chúng ta đưa ra câu trả lời sai với tốc độ nhanh hơn mà.
+Câu chả lời sai với tốt độ nhân hơn. Đúng vậy, sự bùng nổ tổ hợp nó không phải là vấn đề của con chiếp, nó là một định lý toán học với giới hạn vật lý.
+Lấy ví dụ về cơ vô đi, ban cơ thì chỉ có giới hạn ở 60 tư ô thôi, nhưng chỉ biết số lượng trạng thái khả thị của một ban cơ là bao nhiêu không?
+Chắc là một quan số khẩm lô. - Một tế 10 mũ 1 150. - 10 mũ 1 150.
+Đúng. Có số này lớn hơn tổng xuống huyen tử đang tồn tại trong toàn bộ vũ chủ có thể quan sát được của chúng ta.
+Ui chơi. Cho nên... Không một siêu máy tính nào, dù có được chế tạo bằng vật chất của toàn bộ giải ngân Hà Đi Trăng nữa, có thể liêu chữ nổi một bằng chá cứu lo diết cho mùi mùi 150 năng đó cả.
+Vậy là chính lược cố. và gắn viết ra mọi quý lột lo diết để giải quyết vấn đề bằng phần cứng mạnh đã bị phá sản từ chung chứng nước.
+Và ngay cả cầu chúc mạng Nolôn sơ khai thời đó cũng cả vấn đề đúng không?
+Từ nhớ trong sách có nhắc đến mô hình. Ah, Perceptron. Nó là một mạng neuron rất nâng. Kìều chỉ có một lớp thôi.
+Về mặt toán học, nó bị chứng minh là không thể vẽ ra được một đường phân.
+Nhanh chia không dàn để giải quyết những bài toán lo diết phi tuyến tính cơ bản nhất, vô dụ như HAMXO, nó quá đơn giản để nắng bắt được một thế giới phức tạp.
+bộ tòan bộ ngành khó học mấy tính phải đập đi xây lại cách ai biểu diễn thông tin.
+Và theo như tài liệu từ quân sách, sự tiến hoá này được chia thành 3 giai đoạn biểu diễn thông tin.
+Đó làng huyên tử, theo yêu tố và có cố chút. Chỉ có thể giải thích rõ hơn về 3 mức độ này không?
+Hàng tính giả có thể hình dung thế này nhé. Bìu diễn huyên tử nó dùng.
+Nói như việc hệ thống AI chỉ biết mỗi cây tên của một thành phố, bí dụ như là hà nội, nó chỉ là một cái hộp nên độc lập không có nội hàm gì cả.
+Ừ, chỉ biết tên gọi. Đúng. Khi chuyển sang giống, "Di đoạn, hiếu tố, thì ai bắt đầu mở hộp đen đó ra.
+Nó biết tội độ GPS, biết mức nhìn liệu của chức xe đăng trạy, nhị độ không khí lúc đó."
+Tức là có... một các biến số và thuộc tính. Chình xác, nhưng mà cái đình cao, cái mất cấu chúc mới là đẳng cấp của AI hiện nay.
+Ở mất độ này, nó không chỉ biết toạt độ. mà nói hiểu thế nào là ngã tư, hiểu lượt dau thông và hiểu mối quan hệ vật lý phức tạp giữa chiếc xe của nó với hẳn trăm phương tiện khác đang di chuyển trên cùng một con đường.
+Một phép loại suy rất hạt động. Nó nắm bắt chính xác sự tiến hóa về mặt độ phân dài của dữ liệu, nhưng mà để ai thực sự vận hành được trong cái môi trùng cấu chúc đẩy hỗn loạn đó,
+Thì kết lâu rồi. đúng sai tuyệt đối của những năm 60 phải bị khai tử.
+Không thể dùng lo diết chẳng đen nữa. Đúng AI bột phải kết hồn với một nền tảng toán học khác linh hoạt hơn.
+Đó chính là lý thuết sắc xuất. Ủa, chỗ này rất thú vích.
+Quay trở lại cái bài tỏán chất tắc xí bị thiên thạch dưới chủng ở ngay đầu truyền trình của chúng ta.
+Tại sao lý thuyết sắc xuất lại có thể kiếu được chất xíu.
+Thế đó khỏi sự tên liệt. Là thế này, trong lô dịch chuyển thống có một thứ gọi là "vấn đề định tính"
+lô dịch yêu cầu một sự chắc chắn tuyệt đối một chăm vần.
+Nếu một tiêu là lái xe đến xin bay, thì AI phải chứng binh được bằng lo diết rằng kế hoạch của nó chắc chắn không có dùi do.
+Mà thế giới thức thì làm gì có gì chắc chắn không? Đúng thế, vì nó không thể đưa ra một mạnh đề lo diết để ngăn chạm một quả thiên thạch, hay dù chỉ là một chất đinh làm thủng lớp xe thôi, nó không chứng binh được sự an toàn tuyệt đối.
+Và kết quả là gì? Nó sắp nguồn, không được ra được bất kỷ quyết định nào cả.
+Vậy sắc xuất giải quyết việc đó như thế nào? Sắc xuất, và cuột hệ đây là các công cộng nguyên mạng.
+Bây giờ, các bạn đã thay đổi toàn bộ hệ sinh thái từ dưới này.
+Ai không cần sự thịt đối nữa? Nó sẽ tính toán kìa ở dựa trên giữ liệu dào thông, cái hoạch này có 90% Vì 8% xác xuất thành công, rủi do thiên thệ là 10 mũ ấm 10%
+Tức là gần như bằng hông Đúng, và bằng cách chấp nhận sự bất định sau đó nhân nó với giá trị kỳ vọng tăng nhân hợp lý sẽ lập tức nhà phành và bắt đầu lại xe.
+Sự mua quán chân những điều chưa biết của lo dịch tiệt đối đã được chữa khỏi hoàn toàn bằng sự thoại hiệp tiệt vời của sắc xuất.
+là tóng học thực sự là phép mầu đằng sau máy móc. khi sắc xuất tạo ra được cái bộ khung cho phép AI hoạt động trong môi trưởng bất định rồi, thì mọi thứ dựa như đã sán thẳng khách cảnh, nhưng mà để AI có thể.
+tự dịch một quên sách, hay là nhận diện được tế bảo ung thư, nó không thể chỉ dựa vào vải cái má chẳng sắc xuất do con người nab tay vào được.
+Chắc chắn rồi, dưới liệu thủ công là không bao giờ đủ. Và đó là lúc chúng ta bước vào kiện huyên bùng lồ của học sâu Deep Learning.
+Sự bất phá này đoài hỏi dữ liệu khổng lồ và sức mạnh tính toán ma chặn của cộng.
+các chiếp GPU. Một sự kết hợp hoàn hảo dữ phần cứng và thuật toán.
+Nhưng mà chỗ này có một dầu cảnh kỹ thuật rất lớn trong các phụ lục ngôn ngữ, mà chúng ta phải làm rõ.
+khi nó đến sự lý ngôn ngữ tự nhiên. Làm thế nào mà một cộng máy chỉ toàn những số không và một lại có thể hiểu được ý nghĩa của từ ngữ.
+Nó đâu có trải nghiệm của sống rã hội để biết vua lại. 2 đàn ông là gì đâu?
+Cô hỏi rất hay. Chuyết quá ở đây không nào mở việc may móc có trẻ nghiệm sống hay không?
+Nó nào một một kỹ thuật toán học xeo Việt, gọi là "biểu diễn dũng tư".
+Hày tính anh là "Word in Baddings". Bìu diễn nhúng từ. Nghe lại nhờ.
+Không dàn tóng học, có hàng chăm thầm chí hàng nghiên chiều.
+Lợi đã, hàng nghiên chiều cơm. Nghĩa là nó đánh giá một tử dựa trên hàng nghiên tục tính ẩn khắc nhau do.
+Còn chi tiết hơn thế nữa, các mô hình này được đọc hàng nghiên tỷ từ trên internet.
+chung lên tục quanh. Những tư nào thường xuất hiện trong cùng một ngữ cảnh với nhau.
+Tức là học quán ngữ cảnh. Đúng. Và qua quá trình đau tạo, chúng bắt đầu dịch chuyển các điểm tổ.
+Độ này trong không dân. Điều kỳ diệu của đại số tuyến tính xuất hiện chính ở điểm này, chỉ nghe kỹ nhá.
+Nếu chỉ lấy vách tơ đại diện cho từ vua, đem chứ đi vách tơ của từ vua.
+và cộng thêm vách tơ của Thừa Phụ Nữ. Chị đoán xem kết quả quán học sẽ dẫn đến đâu.
+- Một điểm tạo độ mơ. - Kỳ chính xa khoảng cách và cố chút hình học của các hành...
+trong không dàn đá chiều. Nó tính toán ngữ nghĩa thông qua đại số tuyến tính.
+Vì khiều ý nghĩa của một từ thông qua toạ độ không dàn hình học, thật sự là một khái niệp.
+quá sức đáng kinh ngạc. Nhưng mà đọc và hiểu tương tư độc lập là một chuyện, hiểu cả một vấn bản dài lại là câu chuyện hoàn toàn khác đấy.
+Đúng vậy. Các mục tiêu. Ngo hình mạng Nguồn hồi quý, tức là Aranen cuũ chức đầy.
+Nó có một cái thoải quan rất tệ là đọc đến cuối câu thì quên mén mất chủ ngựa đầu câu là gì.
+Khiều nọ cá vàng ấy. Chuan. Và bước hoạt thực sự của học sau như tại leo chí ra, chính là sự xuất hiện của kiếm chút Transformer.
+Cấu chúc này dùng một thứ gọi là "Cơ chế tự chụy", xong!
+Nhưng mà cái khái niệm chú ý này nó hoạt động ra sao ở cấp độ thật tóng.
+Cộng mai thì đâu có biết những máy tập trung độc sách theo khách con người làm.
+với một ví dụ cho dễ hiểu nhé. Hãy tưởng tượng cơ chế tự chú ý, nó giống như việc AI sử dụng một chiếc bút giả quan tóa n học, siêu việt vậy.
+Đúng. Dạ sự có một câu dài thế này. Ngân hàng không thể duyệt khoản vây cho công tì đó vì nó đã phá dạn.
+Từ nó ở đây có thể làng ngân hàng hoặc. Công ty. Chính xác, khi gặp từ nó, các mô hình AI cứu sẽ phải lục lọi lại bộ nhớ tuyến tính một cách rất khó nhọc để đoán xem nó là ngân hàng hay công ty.
+- Tới transformer thì khác. - Nó làm gì? Ngày tại quen khắc đọc từ nó, cơ chế tự chủ ý lập tức phóng ra các đường liên kết xong xong đến toàn bộ các tử khác trong cầu.
+Nó tính toán một thứ gọi là điểm xác xuất "Attention Score", giữa tự nó và tự ngân hàng.
+Rồi giữa tự nó và tự công ty. Ah, tôi hiểu rồi. Vì cái từ phá sản ở quay câu, cùng có một ngữ cạnh quá mạnh, nên cái điểm liên kết bằng số giữa từ nó và từ công ty sẽ từ động sáng dựng lên trong má trận toán học.
+Cô máy sử lý toàn bộ ngữ cảnh của một lúc, chứ không phải bỏ mắm từng chứ một tự trái qua phải nữa.
+Hả nắng sử lý xong xong này, gió dàng đã đưa chúng ta đến một quy mô chưa từng có trong lịch sĩ.
+Chúng ta đang sở hiểu những cộm máy có thể hiểu ngôn ngữ qua hình học Không Danda Chiu, rồi sử lý ngữ cảnh bằng má chẳng xác xuất tự truy ý.
+Nhưng mà... Hít in the next video. Đừng phần thích chân 29 về tương lai của AI.
+Tại liệu đột nhiên dội một cao nước lạnh bút và tất cả những sự lạc quan mà chúng ta vừa nói.
+Oh vâng, bài toán giá chỉ. Đúng, chúng ta nâng... "Tàng kiến tạo ra những cố máy tối yêu hóa cực kỳ tan khắc, nếu ngân tắc cốt lỗi của chúng, như anh với nổi bàn nãy,
+vẫn là tối đau hóa giá trị kỳ vọng, thì một lỗ hổng lửa.
+Lô Zích chết người sẽ xuất hiện khi chúng ta giao cho chúng những một tiêu sai lầm trong thế giới thức.
+Đây chính là bài toán "căn chỉng giá chị" và "Liu Alignment".
+Tùy thế giới hào hướng, vì đây thực sự là bài toán xinh tử của toàn bộ ngành khoảng mấy tính thời điểm hiện tại.
+Mùi hình tiêu chuẩn của AI xuất 70 năm qua là gì? Là con người.
+thiết lập một mục tiểu cố địch và cộm máy tối ưu hóa mọi nguồn lực để đạt được mục tiêu đó.
+Khiều như chỉ tới năm ngón và bảo nó làm đi. Đúng. Trong một môi trưởng khác kí như bàn cỡ.
+Mục tiêu là chính thắng, luật chơi là tuyệt đối. Thì nó hoàn hảo, nhưng mang mù hình mù quán đó ra thư giới thực phức tạp, thì nó lại là một thảm hoạ tột cùng.
+Có thể. Và nó tính toán ra rằng, cách tối yêu nhất là ném toàn bộ đồ đạt đất tiền tì vì máy tính qua cửa sổ.
+Căn phòng chống dưỡng và hoàn toàn sạch bụi chỉ trong 3 dây.
+Nó hoàn thành rất xắc nục tiêu, nhưng lại phá hoại mọi thứ.
+Đúng thế, nhưng mà tài liệu trong trường 29 này đưa ra một ví dụ sâu xắc hơn rất nhiều về sự tàn phá của việc đặt xai 1 tiêu.
+Ah vâng, các tắc giả liên hệ đến một câu chuyện cực kỳ thấm thiế trong thần thoại. Chị đang nói đến vua Midas, đúng không?
+Chính là vua Midas. Midas sim cây vị thần một điều ước.
+đó là miến mọi thứ ông ta chạm vào thành vang. Các vị thần đã lập trình chính xác cái mục tiêu đó trong ta và Midas tối đa hoa mục tiêu của mình.
+Kết quả thị sao? Kết quả là một bý kịch. Ông ta chạm vào thức ăn, thức ăn thành vang, không ăn được. Ông ta chạm vào con gái mình của bể biến thành một bức tượng vàng vô chi vô giác.
+và giải thật thêm một tiêu một cách mùa quán. Chính sát, vẫn để không phải là hệ thống AI có ý thức và phản bộ chúng ta nhiều phìm Hollywood, vẫn để là một hệ thống siêu chi tệ.
+sẽ thực thi mục tiêu của chúng ta một cái quái chính xác, tan nhẫn, gạt bộ đi mọi dân dưới đạo đức, hay những lẽ thường tình mà con người không tìm mà võ hết đều vào trong các phướng trình tuấn học.
+Đợi chút, nếu vậy thì lối thoát ở đây là gì. Chúng ta không thể nào ngồi viết ra một dân sách hàng tỷ quý tác kiểu không được ném TV qua cửa số, không được làm hòng đồ đạt cho AI lực.
+Nếu làm vậy, Thì vô hình trung chúng ta lại đâm đầu và sự bụng nổ tổ hợp i hệt như cái thảm hoạ lôi diết của thấp nên 1960.
+Giất nhẹ bến. Giải phát kiến chục quốc lỗi được tác giả định.
+Để không phải xuất ở đây là phải tái định hình hoàn toàn cái cách mà AI nhìn nhận về mục tiêu.
+Tái định hình như thế nào? Thầy vì chào cho cộm máy một mục tiêu tuyệt đổ.
+Bắt nó chạy thuộc mạng, hệ thống AI từng lài phải được thiết kế suy quen sự không chắc chắn.
+Sự không chắc chắn, nghe có vẻ điên ngược lại với toán học nhỉ?
+Thực ra nó lại lấy... là toán học bật cao đấy. Nó phải biết rằng một tư tư thượng là tối đa hoá lợi ích cho con người, nhưng nó đồng thời cũng phải nhận thức bằng toán học rằng nó hoàn toàn không biết chính xác cái lợi ích đó.
+có cụ thể là gì? Em một một siêu chí tuệ ví đại phải thừa nhận sự bối do với không chắc chắn về một đích của chính nó.
+Đúng vậy, đó được gọi là sự khiêm tốn toàn học. Hìm ổn.
+Đó tắc nhân AI có chẳng thái bất định về mục tiêu. Điều đó sẽ tự động sinh ra một động lực tự nhiên để nó hành sự cực kỳ thận chọc.
+Ah! Nếu nó không chắc việc dận phòng tổ bau quốc. Còn việc vứt TV đi hay không, nó sẽ phải dừng lại và sinh phép con người.
+Trần luôn, khá nhẹn này được hiện thống hoá qua một thật toán có tên là học tăng cường ngược.
+"Reinforcement Learning". Thay vì chỉ nhận lệnh tính và chạy, ai sẽ liên tục quan sát các lựa trọn, hàng vi và phản ứng của con người trong thế giới thực.
+Từ đó, nó dùng xác xuất để dịch ngược lại xem một tiêu thực sự hay những giá trị ẩn sâu của chúng ta là gì?
+Quả thực, khi nhìn lại toàn bộ cái tiếng trình này, chúng ta đang...
+thấy một sự lột xác thực sự đáng kinh nhạc. Từ những áo tưởng bán đầu về việc tạo ra các trỗi lô rích khô khăn nhảm bắt chứ con người.
+Rồi đâm sầm và bóng tối của sự bùng nổ tổ hợp, trong sự...
+"Đi giùm xuất những nguồn đồng ai ai" Đúng rồi lại mở giác kỷ nguyên của sự bất định với mạng Bayes và Ma Trận sắc xuất cho đến sự thống trị tuệnh đối của không dàn vách tờ Nhúng Từ
+và và cơ chế tự chủ ý của Mạneron học sâu hiện nay. Ủa thể thấy, mọi bước tiến ví đại nhất của AI không hề sinh ra từ phép thuật, mà nó là kết tinh của những kiến trôi.
+Từ đại số tuyến tính đến vi tích phần xác xuất, toán học chính là hệ thần kinh thực sự của chị tựa nhân tạo hiện đại.
+Và hành trình này thực ra vấn đại. Những mạnh gáp cực kỳ quan trọng để vương tờ chỉ tỏe đa dụng, hãy con gọi là AGI. Những có máy hiện tại, dù tính vì đến đâu, bản chất vẫn đang học cách nhận diện các mẫu thông.
+Chú, chua thực sự hiểu thế giới. Đúng vậy, chúng chưa thực sự thích lập được các mô hình nhân quá sâu sắc về nguyên liếu hoạt động của vật lý thế giới.
+Nên tảng tán học sẽ con phải... và đều đó lại đẩy chúng ta để một nguyệt lý cuối cùng.
+Một hệ quả không thể chánh khỏi khi nói về bài toán học tăng cường ngược mẽn vừa rất tới.
+của h원 kiến tạo những hệ thống siêu việc trong tương lai yêu cầu chúng phải quan sát hành việc của con người để học hỏi và tự căn chỉn theo các giá trị cốt lỗi của chúng ta đúng không?
+Đúng, để chánh vô Vì việc tạo ra những vô mi đá trởi dịch thế giới.
+Nhưng mà hãy thử nhìn sâu và chính sạ hội là người đi. Chúng ta là một giống loại đầy giễ những mâu thuận.
+Chúng ta liên tục thay đợi vưu. Tuyên, xung đột gây gắt về tiêu chuẩn đạo đức giữa các cá nhân, giữa các thế hệ và cả cán nền văn hóa.
+Từ những vấn đề vì mô nhất, đến vì mô nhất, loài ngọt, người không hề có một hệ quý chiếu đồng nhất về những gì được coi là đúng đắn.
+Một điểm mùi rất lớn của nhân loại. Giá chị tối thượng của mình, thì làm sao một cố máy cho dùng nó có xeo vệ đến.
+có thể học và canh chứng xác theo một thứ vô định hình như vậy.
+Một bài toán có lẽ còn khó hơn cả thuật thoát những từ hay cơ chế tự chú ý.
+Có lẽ. Ablực sinh tồn trước siêu chi tựa nhân tạo sẽ buộc loài người phải dài quyết bài tóán can trình giá trị của chính bản thân mình trước tiên.
+Một suy nghĩa mở đầy sức nặng để khép lại việc bóc tác những nền tảng kiến chút sâu sư.
+và tự mình khám phá về những thuật toán đang âm thầm định hình tương lai của chúng ta nhé.
+Cảm ơn mọi người đã đồng hành cùng buổi phấn tích cho. Xin chào nãy.

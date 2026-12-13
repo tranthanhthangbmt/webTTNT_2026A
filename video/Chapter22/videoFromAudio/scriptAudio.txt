@@ -1,0 +1,157 @@
+Trà muốn mọi người, thường khi nói về lập trình máy tình, chúng ta luôn có một sự kỳ vọng, bất rỡ về tính chính xác và mến bạc.
+Đúng vậy, một sự dành mạnh từ trên xuống dưới. Vết một hạm số, cũng cấp đầu vào là phần mềm sẽ nhả ra một kết quả duy nhất có thể dựa đoán được.
+Chính sát nó dống như cái việc chục X qua một chức sương gãy vậy.
+Bác sĩ chỉ cần chỉ bỏ. "Nếu biết nước một chẳng dành trình tấm phí mà nói, nó ở đó và đây là cách chúng ta cố định nó."
+Nhưng mà khi lật mở Trường Hà Mì Hài của Quân Sách, "Artificial Intelligence, a modern approach"
+"Rush" của Stuart Russell và Peter Novich thì chứ mà X-Quan đó ngừng hoạt động theo cách củ mất rồi.
+Giả vâng, đột nhiên chúng ta phải nhìn vào một bối cảnh chân đoán và sự lý thông tin cực.
+"Đó chính là định nghĩa của những vùng nước đục trong học xấu hay còn vợ là Deep Learning để chị."
+Mày móc không còn thực thi những rồng lạnh tuyến tính cơ bản nữa đúng không anh?
+chúng ta cũng cấp dự liệu nhưng không còn định nhé các quý tắc nữa.
+Bản tin của máy đang tự giỏ giảm xây dựa nên các quý lượt ẩn sấu bên trong một câu chút toán học hồng lũ.
+Được rồi, chúng ta hãy cùng mùa xẻ vấn đề này nhé. Trong buổi phấn tích trên sâu hôm nay, những vụ của chúng ta là "gỡ" rồi các khái nhiệm có lỗi của học sâu.
+Vâng! Và đặc biệt là 3 mặn lưới nền tảng tạo nên của cách mặn này.
+Đó là mặn chuyển thẳng, mặn tích chập và mặn hồi quý. Ủa nghe có vẻ đồ sổ đấy để xem...
+Từ từ dõi giống đó hoạt động ra sao, tôi nghĩ chúng ta nên bắt đầu từ nền tảng cơ bản nhất.
+Mạng Neuron chuyển thẳng. Hay là Fit Forward Neuron Networks.
+Y kiến hay. Đây là... và gốc dễ của mọi thứ. Nhưng mà trước tiên, xuất một thời gian dài đã có những cuộc tranh lượng về việc mạo thần kinh dọc hay là mạo sâu sẽ tốt hơn.
+Ah, ý chỉ đang nhắc đến định. lý sắp xì phổ quát đúng không?
+Đúng rồi, tài liệu có giải thích rằng một mạng lưới chỉ cần một lớp ẩn duy nhất nhưng có độ dộng vô hạn thì có thể sắp xì bất kỳ hàm lên tục năng.
+Về mặt tóng học thuần tuy thị định lý đó hoàn tên đúng.
+Một lấp ơn không lâu có thể mô phòng hầu như mọi thứ. Thế thì tôi thông mắc là, nếu mặng nông và dậu đã giải quyết được lý thứt.
+Tại sao người ta lại phải ép dữ liệu đi suyên qua hàng chục thậm chí hăng chăm lấp để tạo thành học sâu làm gì?
+Âu, với lệ nó nằm ở thực tế trình khai. Để làm được cái trình.
+Điều định lý đó nói, số lượng nơi Ron cần thiết sẽ phải bùng nổ theo cập số nhân.
+Tức là nó vượt quá khả năng của bất kỳ của mấy tính nào.
+Chính sáng, nó vượt xa mọi khả năng tinh tóng vượt lý. Cái hai của việc đi sâu thế vì đi dọng là nó giảm lượng nút cần thiết xuống một cách đáng kinh á.
+Bằng cái nào mà nó giảm được vậy anh? Thông qua cơ chế tái xuống các đặc trưng chỉ ạ.
+Đi dụ nhé, ở lớp phân tích đầu tiên, mạng có thể học các nhận diện các đường nét cơ bản nhất.
+Ah, như là đường thẳng, đường công. Đúng rồi, rồi đến lớp thứ hai, nó không thể mất.
+Nó kết hợp luôn các đường nét đó thành các hình khối hình học.
+Oh, ra là vậy. Xong rồi lớp thứ 3 sử dụng lại các hình khối đó để gép thành hình ảnh một con hình.
+Trần luôn, các con đường tính toán dài này cho phép thông tin ở mức độ thấp, tương tác liên tụi nhau.
+Từ đó, nó tạo ra những khái niệm biểu diễn phức tạp của thế giới thực.
+Cũng của mạng này là một đô thị có hướng không tồn hoàn.
+Tức là thông tin chỉ chảy một chiều từ đầu vào, qua các lớp ẩn để tái cố chức dần, dưới chán ra đậu ra.
+Vâng, không có vòng lập nợ. Hãy nha ở đây cả. Sánh rất chực quan.
+Những vấn đề là trình nút nào đúng không? Đúng đấy, thuật toán làm thế nào để biết phải vận chính xác cái nút nào ở tiết cái lấp đầu tiên khi mà cái lỗi dẻ đó chỉ hiện thị ở đầu ra quốc.
+Đó chính là nhiệm vụ của thuật toán Lan Chuyền Ngược, Bạch Propagation này chỉ.
+Nó kết hợp với phương pháp giảm độ dốc, từc là Gradient Decent.
+Giảm độ dốc nghe như việc đi xuống nuối. Khiều kiểu thế, khá niệm cô lỗi đầy nằm ở một nguyên tạc tính đạo hạm rất cơ bản trong giải tích.
+Đó là quy tắc chội. Anh có thể giải thích rõ hơn một chút được không?
+Đơn giản là khi chúng ta có lỗi ở đầu dài. Thật toán sẽ tính đạo hàm của hàm lỗi đó.
+Độ rốt của đạo hàm chỉ ra hướng cần thay đôi để giảm thiểu lỗi số mức thách nhất.
+Ah, hiểu rồi. Và bằng quý tắc chú ấy, nó chú ấy. Tuyền gược cái độ giúp này qua từng lớp 1, nhưng các đạo hạm lại với nhau để phân bộ chách nhiệm của cái lỗi đó.
+Nhớ là nó biết đích sát nơi ròn nào ở lớp nào đã gây ra tiếng giả để mà trình lại chọn.
+Chính xác, dùng đạo hạm để chật dân xuống cái điểm thấp nhất của hạm lỗi.
+Ở hoàn đã, nhưng nếu các kết nối giữa các nốt vạn chỉ thuần tưới là phép nhân và phép gộng các con số, thì...
+thì dù bạn điều khiển có cả nhiệm lớp đi nữa. Thì về mặt đại số, toàn bộ mạng lưới đó vẫn có thể bị gộp lại thành một phương trình tuyến tính duy nhất.
+Chị định nói thế đúng không? Giảnh, đúng rồi. Nó gộp lại.
+Điều thú vị ở đây là, nếu chỉ dùng phép tính, tuyến tính, mạnh lứa của chúng ta sẽ phẳng lì, nó sẽ mất hoàn toàn khả năng giải quyết các bài toán phức.
+Vậy, tài liệu giải quyết vấn đề này thế nào? Đó là lý do tài liệu nhấn mạnh vài cho à sống còn của các hạm kích hoạt phi tuyến tính, như là "Hạm Relu" "Sig Moi"
+hay là tăng. Chức năng của mấy hạm này là gì về anh? Chức khi một neuron để tổng giá trị tính được sang lước tiếp theo, nó bắt bột phải đưa giá trị đó qua một hạm phít.
+Sự phi tuyến tính này bể không không dàn giữ liệu ở mỗi bước.
+Ah, tức là thay vì chỉ vẽ những đường thẳng cháo nhau đơn điều để phân lại giữ liệu.
+Thì toàn bộ mô hình có tìm. thể vẽ ra được những dành giới phân loại uống lượng, cực kỳ phức tạp để bao bọc lấy các cộng dưới liệu.
+Đó tính đã giải quyết được bày tói phân loại. Nhưng mà nó chỉ tốt với một số giảnh giữ liệu thôi.
+Khi hệ thống này đối mặt với Quymu của hình ảnh, thì cấu chúc này lập tực vấp nhả.
+tại sao lại vấp nả, y Anh là mạng chuyên thẳng có định ly sắp xỉ phụ quát và làm được mọi thứ các mà tại sao chúng ta lại cần phát minh ra mạng mối cho hình ảnh?
+Chuyết cứu tính toán tham số xem. Một bức ảnh mầu một mề gà bức xeo không hề lớn đối với mắt chúng ta, đúng không?
+Giả vâng, ảnh độ phân giải thất mà. Nhưng nếu đầy nó vào một mạng chuyển thẳng, Nơi mà mọi điểm ảnh phải kết nối với mọi nút ở lớp tiếp theo, thì sự bùng nổ tham số chở nên mất kiểm soát hoàn toàn.
+Cũ thể là bao nhiêu tham số? Chúng ta đang nói đến con số 9.
+Cái anh ngàn tì chọng số chỉ cho diên lớp đầu tiên thôi đấy.
+Chỉ nghiên tì, chắc chắn là không có phần cứng nào chiệu nổi lượng tham số không lô đó rồi.
+Đó là một dào cảnh chi mặn. Đặc trưng cốt lỗi của hình hạnh là tính liền kể không dàn.
+Nhớ là sao cơ, không dàn này? Đúng vậy. Vì thế, các nhà khoa học phải tìm ra một câu chút hoàn toàn mới.
+và đó là lúc mạng nơi ròn tích chạp ra đời. Tức là CNN Đéa.
+Convolutional neural networks. Vâng, thay vì cố gắng nhìn toàn bộ một chiệu điểm ánh cùng một lúc.
+Sìa nền dế hạn các kết nối vào những vùng cuộc bộ. Sử dụng một má chạy nhỏ, gọi là bộ lọc, hay là cơ nổ đúng không?
+Trần luôn, và nó thực hiện cái gọi là phép tón tích chập.
+Nếu hình dùng phép tích chập này, tôi thấy nó khá giống như việc cầm một chức kính lúc, chượt dần, do từng chút một chế một bức tranh khẩn lâu.
+Sự sỏ sánh rất hay, do để... để tìm một họ tiết cực kỳ củ thế.
+Kể như tìm do của một con mèo chẳng hạn, thay vì cố nhìn cả bức tranh chang lớn cùng lúc.
+Giả, và nếu chúng ta liên cách điều này với bức tranh toàn cành, Điều làm đến sức mạnh của chứ kinh lúc đó chính là cơ chế chia sẻ chọn số.
+Chia sẻ chọn số hoạt động như thế nào vậy? Dù cái bộ lọc đó trượt qua hàng trăm ngàn vùng khác nhau trên bức ảnh.
+Nó vẫn chỉ sử dụng một tập hợp trong số duy nhất thôi. Oh, tức là nếu bộ lọc cần một má chận 3,3 tương đương chính trong số để nhận diện cái dấu mèo.
+Thì mạng lưới chỉ cần hợp. Học đúng chính con số đó và áp dụng quét cho toàn bộ bức ảnh.
+Từ vời, chính nghìn tỉ tham số đột nhân thú hẹp lại chỉ còn vài ngàn.
+Đúng vậy, nó giải quyết chiệt để sự bùng lộ tham số. Thêm vào đó, việc tái sử dụng bộ lọc tạo ra cái gọi là "tính bất biến không dàn".
+Nhĩa là cho dụ con mèo nằm ở góc trên bên trái, hay đang chỗ nửa góc dưới bên phải không hình thì.
+thì kênh lúc có chứa chiếm trong số đó, khi chượt qua, đều sẽ phát tín hiệu nhận diện chiến xác hình dán kế râu.
+Cơm ảnh này, nhận ra một cái dâu bé xíu. không giúp mấy tính nhận ra toàn bộ con mèo được.
+Đó là Lý Zo CNN có thêm các lớp gục. Hay còn gọi là Pulling Layers.
+Nó hoạt động như một cơ chế giảm kích thức hiện ảnh đúng không?
+Vâng, nếu ở lớp đầu tiên, chức kính lúc tập trung vào từng chi tiết VIMO, thì qua một lớp gộp, độ phân giải của bản đổ đặc trưng bị giảm xuống, nó loại bỏ các chi tiết thừa.
+và giữ lại tín hiệu mạnh nhất. Ở các lớp sâu hơn, quý trình tích chậm và gộp này lặp lại.
+Dống như việc chúng ta lùi lại vài bước để nhìn toàn cảnh bất tranh nhỉ.
+Chính sát, các nơi rò nở lợi. Lớp sầu nhất lúc này, thực chất đang nhìn bao quát một vùng cực kỳ dộng lớn trên bức ảnh gốc.
+Nó cho phép mạng nhận diện đối tiệng cho dù to hay nhỏ.
+Nguồn cảm hứng cho cái thiết kế này cũng rất thú vị. Theo như tài liệu, cấu chút phân cấp này, vay mượn trực tiếp từ vỏ náo thị dát của động vật có vũ.
+Đúng thế. Cách tế bầu thành kinh sinh học cũng sở hữu các trường.
+Bằng cách app của máy học, qua các trường tiếp nhận mở dòng dần, CNN đã khéo léo đưa kiến thức tiên nghiệm về cố chút huyên học vào máy tính.
+Bến các phép tính này thành các mảng đã chiều không lâu để trạch trên GPU đã biến CNN thành vị vô độc tôn của sử lý hình an tính.
+Vâng, khóa chặt không dân. Để mới là phần thực sự thú vị này.
+Hình ảnh là một không dàn tính, xía nên làm rất tốt. Nhưng ngôn ngữ, giọng nói hay chối sự kiện thi sao?
+Thế giới thực luôn chuyện động mà. Đúng. Nghiễ của từ thứ 10/4 trong câu, hoàn toàn có thể phụ thuộc và từ đầu tiên.
+Các mô hình CNN không hề có khái niệm về thứ tự. Hãy chỉ nhớ.
+Đây là lúc giới hạn kiến chút phải được pháo vỡ một lần nữa với mạng nơi ròn hồi quý.
+Tức là RNN. Mạng hồi quý giải quyết bài tóán thời gian như thế nào vậy anh?
+Bằng cách giới thiệu các vòng lập đi cềm với độ chế chạy.
+Ở Aranen, kết quả tính toán tại một bước thời gian sẽ không bị chôi tuật đi.
+Tức là nó được giữ lại. Vâng, giữ lại thành một... chẳng thái ẩn, chẳng thái này lập tức được đưa ngược trở lại làm đầu vào cho chính cái neuron đó ở bước thời gian tiếp theo.
+Ú, vậy cái chẳng thái ẩn đó đóng phải trò như một buộc nhớ của mạng.
+Đúng rồi. Thông tin từ quá khứ được quận lại và quen theo dòng trẻ thời gian.
+Hơn nữa, việc chia sẻ chung một bộ chọn số, dúc RNN sử lý đừng những câu văn rù dài hay ngắn.
+Tuyệt vời, nhưng mà theo tôi biết, R&N cơ bản vẫn tồn tại một tử huyệt rất lớn.
+Chị đang muốn nói đến thiên kiến gửa cảnh gần, đúng không?
+Xou chú ấy qua khoảng cách thời gian quá xa. Thì chí nhờ đó bên mất.
+Thực ra, ngủng ngốc của sự quyền lắng này lại quay về với nguyên tắc lan chuyển ngược mà ta nói lúc nãy.
+Cái quý tắc chúa, giả. Thay vì... Vậy, nếu tính đạo hàm lùi về quá khứu quan 50 bức thời gian thì sao?
+Thì ta đang nhìn liên tiếp 50 kênh. Độ giốc lại với nhau.
+Giả sử, độ giốc là không phải một. Nhân không phải một với chính nó 50 lần, thì con số đó tiến thẳng với không.
+Ah, đây chính là vấn đề tiêu biến phía. Huan toàn chính xác, tí niệm báo lỗi sẽ bị chịp tiêu Huan toàn trước khi kịp quay về các bước thời gian bàn đầu để điều trình chọn số.
+Mạng không cách nào học đồng mối liên hệ xa cả? khá giống cho cho tâm sau thách bản của điện nhỉ?
+Ôi một phép so sánh quá trận, chỉ có thể giải thích tiêm không?
+Khiều như khi thông tin phải chuyển tai liên tục qua 50 người, Mỗi người...
+người đánh giơi một chút thông tin do nhiễu loạn, đến người cuối cùng, thông việc ban đầu biến thành một mỡ âm thanh vô nghĩa.
+Mạng bộ như ngãn hạn dài, hề còn gọi là "AUSTM đã ra đời".
+như việc mỗi người chơi cầm một cuốn số tay nhỏ vậy. - Oh, số tay?
+Vâng, họ có các quý tác riêng biệt để quất định xem nên ghi lại những từ khoa quan trọng nào và bỏ qua những tiếng ổn.
+ổn không cần thiết trước khi chuyển quấn sổ trong người tiếp theo.
+Tôi rất thích kỳ anh dụ này của chị. Thực chất, quấn sổ tay đó trong kiến chúc "LSTM" chính là "Chẳng Thái O" nhớ.
+Còn các quý tác quyết định ghi chép thì sao? Đó là nhờ nó xử hữu một hệ thông các cầng đóng mở linh hoạt.
+Có cầng quên để xem xét chẳng thái cuũ và vít bỏ thông tin thừa.
+Và chắc chắn là... có cộng nạp để quyết định xem thông tin mới, có nắng để cập nhật vào quấn sổ không?
+Dạ đúng. Trạng thái ô nhớ này cũng một đường băng riêng biệt, chạy thẳng tấp, suyên xuất.
+chũi thời gian, với rất ít tưởng tác nhận chia. Đừng băng dân biệt đó, đón vay trò như một cao tốc thông tin, cho Fab Gradient chuyển ngược đi hàng trăm bước mà không bị bào mòn.
+và LSTM chính là chức chiều khóa mở ra kỳ nguyên chưa từng có cho sự lý ngôn ngữ tự nhiên.
+Thật đáng kinh ngạc, sau khi đã hiểu các công cộng này, hay xem chúng đã xây dựng Tại sao thế giới lại phát cuồng video learning trong hơn một thập kỳ qua?
+Sự kiện buộc nổ có lẽ là "Quật thị ImageNet" năm 2012. Ah, mô hình.
+Nó đã giáng một đòn tróng váng vào các thuật toán thị dát truyền thống, kéo tỷ lý.
+để lỗi giảm từ trên 25% xuống còn 15.3% Nó không chỉ cải thiện mà thực sự đẹp bẹp cao phương pháp của Đến nay thì các hệ thống xe tự lạc đã như Waymo đã có thể nhận diện người đi bộ theo thời gian thực luôn rồi.
+Vâng, và trong sử lý ngôn ngữ tự nhiên, bước nhỉ vọt cũng mang tính cách mạng không kém, thông qua các biểu giống.
+Cái kị sư không còn phải gõ từng quý tăng ngựa pháp nữa.
+Có trên học này rất thang lịch, mạng lưới liên tục được nạp các câu văn bị khuế tử và nhiệm vô tử.
+của nó là dự đoán từ còn thiếu. Còa quá trình đó, nhưng từ có bối cảnh giống nhau bị kéo lại gần nhau trong không dàn toán học.
+Ví dụ như hệ thống học được dàng sau chữ mua. 2 pào thì đáp án tiếp theo xác xuất cao là quả táo, chứ không thể nào là nguyên tố phóng sạch thorium được.
+Mặc dù có máy không hề biết vị của các táo là gì, cố chúc toán học của mình.
+bạn lấy phản ánh hoàn toàn mối quan hệ ngữ nghĩa. Cực kỳ ấn tượng với khả năng học đồ cuối của hệ thống, chúng ta không cần phải dạy mấy tính nhận diện đặt chương nữa.
+Chỉ cần nab dữ liệu thống. và nhận đáp án nó tự học ra mọi thứ.
+Đó cũng là sức mạnh đằng sau các cộng máy cho game Atari xuất sắc hệ hệ thống Anfago đánh bại nhà vô định cỡ vầy thế giới.
+Sức mạnh thực sự đến từ sự kết hợp của ba yêu tố. Thật toán được cải thiện, phần cứng mạnh mẽ như GPU, và đơn nhân là lượng dữ liệu khổng lồ biết đây tả đúng không anh?
+Giả chuẩn luôn. Bà khối cách này đã định hình lại hoàn toàn cách con người tướng tác với dữ liệu.
+Tóm lại một chút, mạng chuyến thẳng là nền tàng, "Sians thống chị không dân và hình ảnh", còn "Ianen" hay...
+Này, LSTM thì làm chủ thời gian và chội ngôn ngữ. Tổng tắt rất chính xác.
+Vậy, tất cả những điều này có ý nghĩa gì đối với chúng ta.
+Ờ, điều này đặt ra một câu. và cũng là một điểm bất ngờ từ tài liệu gốc.
+Đó là các ví dụ đối nghỉ. Ví dụ đối nghỉ cứ. Ngày có vẻ như một lỗ hợp nhé.
+Giả thực sự. Mặc dù mạng học sâu có sức mạnh vật chội, nhưng chúng ta có thể đánh lừa chúng, phân loại sai hoàn toàn.
+Đánh lừa bằng cách nào cơ? Chỉ cần thấy đổi mặt. một vài biết xeo nhỏ mà mất người không thể nhận ra.
+Một mô hình đang nhận diện chính xác một con lợn với độ tự tin 99% có thể đột nhiên tuyên bố chắc nịch đó là một...
+Đúng rồi, một chức mấy bay 100% Wow! Điều này làm tôi nhớ lại bức ảnh X-QAN Y tế ban đầu Nếu AI chỉ ra chính sắc khối u, nhưng lại giữa trên các ví dụ đối nghiệp thì sao?
+Giết có thể, nó đang đưa ra kết loạn giữa trên một cụp nhẫu loạn của các đều mạnh tinh cỡ xuất hiện đồng thời trong bộ dữ liệu hút liện.
+Chứ không thực sự hiểu, cậu chút khối u. Nó chứng minh dàng mạng lưới sâu, nhìn và hiểu thế giới theo những cách rất rất khác so với con người.
+Và... Chúng đang nhìn thế giới qua những lăng cơ. Kính thống kênh ngoại lai mà náo bộ chúng ta viện viện không thể đồng bộ được.
+Một suy nghĩ thực sự gợi mở. Lượng máy móc có thực sự hiểu những gì chúng đang làm, hay chỉ là những hệ thống đêm đống.
+Một tinh vi nhất lịch sử. Có lẽ, thính giả của chúng ta sẽ tự gõ câu trả lời cho riêng mình.
+Cảm ơn mọi người đã đồng hành cùng mùi phân tích trên so hôm nay, hẹn gặp lại ở những chủ đề tiếp theo.
