@@ -34,3 +34,4 @@
   * [Chapter 27 Computer Vision](chapters/chapter_27_computer_vision.md)
   * [Chapter 28 Philosophy, ethics, and safety of AI](chapters/chapter_28_philosophy%2C_ethics%2C_and_safety_of_ai.md)
   * [Chapter 29 The future of AI](chapters/chapter_29_the_future_of_ai.md)
+* [🎓 Ôn tập & Thi cuối kỳ](chapters/kiem_tra_cuoi_ky.md)
