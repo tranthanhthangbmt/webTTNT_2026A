@@ -25,43 +25,43 @@ window.TIMELINE_DATA = {
     {
       "start": 302.81,
       "end": 393.37,
-      "slide": 6,
+      "slide": 5,
       "title": "12.2 Ký hiệu Xác suất Kolmogorov & Vấn đề Định tính (Lười biếng vs Thiếu hiểu biết)"
     },
     {
       "start": 393.37,
       "end": 650.09,
-      "slide": 11,
+      "slide": 10,
       "title": "12.5 Định lý Bayes: Bài toán Viêm màng não & Cổ cứng (Xác suất 0.14%)"
     },
     {
       "start": 650.09,
       "end": 892.31,
-      "slide": 7,
+      "slide": 6,
       "title": "Xác suất Nhân quả (Causal 70%) vs Chẩn đoán (0.14%) & Quy tắc Điều kiện hóa"
     },
     {
       "start": 892.31,
       "end": 1058.04,
-      "slide": 8,
+      "slide": 7,
       "title": "Bảng Phân phối Đồng thời (Full Joint) & Bùng nổ 2ⁿ Trạng thái (Fig 12.3)"
     },
     {
       "start": 1058.04,
       "end": 1187.47,
-      "slide": 9,
+      "slide": 8,
       "title": "12.4 Tính Độc lập Có điều kiện: Giảm O(2ⁿ) xuống O(n) Tham số"
     },
     {
       "start": 1187.47,
       "end": 1294.5,
-      "slide": 12,
+      "slide": 11,
       "title": "12.6 Mô hình Naive Bayes: Bộ lọc Thư rác 'Miễn phí' vs 'Cuộc họp' (99%)"
     },
     {
       "start": 1294.5,
       "end": 1418.81,
-      "slide": 16,
+      "slide": 15,
       "title": "Tóm tắt Chương 12 & Câu hỏi Triết học về Sự 'Ngây thơ Có chủ đích'"
     }
   ],
