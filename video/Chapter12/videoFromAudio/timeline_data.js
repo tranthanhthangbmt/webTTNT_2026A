@@ -2,67 +2,97 @@
 window.TIMELINE_DATA = {
   "audio": "Ai_Ch_12_AI_học_cách_đoán_bằng_xác_suất.mp3",
   "duration": 1418.81,
-  "totalSlides": 16,
+  "totalSlides": 40,
   "scenes": [
     {
-      "start": 0.0,
-      "end": 66.82,
       "slide": 1,
-      "title": "Mở đầu: Chương 12 — Bịt mắt Nấu ăn & Ảo tưởng Nhị phân Đúng/Sai"
+      "start": 0.0,
+      "end": 66.8,
+      "title": "Mở đầu: Chương 12 — Định lượng Sự Không chắc chắn"
     },
     {
-      "start": 66.82,
-      "end": 137.55,
       "slide": 2,
-      "title": "Tổng quan Chương 12: Định lượng Sự Không chắc chắn (AIMA 4e)"
+      "start": 66.8,
+      "end": 170.0,
+      "title": "12.1 Tại sao Tác tử cần đối mặt với Sự không chắc chắn?"
     },
     {
-      "start": 137.55,
-      "end": 302.81,
       "slide": 3,
-      "title": "12.1 Hành động Dưới sự Không chắc chắn & Lỗ hổng Chẩn đoán Y tế Logic"
+      "start": 170.0,
+      "end": 302.8,
+      "title": "12.1 Thất bại của Logic Cổ điển trong Chẩn đoán Y tế"
     },
     {
-      "start": 302.81,
-      "end": 393.37,
-      "slide": 5,
-      "title": "12.2 Ký hiệu Xác suất Kolmogorov & Vấn đề Định tính (Lười biếng vs Thiếu hiểu biết)"
+      "slide": 4,
+      "start": 302.8,
+      "end": 393.4,
+      "title": "12.1 Vấn đề Điều kiện hóa & Xác suất như Mức độ Tin tưởng (80%)"
     },
     {
-      "start": 393.37,
-      "end": 650.09,
-      "slide": 10,
-      "title": "12.5 Định lý Bayes: Bài toán Viêm màng não & Cổ cứng (Xác suất 0.14%)"
+      "slide": 24,
+      "start": 393.4,
+      "end": 443.1,
+      "title": "12.5 Định lý Bayes (Bayes' Rule): Trái tim của Suy luận"
     },
     {
-      "start": 650.09,
-      "end": 892.31,
-      "slide": 6,
-      "title": "Xác suất Nhân quả (Causal 70%) vs Chẩn đoán (0.14%) & Quy tắc Điều kiện hóa"
+      "slide": 26,
+      "start": 443.1,
+      "end": 650.1,
+      "title": "12.5 Ví dụ Kinh điển: Viêm màng não & Cổ cứng (0.14%)"
     },
     {
-      "start": 892.31,
-      "end": 1058.04,
-      "slide": 7,
-      "title": "Bảng Phân phối Đồng thời (Full Joint) & Bùng nổ 2ⁿ Trạng thái (Fig 12.3)"
+      "slide": 25,
+      "start": 650.1,
+      "end": 892.3,
+      "title": "12.5 Tri thức Nhân quả (70%) vs Tri thức Chẩn đoán (0.14%)"
     },
     {
-      "start": 1058.04,
-      "end": 1187.47,
-      "slide": 8,
-      "title": "12.4 Tính Độc lập Có điều kiện: Giảm O(2ⁿ) xuống O(n) Tham số"
+      "slide": 13,
+      "start": 892.3,
+      "end": 962.4,
+      "title": "12.3 Phân phối Đồng thời Đầy đủ (Full Joint — Fig 12.3)"
     },
     {
-      "start": 1187.47,
+      "slide": 19,
+      "start": 962.4,
+      "end": 1058.0,
+      "title": "12.3 Nhược điểm của Bảng Đồng thời: Bùng nổ Tổ hợp O(2ⁿ)"
+    },
+    {
+      "slide": 22,
+      "start": 1058.0,
+      "end": 1128.1,
+      "title": "12.4 Tính Độc lập Có điều kiện (Conditional Independence)"
+    },
+    {
+      "slide": 23,
+      "start": 1128.1,
+      "end": 1187.5,
+      "title": "12.4 Hiệu quả của Độc lập Có điều kiện: Giảm O(2ⁿ) xuống O(n)"
+    },
+    {
+      "slide": 31,
+      "start": 1187.5,
+      "end": 1250.0,
+      "title": "12.6 Ứng dụng Thực tế: Phân loại Văn bản & Lọc Thư rác (Spam)"
+    },
+    {
+      "slide": 32,
+      "start": 1250.0,
       "end": 1294.5,
-      "slide": 11,
-      "title": "12.6 Mô hình Naive Bayes: Bộ lọc Thư rác 'Miễn phí' vs 'Cuộc họp' (99%)"
+      "title": "12.6 Ví dụ Tính toán Naive Bayes: 'Miễn phí' vs 'Cuộc họp'"
     },
     {
+      "slide": 39,
       "start": 1294.5,
+      "end": 1366.9,
+      "title": "Tổng kết Bảng Công thức Cốt lõi Chương 12 (Ôn thi)"
+    },
+    {
+      "slide": 40,
+      "start": 1366.9,
       "end": 1418.81,
-      "slide": 15,
-      "title": "Tóm tắt Chương 12 & Câu hỏi Triết học về Sự 'Ngây thơ Có chủ đích'"
+      "title": "Tóm tắt Chương 12 & Hướng tới Chương 13 (Mạng Bayes)"
     }
   ],
   "captions": [
