@@ -1,0 +1,188 @@
+Slide 1: CHƯƠNG 12: ĐỊNH LƯỢNG SỰ KHÔNG CHẮC CHẮN
+Người 1: Chào các em! Ở các chương trước về Logic, chúng ta đã xây dựng cho AI một thế giới "Tất định" — nơi mọi mệnh đề chỉ có hai trạng thái rõ ràng là Đúng hoặc Sai. Nhưng bước ra đời thực, thế giới luôn đầy rẫy những biến số bất ngờ và sự mù mờ. Hôm nay, trong Chương 12, chúng ta sẽ học cách giúp AI định lượng sự không chắc chắn bằng ngôn ngữ của Xác suất học.
+Người 2: Dạ thưa thầy, nghĩa là thay vì bắt máy tính khẳng định chắc nịch 100 phần trăm, ta dạy nó cách ước lượng khả năng xảy ra giống như con người vẫn cân nhắc rủi ro mỗi ngày đúng không ạ?
+Người 1: Chính xác luôn! Chương 12 gồm 7 phần mạch lạc: từ 12.1 hành động bất định và lý thuyết quyết định, 12.2 ký hiệu và tiên đề xác suất, 12.3 phân phối đồng thời, 12.4 tính độc lập, 12.5 Định lý Bayes, 12.6 Naive Bayes, đến 12.7 đưa Tác nhân Xác suất trở lại hang động Wumpus.
+
+
+Slide 2: 12.1 TẠI SAO TÁC TỬ CẦN ĐỐI MẶT VỚI SỰ KHÔNG CHẮC CHẮN?
+Người 1: Có 3 nguyên nhân cốt lõi khiến tác tử thông minh không thể sống bằng Logic thuần túy. Thứ nhất là quan sát bán phần: cảm biến luôn bị che khuất hoặc nhiễu, như bác sĩ không thể nhìn xuyên thấu vào tủy răng chỉ bằng mắt thường. Thứ hai là tính không tất định: cùng một hành động nhưng môi trường phản ứng khác nhau. Thứ ba là sự phức tạp của thế giới thực khiến ta không thể liệt kê hết mọi quy luật.
+Người 2: Em thấy ngay cả chuyện đi ra sân bay cũng vậy thầy ạ: khởi hành trước 90 phút thì bình thường dư sức kịp, nhưng vẫn có thể kẹt xe hay nổ lốp bất ngờ.
+Người 1: Đúng rồi! Vì thế AI phải hành động dựa trên mức độ có thể xảy ra kết hợp với mức độ quan trọng của hậu quả, chứ không thể chờ chắc chắn 100 phần trăm mới đi.
+
+
+Slide 3: THẤT BẠI CỦA LOGIC CỔ ĐIỂN TRONG CHẨN ĐOÁN Y TẾ
+Người 1: Giáo trình lấy một ví dụ kinh điển trong nha khoa. Nếu ta viết luật Logic bậc nhất là "Đau răng suy ra Sâu răng", câu này lập tức sai vì đau răng có thể do viêm nướu, áp xe, răng khôn mọc lệch hay thậm chí viêm xoang. Muốn sửa cho đúng, ta phải nối chữ "Hoặc" dài vô tận. Còn nếu đảo ngược lại thành "Sâu răng suy ra Đau răng" cũng sai nốt, vì rất nhiều lỗ sâu răng chưa chạm tủy không hề gây đau.
+Người 2: Vậy tại sao chúng ta không cố liệt kê hết mọi ngoại lệ đó vào hệ thống logic thưa thầy?
+Người 1: Sách chỉ ra 3 rào cản khiến việc đó bất khả thi: một là Sự lười biếng (tốn quá nhiều công sức liệt kê vô hạn ngoại lệ), hai là Thiếu hiểu biết lý thuyết (y học chưa biết hết mọi cơ chế bệnh), và ba là Thiếu hiểu biết thực tế (không thể làm mọi xét nghiệm trên một bệnh nhân).
+
+
+Slide 4: XÁC SUẤT NHƯ MỨC ĐỘ TIN TƯỞNG (DEGREE OF BELIEF)
+Người 1: Để vượt qua bế tắc, ta chuyển từ chân lý Đúng-Sai sang gán một con số trong đoạn từ 0 đến 1 biểu thị mức độ tin tưởng. Ví dụ: bác sĩ tin 80 phần trăm bệnh nhân đau răng là do sâu răng. Lưu ý rất quan trọng trong giáo trình: xác suất ở đây không nói bản thân chiếc răng có ngẫu nhiên hay không, mà phản ánh trạng thái tri thức hiện tại của tác tử.
+Ta phân biệt hai khái niệm: xác suất tiên nghiệm là niềm tin ban đầu trước khi có bằng chứng mới, ví dụ xác suất sâu răng chung là 0 phẩy 2; còn xác suất hậu nghiệm là niềm tin sau khi đã có bằng chứng, ví dụ khi biết thêm bệnh nhân bị đau răng thì khả năng sâu răng tăng lên 0 phẩy 6.
+
+
+Slide 5: TÍNH HỮU DỤNG (UTILITY) & LÝ THUYẾT QUYẾT ĐỊNH
+Người 1: Nhưng biết xác suất thôi chưa đủ để hành động. Nếu đi máy bay, trễ chuyến bị phạt rất nặng âm 1000 điểm, chờ sớm một chút chỉ bất tiện âm 10 điểm, còn đến kịp được cộng 100 điểm. Con số điểm thưởng phạt đó gọi là Tính hữu dụng U.
+Từ đây ta có phương trình nền tảng: Lý thuyết Quyết định bằng Lý thuyết Xác suất cộng với Lý thuyết Hữu dụng. Một tác tử hợp lý phải tuân theo nguyên lý Mờ E U — Tối đa hóa Hữu dụng Kỳ vọng: lấy xác suất của từng kết quả có thể xảy ra nhân với giá trị hữu dụng tương ứng, cộng lại rồi chọn hành động có tổng kỳ vọng cao nhất.
+
+
+Slide 6: KIẾN TRÚC TÁC NHÂN DỰA TRÊN TIỆN ÍCH (FIGURE 12.1)
+Người 1: Quan sát Hình 12.1 trên slide, đây là sơ đồ bộ não của một tác nhân sử dụng lý thuyết quyết định. Dữ liệu từ Cảm biến đi vào giúp tác nhân cập nhật Trạng thái niềm tin xác suất về thế giới hiện tại. Khối Đánh giá Lợi ích sẽ cho biết mức độ mong muốn của từng trạng thái kết quả. Cuối cùng, bộ phận Ra quyết định tổng hợp cả hai nguồn này để chọn ra hành động tối ưu đưa tới bộ truyền động.
+
+
+Slide 7: THUẬT TOÁN TÁC NHÂN LÝ THUYẾT QUYẾT ĐỊNH (DT-AGENT)
+Người 1: Về mặt lập trình, hàm Dê-Tê gạch ngang Agent hoạt động theo một vòng lặp 4 bước rất gọn. Bước 1: cập nhật trạng thái niềm tin dựa trên hành động vừa làm và nhận thức mới thu được. Bước 2: tính toán xác suất các kết quả có thể xảy ra cho từng hành động ứng viên. Bước 3: chọn hành động mang lại hữu dụng kỳ vọng cao nhất. Bước 4: trả về hành động đó. Điểm khác biệt lớn nhất với tác nhân logic là nó duy trì một phân phối xác suất liên tục thay vì chỉ một tập trạng thái Đúng-Sai cứng nhắc.
+
+
+Slide 8: SỰ BẤT NHẤT TRONG NIỀM TIN & CƯỢC CHẮC THUA (DUTCH BOOK)
+Người 2: Thưa thầy, lỡ một hệ thống AI tự gán xác suất theo cảm tính mà không tuân theo quy tắc toán học nào thì có sao không ạ?
+Người 1: Sẽ gặp thảm họa gọi là Dutch Book trong Hình 12.2 đấy em! Định lý Ramsey–de Finetti chứng minh rằng nếu niềm tin của một tác tử vi phạm các tiên đề xác suất — ví dụ vừa tin trời mưa 60 phần trăm lại vừa tin trời không mưa cũng 60 phần trăm, cộng lại thành 120 phần trăm — thì đối thủ luôn có thể thiết kế một bộ kèo cược khiến tác tử đó chắc chắn thua lỗ tiền bất kể thời tiết thực tế ra sao. Đó là lý do AI bắt buộc phải tuân thủ nghiêm ngặt toán xác suất.
+
+
+Slide 9: 12.2 KÝ HIỆU XÁC SUẤT CƠ BẢN: KHÔNG GIAN MẪU & BIẾN CỐ
+Người 1: Sang mục 12.2, ta chuẩn hóa ngôn ngữ toán học. Đầu tiên là Không gian mẫu Ô-mê-ga, tập hợp mọi thế giới khả thi — tức mọi kết quả chi tiết có thể xảy ra, xung khắc từng đôi và đầy đủ. Ví dụ tung hai đồng xu thì Ô-mê-ga có 4 kết quả, gieo hai xúc xắc có 36 kết quả.
+Mỗi thế giới khả thi ô-mê-ga nhỏ đều có xác suất nằm từ 0 đến 1, và tổng xác suất của toàn bộ không gian mẫu luôn bằng 1. Một biến cố hay mệnh đề phi chính là tập con của Ô-mê-ga, và xác suất của phi bằng tổng xác suất của tất cả các thế giới khả thi làm cho phi đúng.
+
+
+Slide 10: BIẾN NGẪU NHIÊN (RANDOM VARIABLES) & PHÂN PHỐI
+Người 1: Trong AI, ta mô tả thế giới bằng các Biến ngẫu nhiên, viết hoa chữ cái đầu như Cavity hay Weather. Biến Boolean chỉ nhận 2 giá trị Đúng hoặc Sai; biến Rời rạc nhận một tập giá trị hữu hạn như Thời tiết gồm nắng, mưa, nhiều mây, tuyết; còn biến Liên tục nhận giá trị số thực như Nhiệt độ.
+Các em nhớ phân biệt hai cách viết trên slide: Pê thường viết hoa kèm giá trị cụ thể là một con số đơn lẻ, còn Pê in đậm kèm tên biến là cả một vector phân phối xác suất cho mọi giá trị của biến đó, với tổng các phần tử luôn bằng 1.
+
+
+Slide 11: CÁC TIÊN ĐỀ KOLMOGOROV & HỆ QUẢ QUAN TRỌNG
+Người 1: Toàn bộ lý thuyết xác suất hiện đại đứng trên 3 tiên đề Kolmogorov rất ngắn gọn. Tiên đề 1: xác suất mọi mệnh đề luôn nằm từ 0 đến 1. Tiên đề 2: mệnh đề luôn đúng có xác suất 1, luôn sai có xác suất 0. Tiên đề 3 là quy tắc cộng: xác suất của a hoặc b bằng xác suất của a cộng xác suất của b, trừ đi phần giao nhau là xác suất của a và b để tránh đếm trùng.
+Từ 3 tiên đề này, ta suy ra ngay quy tắc phần bù: xác suất phủ định của a bằng 1 trừ xác suất của a; và quy tắc phân hoạch đầy đủ.
+
+
+Slide 12: XÁC SUẤT CÓ ĐIỀU KIỆN, QUY TẮC SẢN PHẨM & QUY TẮC CHUỖI
+Người 1: Khi đã biết chắc bằng chứng b xảy ra, không gian mẫu thu hẹp lại chỉ còn các thế giới mà b đúng. Khi đó, xác suất có điều kiện Pê của a khi biết b bằng xác suất đồng thời của a và b, chia cho xác suất của b.
+Nhân chéo hai vế, ta thu được Quy tắc Sản phẩm cực kỳ quan trọng: xác suất đồng thời của a và b bằng Pê của a khi biết b nhân Pê của b, và cũng bằng Pê của b khi biết a nhân Pê của a. Mở rộng quy tắc này cho n biến liên tiếp nhau, ta có Quy tắc Chuỗi dùng để phân tích mọi xác suất đồng thời nhiều chiều.
+
+
+Slide 13: 12.3 PHÂN PHỐI ĐỒNG THỜI ĐẦY ĐỦ (FULL JOINT DISTRIBUTION)
+Người 1: Sang mục 12.3, Hình 12.3 minh họa Bảng phân phối đồng thời đầy đủ cho thế giới nha khoa gồm 3 biến Boolean: Đau răng (Toothache), Sâu răng (Cavity) và Mắc kẹt que khám (Catch). Vì có 3 biến nhị phân nên bảng có đúng 2 mũ 3 bằng 8 ô nguyên tử. Tổng xác suất của cả 8 ô này cộng lại chính xác bằng 1. Về mặt lý thuyết, có bảng này trong tay là ta trả lời được mọi câu hỏi xác suất về 3 biến đó.
+
+
+Slide 14: SUY LUẬN TRỰC TIẾP TỪ BẢNG PHÂN PHỐI ĐỒNG THỜI
+Người 1: Để tính xác suất của bất kỳ mệnh đề nào từ bảng Figure 12.3, ta chỉ cần quét và cộng các ô thỏa mãn điều kiện. Ví dụ muốn tính xác suất Đau răng, ta cộng 4 ô ở hàng trên gồm 0 phẩy 108, 0 phẩy 012, 0 phẩy 016 và 0 phẩy 064, ra đúng 0 phẩy 200. Còn muốn tính xác suất Sâu răng hoặc Đau răng, ta cộng 6 ô thỏa mãn một trong hai điều kiện (nhớ không cộng trùng 2 ô giao nhau), thu được 0 phẩy 280.
+
+
+Slide 15: SUY LUẬN HẬU NGHIỆM & ĐỊNH LÝ BAYES
+Người 1: Từ bảng đồng thời đơn giản đó, bây giờ chúng ta đi sâu vào hai kỹ thuật tính toán cốt lõi là Lấy biên, Điều kiện hóa, và sau đó là trái tim của chương này: Định lý Bayes.
+
+
+Slide 16: 12.3 KỸ THUẬT LẤY BIÊN (MARGINALIZATION)
+Người 1: Kỹ thuật thứ nhất là Lấy biên, hay còn gọi là cộng gộp để loại bỏ biến ẩn. Nếu muốn tìm phân phối của tập biến Y dài mà bỏ qua tập biến Zét, ta chỉ việc cộng dồn xác suất đồng thời qua mọi giá trị của Zét. Nhìn ví dụ bên phải: cộng 4 ô có Cavity bằng True ra 0 phẩy 20; cộng 4 ô có Cavity bằng False ra 0 phẩy 80.
+Nếu kết hợp thêm Quy tắc Sản phẩm vào phép lấy biên, ta được công thức Điều kiện hóa: Pê của Y dài bằng tổng theo zét của Pê của Y dài khi biết zét nhân với Pê của zét.
+
+
+Slide 17: 12.3 SUY LUẬN HẬU NGHIỆM & HẰNG SỐ CHUẨN HÓA ALPHA
+Người 2: Thưa thầy, khi đi thi hoặc làm bài tập tính xác suất hậu nghiệm Pê của X khi biết e, em thấy hay xuất hiện chữ An-pha ở đằng trước, vậy An-pha là gì ạ?
+Người 1: Câu hỏi rất hay! An-pha chính là 1 chia cho Pê của e — gọi là hằng số chuẩn hóa. Nhờ mẹo đặt An-pha, ta hoàn toàn không cần phải tính trước mẫu số Pê của e! Em chỉ việc tính vector thô chưa chuẩn hóa cho từng trường hợp của biến cần hỏi X bằng cách cộng qua các biến ẩn H, rồi lấy từng phần tử chia cho tổng của chính vector đó là tự động tổng bằng 1.
+
+
+Slide 18: 12.3 VÍ DỤ CHI TIẾT: TÍNH P(CAVITY | TOOTHACHE)
+Người 1: Ta áp dụng ngay mẹo An-pha để tính xác suất Sâu răng khi biết bệnh nhân Đau răng. Bước 1, cộng qua biến ẩn Catch: với Cavity bằng True ta có 0 phẩy 108 cộng 0 phẩy 012 bằng 0 phẩy 120; với Cavity bằng False ta có 0 phẩy 016 cộng 0 phẩy 064 bằng 0 phẩy 080. Vậy vector thô là 0 phẩy 120 và 0 phẩy 080.
+Bước 2, cộng hai số này được tổng là 0 phẩy 200, suy ra An-pha bằng 1 chia 0 phẩy 200 bằng 5. Nhân 5 vào vector thô ta được kết quả chính xác: 0 phẩy 6 và 0 phẩy 4. Tức là khi đau răng, khả năng bị sâu răng là 60 phần trăm.
+
+
+Slide 19: 12.3 NHƯỢC ĐIỂM CỦA BẢNG ĐỒNG THỜI: BÙNG NỔ TỔ HỢP O(2^N)
+Người 1: Tuy nhiên, cách dùng bảng đồng thời có một điểm chết người: bùng nổ tổ hợp theo hàm mũ hai mũ n. Nhìn bảng trên slide: 3 biến chỉ có 8 ô, 10 biến đã lên 1024 ô, đến 30 biến y tế nhỏ thôi là vượt quá 1 tỷ ô, còn 100 biến là con số 10 mũ 30 — không máy tính nào lưu nổi và cũng chẳng ai thu thập nổi từng ấy số liệu. Để cứu hệ thống, ta phải sang mục 12.4 khai thác Tính Độc lập.
+
+
+Slide 20: 12.4 TÍNH ĐỘC LẬP TUYỆT ĐỐI (MARGINAL INDEPENDENCE)
+Người 1: Hai biến A và B độc lập tuyệt đối khi việc biết A xảy ra không làm thay đổi chút nào niềm tin về B, tức Pê của A khi biết B bằng chính Pê của A, hay Pê của A và B bằng Pê của A nhân Pê của B.
+Nhìn Hình 12.4a: biến Thời tiết gồm 4 giá trị chẳng liên quan gì đến 3 biến nha khoa. Khi tách vòng tròn Thời tiết ra riêng, số tham số cần lưu giảm ngay từ 31 xuống chỉ còn 7 cộng 3 bằng 10 tham số!
+
+
+Slide 21: 12.4 BÀI TOÁN N ĐỒNG XU & GIỚI HẠN CỦA ĐỘC LẬP TUYỆT ĐỐI
+Người 1: Tương tự ở Hình 12.4b, khi tung n đồng xu độc lập nhau, thay vì lưu bảng khổng lồ hai mũ n trừ 1 số, ta tách thành tích của n phân phối riêng lẻ, chỉ cần đúng n tham số.
+Nhưng thực tế thì sao? Trong cùng một hệ thống, các biến hiếm khi độc lập tuyệt đối. Ví dụ Đau răng và Mắc kẹt que khám không hề độc lập tuyệt đối vì cả hai đều có chung nguyên nhân gốc là Sâu răng. Do đó ta cần khái niệm tinh tế hơn ở slide tiếp theo.
+
+
+Slide 22: 12.4 TÍNH ĐỘC LẬP CÓ ĐIỀU KIỆN (CONDITIONAL INDEPENDENCE)
+Người 1: Đây là khái niệm cực kỳ quan trọng: X và Y độc lập có điều kiện khi biết Zét nếu phân phối đồng thời của X và Y khi biết Zét bằng tích phân phối của X khi biết Zét nhân phân phối của Y khi biết Zét.
+Hiểu một cách trực giác trong thế giới nha khoa: khi chưa biết có sâu răng hay không, thấy que khám bị kẹt thì ta đoán có lẽ sâu răng và có lẽ sắp đau răng. Nhưng một khi đã biết chắc bệnh nhân bị sâu răng rồi, thì việc que khám có bị kẹt hay không — vốn phụ thuộc vào độ cứng men răng và tay nghề bác sĩ — không còn ảnh hưởng thêm đến việc răng có đau hay không nữa!
+
+
+Slide 23: 12.4 HIỆU QUẢ CỦA ĐỘC LẬP CÓ ĐIỀU KIỆN: O(2^N) SANG O(N)
+Người 1: Nhờ tính độc lập có điều kiện, bảng đồng thời 3 biến nha khoa được phân rã thành tích của 3 nhân tố nhỏ: Pê của Toothache khi biết Cavity, nhân Pê của Catch khi biết Cavity, nhân Pê của Cavity. Số tham số giảm từ 7 xuống 5.
+Tổng quát cho 1 bệnh và n triệu chứng: thay vì cần hai mũ n cộng 1 trừ 1 tham số, ta chỉ cần 1 cộng 2n tham số — tức giảm từ hàm mũ xuống tuyến tính O của n. Với 30 triệu chứng, từ 2 tỷ con số giờ chỉ cần đúng 61 con số!
+
+
+Slide 24: 12.5 ĐỊNH LÝ BAYES (BAYES' RULE): TRÁI TIM CỦA SUY LUẬN
+Người 1: Sang mục 12.5, từ Quy tắc Sản phẩm ta viết lại một phép chia đơn giản và thu được Định lý Bayes: Pê của Y dài khi biết X bằng Pê của X khi biết Y dài, nhân với Pê của Y dài, chia cho Pê của X.
+Trong đó, Pê của Y dài là xác suất tiên nghiệm, Pê của X khi biết Y dài là khả năng xảy ra bằng chứng, và Pê của Y dài khi biết X là xác suất hậu nghiệm cần tìm. Công thức này hoàn toàn có thể mở rộng khi có thêm bằng chứng nền e nhỏ.
+
+
+Slide 25: 12.5 TRI THỨC NHÂN QUẢ (CAUSAL) VS TRI THỨC CHẨN ĐOÁN (DIAGNOSTIC)
+Người 2: Thưa thầy, tại sao trong y học người ta lại cần Định lý Bayes để đảo chiều như vậy ạ?
+Người 1: Vì tri thức Nhân quả — đi từ Bệnh ra Triệu chứng, ví dụ "bị viêm màng não thì 70 phần trăm bị cứng cổ" — mang tính ổn định sinh học cao và dễ thống kê trong sách y khoa. Ngược lại, tri thức Chẩn đoán — đi từ Triệu chứng ngược về Bệnh — lại thay đổi rất mạnh theo dịch tễ từng vùng. Định lý Bayes chính là cây cầu toán học giúp chuyển đổi tri thức nhân quả ổn định thành tri thức chẩn đoán chính xác!
+
+
+Slide 26: 12.5 VÍ DỤ KINH ĐIỂN: VIÊM MÀNG NÃO (M) & CỔ CỨNG (S)
+Người 1: Hãy xem con số gây bất ngờ trong giáo trình: Viêm màng não gây cứng cổ với xác suất rất cao là 70 phần trăm, nhưng tỷ lệ mắc viêm màng não trong dân số cực thấp, chỉ 1 trên 50 nghìn tức 0 phẩy 00002; còn tỷ lệ người bị cứng cổ nói chung là 1 phần trăm tức 0 phẩy 01.
+Áp dụng Định lý Bayes: lấy 0 phẩy 70 nhân 0 phẩy 00002 rồi chia cho 0 phẩy 01, kết quả chỉ ra 0 phẩy 0014, tức 0 phẩy 14 phần trăm! Một bài học rất sâu sắc: dù triệu chứng rất điển hình nhưng nếu bệnh nền quá hiếm thì xác suất mắc bệnh thực sự vẫn rất thấp.
+
+
+Slide 27: 12.5 KẾT HỢP NHIỀU BẰNG CHỨNG (TOOTHACHE VÀ CATCH)
+Người 1: Định lý Bayes kết hợp với tính độc lập có điều kiện còn giúp ta gộp nhiều bằng chứng một cách dễ dàng. Muốn tính xác suất Sâu răng khi biết bệnh nhân vừa Đau răng vừa Kẹt que khám, ta chỉ cần nhân 3 số: Pê của toothache khi biết Cavity, Pê của catch khi biết Cavity, và Pê của Cavity, rồi chuẩn hóa bằng An-pha.
+Thay số từ bảng Figure 12.3, với Cavity đúng ta được 0 phẩy 108 An-pha, với Cavity sai ta được 0 phẩy 016 An-pha. Chuẩn hóa xong ta thu được 0 phẩy 871 và 0 phẩy 129 — tức khả năng sâu răng vọt lên 87 phẩy 1 phần trăm!
+
+
+Slide 28: 12.5 CẬP NHẬT NIỀM TIN TUẦN TỰ (SEQUENTIAL UPDATING)
+Người 1: Một lợi thế nữa khi lập trình thực tế là cập nhật tuần tự: tác tử không cần lưu bảng đồng thời hay tính lại từ đầu mỗi khi có bằng chứng mới. Nó chỉ việc lấy xác suất hậu nghiệm vừa tính ở bước trước làm xác suất tiên nghiệm cho bước sau, rồi nhân thêm khả năng xảy ra bằng chứng mới và chuẩn hóa lại. Điều kiện bắt buộc duy nhất là các bằng chứng phải độc lập có điều kiện khi biết nguyên nhân C.
+
+
+Slide 29: 12.6 MÔ HÌNH NAIVE BAYES: SỰ "NGÂY THƠ" CÓ CHỦ ĐÍCH
+Người 1: Khi mở rộng quy tắc trên cho 1 biến lớp C và n đặc trưng từ x 1 đến x n, ta có Mô hình Naive Bayes: Pê của C khi biết x 1 đến x n bằng An-pha nhân Pê của C, nhân với tích từ i bằng 1 đến n của Pê x i khi biết C.
+Mô hình có ưu điểm vượt trội là chạy tuyến tính O của n, học cực nhanh và ít bị quá khớp; nhược điểm là nếu các đặc trưng tương quan mạnh với nhau thì xác suất đầu ra có thể bị đẩy quá sát về 0 hoặc 1.
+
+
+Slide 30: CHƯƠNG 12 — NAIVE BAYES & MÔ PHỎNG THẾ GIỚI WUMPUS
+Người 1: Tiếp theo, chúng ta sẽ xem Naive Bayes giải quyết bài toán phân loại văn bản như thế nào và đưa toàn bộ xác suất Bayes vào mô phỏng Thế giới Wumpus ở phần cuối chương.
+
+
+Slide 31: 12.6 ỨNG DỤNG THỰC TẾ: PHÂN LOẠI VĂN BẢN & LỌC THƯ RÁC (SPAM)
+Người 1: Ứng dụng kinh điển nhất của Naive Bayes là lọc thư rác Spam và phân loại văn bản theo mô hình Túi từ, tức Bag-of-Words. Mỗi email được xem như một túi chứa các từ khóa xuất hiện trong đó, bỏ qua thứ tự ngữ pháp, và giả định các từ xuất hiện độc lập với nhau khi đã biết email đó là Spam hay thư thường Ham.
+
+
+Slide 32: 12.6 VÍ DỤ TÍNH TOÁN NAIVE BAYES (THỰC CHIẾN)
+Người 1: Ta thử tính nhanh cho một email chứa hai từ là "Miễn phí" và "Cuộc họp". Giả sử xác suất nền Spam là 0 phẩy 4, Ham là 0 phẩy 6. Với Spam, xác suất gặp "Miễn phí" là 0 phẩy 5 và "Cuộc họp" là 0 phẩy 05; còn với Ham là 0 phẩy 02 và 0 phẩy 3.
+Nhân lại: điểm của Spam là 0 phẩy 4 nhân 0 phẩy 5 nhân 0 phẩy 05 bằng 0 phẩy 0100; điểm của Ham là 0 phẩy 6 nhân 0 phẩy 02 nhân 0 phẩy 3 bằng 0 phẩy 0036. Chuẩn hóa ra xác suất Spam bằng 0 phẩy 0100 chia 0 phẩy 0136, xấp xỉ 73 phẩy 5 phần trăm — kết luận ngay đây là thư rác!
+
+
+Slide 33: 12.6 KỸ THUẬT THỰC CHIẾN: XỬ LÝ LỖI TRONG NAIVE BAYES
+Người 2: Thưa thầy, nếu trong email mới có một từ lạ chưa từng thấy trong tập huấn luyện thì xác suất của từ đó bằng 0, nhân vào làm cả tích bằng 0 hết thì xử lý sao ạ?
+Người 1: Đúng chỗ cần lưu ý khi code thực tế luôn! Có 2 kỹ thuật bắt buộc: thứ nhất là Làm mượt Laplace (Laplace Smoothing) bằng cách cộng thêm 1 vào tử số để không từ nào bị xác suất bằng 0; thứ hai là dùng Log-Probability, biến phép nhân hàng nghìn số nhỏ thành phép cộng các logarit để tránh lỗi tràn số dưới trên máy tính.
+
+
+Slide 34: 12.6 TẠI SAO NAIVE BAYES HOẠT ĐỘNG TỐT DÙ GIẢ ĐỊNH SAI?
+Người 1: Nhiều bạn thắc mắc vì sao giả định độc lập hoàn toàn rõ ràng sai thực tế mà Naive Bayes vẫn chạy cực tốt. Có 3 lý do: một là để phân loại đúng, ta chỉ cần đúng thứ hạng xem lớp nào lớn hơn lớp nào chứ không cần con số xác suất chuẩn từng ly; hai là các sai số phụ thuộc dương và âm thường tự triệt tiêu khi nhân nhiều đặc trưng; và ba là mô hình đơn giản nên có phương sai thấp, rất bền trước nhiễu.
+
+
+Slide 35: 12.7 TRỞ LẠI THẾ GIỚI WUMPUS DƯỚI GÓC NHÌN XÁC SUẤT
+Người 1: Cuối cùng, ta đưa tác nhân xác suất quay lại Thế giới Wumpus ở Hình 12.5. Tác nhân đã đi qua 3 ô an toàn là 1-1, 1-2 và 2-1, và cảm nhận thấy Gió ở ô 1-2 và ô 2-1. Tác nhân logic tới đây bị kẹt cứng vì cả 3 ô kề bên là 1-3, 2-2 và 3-1 đều có khả năng có Hố. Tác nhân xác suất sẽ tính rủi ro cụ thể cho từng ô để chọn đường đi an toàn nhất.
+
+
+Slide 36: 12.7 XÂY DỰNG MÔ HÌNH & PHÂN RÃ BIẾN RANH GIỚI (FRONTIER)
+Người 1: Ta đặt 16 biến Pê i j biểu diễn việc ô có Hố hay không với xác suất nền mỗi ô là 0 phẩy 2, và các biến Gió Bê i j hoàn toàn tất định theo các ô hố kề nó.
+Nhìn Hình 12.6, nếu cộng hết 12 ô chưa biết thì có tới 2 mũ 12 bằng 4096 cấu hình. Nhưng nhờ phân rã theo Mô hình Ranh giới (Frontier Models), các ô ở xa thuộc tập Other không ảnh hưởng gì tới gió tại 1-2 và 2-1 nên tổng xác suất của chúng bằng 1 và tự triệt tiêu! Ta chỉ cần xét đúng 3 ô ranh giới là 1-3, 2-2 và 3-1.
+
+
+Slide 37: 12.7 TÍNH TOÁN XÁC SUẤT HỐ TRÊN 5 CẤU HÌNH FRONTIER HỢP LỆ
+Người 1: Với 3 ô ranh giới, có 2 mũ 3 bằng 8 tổ hợp, nhưng chỉ có đúng 5 cấu hình hợp lệ giải thích được Gió ở cả hai ô 1-2 và 2-1. Cấu hình 1 chỉ có 1 hố ở giữa là 2-2 có xác suất lớn nhất là 0 phẩy 8 nhân 0 phẩy 2 nhân 0 phẩy 8 bằng 0 phẩy 128. Ba cấu hình có 2 hố đều có xác suất 0 phẩy 032, và cấu hình cả 3 ô đều có hố chỉ có xác suất 0 phẩy 008.
+
+
+Slide 38: 12.7 KẾT QUẢ & RA QUYẾT ĐỊNH TỐI ƯU TRONG THẾ GIỚI WUMPUS
+Người 1: Cộng trọng số từ 5 cấu hình hợp lệ và chuẩn hóa bằng An-pha, ta có kết quả rất ấn tượng trên biểu đồ: ô 1-3 và ô 3-1 chỉ có 31 phần trăm khả năng có hố, tức 69 phần trăm an toàn; trong khi ô 2-2 ở giữa có xác suất chứa hố vọt lên tới 86 phần trăm! Nhờ đó, tác nhân tự tin chọn bước vào 1-3 hoặc 3-1 và tránh xa ô 2-2 cực kỳ nguy hiểm.
+
+
+Slide 39: TỔNG KẾT BẢNG CÔNG THỨC CỐT LÕI CHƯƠNG 12 (ÔN THI)
+Người 1: Bảng này tổng kết gọn 6 công thức cốt lõi của Chương 12 để các em ôn thi cuối kỳ: từ Xác suất có điều kiện, Quy tắc Sản phẩm, Lấy biên loại biến ẩn, Độc lập có điều kiện giúp giảm độ phức tạp từ hai mũ n xuống O của n, cho đến Định lý Bayes đảo chiều suy luận và mô hình Naive Bayes dùng trong lọc thư rác, phân loại văn bản.
+
+
+Slide 40: TÓM TẮT CHƯƠNG 12 & HƯỚNG TỚI CHƯƠNG 13
+Người 1: Khép lại Chương 12, các em nhớ 4 thông điệp lớn: thứ nhất, thế giới thực luôn bất định nên AI cần xác suất và nguyên lý Mờ E U; thứ hai, tiên đề Kolmogorov đảm bảo niềm tin nhất quán; thứ ba, Định lý Bayes và tính độc lập giúp cập nhật tri thức nhanh chóng.
+Người 2: Dạ em đã hiểu mạch logic của cả chương rồi ạ: từ khắc phục điểm yếu của logic tất định, tới chuẩn hóa bằng tiên đề xác suất, rồi dùng Bayes để hệ thống chạy nhanh trên dữ liệu lớn.
+Người 1: Rất chuẩn! Và khi bài toán thực tế có hàng trăm biến với cấu trúc phụ thuộc phức tạp hơn Naive Bayes, chúng ta sẽ biểu diễn chúng trực quan bằng Mạng Bayes ở Chương 13. Chào các em!
