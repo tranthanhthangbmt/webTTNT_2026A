@@ -506,7 +506,7 @@
 
     <!-- Slide Display -->
     <div id="slide-viewer" class="slide-viewer" tabindex="0">
-      <img id="slide-image" src="images/slide-1.png" alt="Slide bài giảng Chương 24" />
+      <img id="slide-image" src="../images/slide-1.png" alt="Slide bài giảng Chương 24" />
       <div id="center-play-overlay" class="center-play-overlay">
         <div class="center-play-circle">▶</div>
         <div class="center-play-label">Bấm để phát Audio &amp; Đồng bộ Slide (20:49)</div>
@@ -638,7 +638,7 @@
         if (!slideNum || imgCache.has(slideNum)) return;
         imgCache.add(slideNum);
         const img = new Image();
-        img.src = `images/slide-${slideNum}.png`;
+        img.src = `../images/slide-${slideNum}.png`;
       }
 
       function findIndexByTime(arr, t) {
@@ -669,7 +669,7 @@
         if (slideNum === activeSlideDisplayed) return;
         activeSlideDisplayed = slideNum;
         slideImage.style.opacity = '0.35';
-        const nextSrc = `images/slide-${slideNum}.png`;
+        const nextSrc = `../images/slide-${slideNum}.png`;
         const tmp = new Image();
         tmp.onload = () => {
           if (activeSlideDisplayed !== slideNum) return;

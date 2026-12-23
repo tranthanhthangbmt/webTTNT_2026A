@@ -10,3 +10,26 @@ __pycache__/
 .env
 *.env
 .DS_Store
+
+# Unused/duplicate media & source archives (kept locally, not needed on web)
+TaiLieu/audioChapters/
+TaiLieu/ebooks_Chapters_Vi/
+TaiLieu/ebooks_Chapters_Vi2/
+TaiLieu/slide/
+TaiLieu/slide_2024/
+TaiLieu/slide_en_backup/
+TaiLieu/slide_md/
+TaiLieu/Figures/
+video/Chapter*/videoFromAudio/images/
+video/Chapter*/videoFromAudio/*.m4a
+video/Chapter*/*.pdf
+video/Chapter*/*.zip
+video/Chapter*/*.pptx
+video/Chapter*/*.docx
+video/Chapter05/Chapter05_extra.rar
+video/VideoLogic/VideoLogic_v2/
+video/VideoLogic/VideoLogic_v2.pdf
+kiemTraCuoiKy/*.zip
+kiemTraCuoiKy/*.docx
+kiemTraCuoiKy/kiemTraCuoiKy_v3/
+DeKiemTra/*.docx
